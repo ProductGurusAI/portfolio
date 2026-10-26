@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -99,7 +100,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -122,12 +123,11 @@
 <main id="main">
 <header class="page-hero">
   <div class="wrap">
-    <p data-reveal class="hub-back"><a class="backlink" href="/services">← Services</a></p>
-    <div data-reveal><span class="badge">Engagements</span></div>
+    <p data-reveal class="hub-back"><a class="backlink" href="/services">Services</a></p>
     <h1 data-reveal>Know the shape, the timeline and the price <span class="grad">before you commit.</span></h1>
     <p data-reveal class="lead">Every engagement is one of seven shapes, each with a typical timeline, a fixed set of outputs and a price quoted after one call.</p>
     <div data-reveal class="btnrow">
-      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call →</a>
+      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call</a>
       <a class="btn btn-ghost" href="/engagements">See engagement shapes</a>
     </div>
   </div>
@@ -135,7 +135,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">The shapes</div><h2>Seven ways we work with clients</h2><p class="lead">Timelines are typical, not guaranteed. A busy interview calendar or a slow host can add a week, and we tell you when it does.</p></div>
+    <div class="sec-head" data-reveal><h2>Seven ways we work with clients</h2><p class="lead">Timelines are typical, not guaranteed. A busy interview calendar or a slow host can add a week, and we tell you when it does.</p></div>
     <div class="grid3" data-reveal>
       <div class="card"><h3>Research sprint</h3><div class="kick">Typical</div><p>2 weeks</p><div class="kick">What goes in</div><p>Customer or staff interviews, or desk research when interviews aren't possible.</p><div class="kick">What comes out</div><p>A findings deck and a written build, wait or no recommendation.</p><div class="kick">Who it suits</div><p>Anyone about to spend on a build, a lease or a launch.</p></div>
       <div class="card"><h3>Prototype</h3><div class="kick">Typical</div><p>3–4 weeks</p><div class="kick">What goes in</div><p>A decision already made, plus access to a handful of real users.</p><div class="kick">What comes out</div><p>A clickable prototype tested with those users.</p><div class="kick">Who it suits</div><p>Founders who need to show something before engineers get involved.</p></div>
@@ -150,7 +150,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">How pricing works</div><h2>Fixed price for fixed scope</h2></div>
+    <div class="sec-head" data-reveal><h2>Fixed price for fixed scope</h2></div>
     <div class="deliv" data-reveal>
       <div><b>Quoted after a call</b><p>Every price comes out of the 30-minute call, in writing. We don't publish prices because two research sprints rarely need the same number of interviews.</p></div>
       <div><b>Fixed-scope work</b><p>Sprints, prototypes, websites, audits and local SEO setup are fixed price. The scope is written down before you pay. If it changes, the price changes in writing too.</p></div>
@@ -162,7 +162,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">What a first call looks like</div><h2>Thirty minutes, and you leave with a scope</h2></div>
+    <div class="sec-head" data-reveal><h2>Thirty minutes, and you leave with a scope</h2></div>
     <div class="steps" data-reveal>
       <div class="step"><div><h3>You describe the situation</h3><p>What you're trying to build, open or fix, and what's already been tried. No deck needed.</p></div></div>
       <div class="step"><div><h3>We ask the awkward questions</h3><p>Who's the customer, what would make this a no, and what happens if you do nothing.</p></div></div>
@@ -174,7 +174,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Questions we get on the first call</div><h2>Before you book</h2></div>
+    <div class="sec-head" data-reveal><h2>Before you book</h2></div>
     <div class="faq" data-reveal><details><summary>What happens after the first call?</summary><p>Within a couple of days you get a written scope: what we'd do, what you'd receive, the typical timeline and a fixed price. If it fits, we book a start date. If it doesn't, keep the scope; it's useful on its own.</p></details>
       <details><summary>Can we start small?</summary><p>Yes. A website audit is one week and a research sprint is two. Both stand on their own, and both tell you whether a bigger engagement is worth it.</p></details>
       <details><summary>Do you work remotely, or outside Vancouver?</summary><p>Yes. We're based in Vancouver and work with clients across Canada remotely. Interviews and workshops run over video.</p></details>
@@ -189,7 +189,7 @@
       <div class="kick">Next step</div>
       <p class="lead">Book the call, describe the problem, and we'll tell you which shape it is.</p>
       <div class="btnrow">
-        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call →</a>
+        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call</a>
         <a class="btn btn-ghost" href="/engagements">Engagement shapes and timelines</a>
       </div>
     </div>

@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -80,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -151,18 +152,18 @@
 <img alt="PavIQ hardware / dashboard photo screenshot" class="cs-heroimg" fetchpriority="high" height="1021" sizes="(max-width: 920px) 100vw, 864px" src="/assets/paviq-hero.webp" srcset="/assets/paviq-hero-920.webp 920w, /assets/paviq-hero.webp 1840w" width="1840"/>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-problem">The problem</div>
-<h2>Cities manage roads with almost no real-time data</h2>
+<h2 id="the-problem">The problem</h2>
+<p class="cs-dek">Cities manage roads with almost no real-time data</p>
 <p class="cs-p">Condition surveys run once every one to three years, at CAD $26,000–$105,000 per run, or rely entirely on reactive citizen reporting. The consequences compound: emergency pothole repairs cost 3–5× more than planned maintenance, and UK motorists alone lose an estimated CAD $3 billion a year to suspension and tyre damage.</p>
 <ul class="cs-list">
-<li><span class="cs-arrow">→</span>Road authorities can't prioritise maintenance spend without objective, network-wide severity data.</li>
-<li><span class="cs-arrow">→</span>Navigation apps route without any surface-condition awareness.</li>
-<li><span class="cs-arrow">→</span>No affordable, continuously updating, city-scale dataset exists for most municipalities today.</li>
+<li>Road authorities can't prioritise maintenance spend without objective, network-wide severity data.</li>
+<li>Navigation apps route without any surface-condition awareness.</li>
+<li>No affordable, continuously updating, city-scale dataset exists for most municipalities today.</li>
 </ul>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="discovery">Discovery</div>
-<h2>A supply side and a demand side</h2>
+<h2 id="discovery">Discovery</h2>
+<p class="cs-dek">A supply side and a demand side</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <div class="cs-avrow"><span class="cs-av">MC</span><h3>Municipal &amp; council engineer <span class="cs-sub">· Buyer</span></h3></div>
@@ -175,8 +176,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="backlog">Backlog</div>
-<h2>User stories that shaped the spec</h2>
+<h2 id="backlog">Backlog</h2>
+<p class="cs-dek">User stories that shaped the spec</p>
 <div class="cs-rows">
 <div class="cs-story">
 <span class="cs-story-id">US-01</span>
@@ -211,8 +212,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="requirements">Requirements</div>
-<h2>Spec'd as testable acceptance criteria</h2>
+<h2 id="requirements">Requirements</h2>
+<p class="cs-dek">Spec'd as testable acceptance criteria</p>
 <div class="cs-table">
 <div class="cs-tr cs-th">
 <span>Requirement</span><span>Priority</span>
@@ -227,13 +228,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="my-role">My role</div>
-<h2>From a $40B market claim to a buildable BOM</h2>
+<h2 id="my-role">My role</h2>
+<p class="cs-dek">From a $40B market claim to a buildable BOM</p>
 <p class="cs-p">I sized the market, mapped the client ecosystem (municipalities, nav platforms, insurers, OEMs), and specified the full hardware and data pipeline down to individual component costs, so a technical co-founder could start ordering parts instead of debating architecture.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="what-i-designed">What I designed</div>
-<h2>A sensor box, a cloud pipeline, and three ML models</h2>
+<h2 id="what-i-designed">What I designed</h2>
+<p class="cs-dek">A sensor box, a cloud pipeline, and three ML models</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <h3>Five-sensor hardware stack</h3>
@@ -254,8 +255,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="under-the-hood">Under the hood</div>
-<h2>A bump becomes a graded, mapped event</h2>
+<h2 id="under-the-hood">Under the hood</h2>
+<p class="cs-dek">A bump becomes a graded, mapped event</p>
 <div class="cs-flow">
 <div class="cs-flow-row"><span class="cs-flow-n">1</span><span class="cs-flow-t">Z-axis acceleration sampled at 200Hz; a hit above 0.4g for 20ms triggers an event</span></div>
 <div class="cs-flow-row"><span class="cs-flow-n">2</span><span class="cs-flow-t">Filtered event graded Minor (.4–.7g) / Moderate (.7–1.2g) / Severe (&gt;1.2g)</span></div>
@@ -265,13 +266,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="outcome">Outcome</div>
-<h2>A 20-week path to a government-ready demo</h2>
+<h2 id="outcome">Outcome</h2>
+<p class="cs-dek">A 20-week path to a government-ready demo</p>
 <p class="cs-p">PavIQ is a complete technical spec: hardware, firmware, data pipeline, AI strategy, and a component-level bill of materials, not yet built. The plan gets from bench prototype to a five-unit fleet pilot and government-facing dashboard in 20 weeks for roughly CAD $6,100–$10,300, with a risk register already covering the failure modes (SD-card wear, GPS loss, mounting noise) that typically kill field hardware.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="roadmap">Roadmap</div>
-<h2>Three phases, 20 weeks</h2>
+<h2 id="roadmap">Roadmap</h2>
+<p class="cs-dek">Three phases, 20 weeks</p>
 <div class="cs-grid-sm">
 <div class="card">
 <div class="kick">Weeks 1–5</div>
@@ -297,19 +298,19 @@
 <span class="tag">Validated concept</span>
 <span class="cs-rel-title">GridSentinel</span>
 <span class="cs-rel-desc">Battery-free grid-edge sensor for outage and fault detection.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/dwell">
 <span class="tag">Validated concept</span>
 <span class="cs-rel-title">Dwell</span>
 <span class="cs-rel-desc">A renter trust score for the newcomers credit bureaus can't see.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/shiftflow">
 <span class="tag">Live</span>
 <span class="cs-rel-title">ShiftFlow PRO</span>
 <span class="cs-rel-desc">AI retail workforce scheduler with a deterministic compliance layer.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 </div>
 </div>
@@ -324,7 +325,7 @@
 <div class="btnrow">
 <a class="btn btn-ghost" href="/work">All work</a>
 <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" onclick="gtag('event','book_call',{'location':'case_study'})" rel="noopener" target="_blank">Book a call</a>
-<a class="go" href="/about#hiring">Hiring? See my background →</a>
+<a class="go" href="/about#hiring">Hiring? My background</a>
 </div>
 </div>
 </div>

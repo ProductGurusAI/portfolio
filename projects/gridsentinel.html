@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -80,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -150,23 +151,23 @@
 <div class="cs-figband"><b>0</b><span>batteries required</span></div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-problem">The problem</div>
-<h2>Utilities find out about outages from phone calls</h2>
+<h2 id="the-problem">The problem</h2>
+<p class="cs-dek">Utilities find out about outages from phone calls</p>
 <p class="cs-p">The distribution grid edge (the actual conductors carrying power to homes and businesses) is almost entirely unmonitored. When a section goes down, utilities typically learn about it from customer calls, not sensors, and crews patrol blind to find the fault.</p>
 <ul class="cs-list">
-<li><span class="cs-arrow">→</span>No plug, no accessible power source at most points on the line, so any sensor needs to power itself.</li>
-<li><span class="cs-arrow">→</span>Storm restoration is slow and risky without knowing which spans are damaged or safe to re-energize.</li>
-<li><span class="cs-arrow">→</span>Electricity theft is a real cost, but the physics of proving it only close at certain points on the network.</li>
+<li>No plug, no accessible power source at most points on the line, so any sensor needs to power itself.</li>
+<li>Storm restoration is slow and risky without knowing which spans are damaged or safe to re-energize.</li>
+<li>Electricity theft is a real cost, but the physics of proving it only close at certain points on the network.</li>
 </ul>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="repositioning">Repositioning</div>
-<h2>The headline feature doesn't close the math on this line</h2>
+<h2 id="repositioning">Repositioning</h2>
+<p class="cs-dek">The headline feature doesn't close the math on this line</p>
 <p class="cs-p">Electricity-theft detection was the original pitch, but on a medium-voltage feeder, the energy-balance equation needed to prove theft doesn't close; it only works at the low-voltage transformer secondary. Rather than ship a headline feature that can't work where it was pitched, I re-scoped the first product around what a utility ops team actively wants and has no incentive to refuse: automatic outage detection and fault localization. Theft detection moves to a planned LV variant, where the physics actually work.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="discovery">Discovery</div>
-<h2>Who has to say yes</h2>
+<h2 id="discovery">Discovery</h2>
+<p class="cs-dek">Who has to say yes</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <div class="cs-avrow"><span class="cs-av">OP</span><h3>Utility operations <span class="cs-sub">· Primary</span></h3></div>
@@ -179,8 +180,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="backlog">Backlog</div>
-<h2>User stories that shaped the wedge</h2>
+<h2 id="backlog">Backlog</h2>
+<p class="cs-dek">User stories that shaped the wedge</p>
 <div class="cs-rows">
 <div class="cs-story">
 <span class="cs-story-id">US-01</span>
@@ -215,8 +216,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="requirements">Requirements</div>
-<h2>Spec'd as testable acceptance criteria</h2>
+<h2 id="requirements">Requirements</h2>
+<p class="cs-dek">Spec'd as testable acceptance criteria</p>
 <div class="cs-table">
 <div class="cs-tr cs-th">
 <span>Requirement</span><span>Priority</span>
@@ -231,13 +232,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="my-role">My role</div>
-<h2>Finding the wedge the physics actually support</h2>
+<h2 id="my-role">My role</h2>
+<p class="cs-dek">Finding the wedge the physics actually support</p>
 <p class="cs-p">I pressure-tested the original theft-detection pitch against the underlying electrical engineering, found it didn't close on a medium-voltage line, and re-sequenced the roadmap around a wedge utilities would adopt immediately. From there I specified the full hardware architecture, bill of materials, and phased validation plan.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="what-i-designed">What I designed</div>
-<h2>A node that powers, senses, and reports itself</h2>
+<h2 id="what-i-designed">What I designed</h2>
+<p class="cs-dek">A node that powers, senses, and reports itself</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <h3>Energy harvesting</h3>
@@ -258,8 +259,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="under-the-hood">Under the hood</div>
-<h2>From current collapse to a crew dispatched to the right pole</h2>
+<h2 id="under-the-hood">Under the hood</h2>
+<p class="cs-dek">From current collapse to a crew dispatched to the right pole</p>
 <div class="cs-flow">
 <div class="cs-flow-row"><span class="cs-flow-n">1</span><span class="cs-flow-t">A fault drives a large current surge from the source side of the affected span</span></div>
 <div class="cs-flow-row"><span class="cs-flow-n">2</span><span class="cs-flow-t">Nodes upstream of the fault see the surge; nodes downstream don't</span></div>
@@ -269,13 +270,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="outcome">Outcome</div>
-<h2>A de-risked platform, staged for a bench prototype</h2>
+<h2 id="outcome">Outcome</h2>
+<p class="cs-dek">A de-risked platform, staged for a bench prototype</p>
 <p class="cs-p">GridSentinel is fully specified through Phase 0: architecture, BOM (~CAD $95/node electronics), and a de-risked product sequence that earns a place on the line with a wedge utilities want, rather than leading with the unsolved theft-detection problem. The dominant cost and risk, correctly identified upfront, is the custom HV enclosure and installation engineering, not the electronics.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="roadmap">Roadmap</div>
-<h2>Bench → pilot → platform</h2>
+<h2 id="roadmap">Roadmap</h2>
+<p class="cs-dek">Bench → pilot → platform</p>
 <div class="cs-grid-sm">
 <div class="card">
 <div class="kick">Phase 0</div>
@@ -301,19 +302,19 @@
 <span class="tag">Validated concept</span>
 <span class="cs-rel-title">PavIQ</span>
 <span class="cs-rel-desc">Fleet-mounted sensors that survey road condition every day.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/dwell">
 <span class="tag">Validated concept</span>
 <span class="cs-rel-title">Dwell</span>
 <span class="cs-rel-desc">A renter trust score for the newcomers credit bureaus can't see.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/council-of-ais">
 <span class="tag">Open source</span>
 <span class="cs-rel-title">Council of AIs</span>
 <span class="cs-rel-desc">Budget-driven router that sends each task to the cheapest capable model.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 </div>
 </div>
@@ -328,7 +329,7 @@
 <div class="btnrow">
 <a class="btn btn-ghost" href="/work">All work</a>
 <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" onclick="gtag('event','book_call',{'location':'case_study'})" rel="noopener" target="_blank">Book a call</a>
-<a class="go" href="/about#hiring">Hiring? See my background →</a>
+<a class="go" href="/about#hiring">Hiring? My background</a>
 </div>
 </div>
 </div>

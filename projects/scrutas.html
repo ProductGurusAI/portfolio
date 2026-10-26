@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -80,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -112,7 +113,7 @@
 </svg>
 </div>
 </div>
-<span class="badge">Live · Internal use</span>
+<span class="badge">Live, internal use</span>
 </div>
 <h1>Scrutas</h1>
 <div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated July 2026</div>
@@ -147,8 +148,8 @@
 <img alt="Scrutas product screenshot / render screenshot" class="cs-heroimg" fetchpriority="high" height="1027" sizes="(max-width: 920px) 100vw, 864px" src="/assets/scrutas-hero.webp" srcset="/assets/scrutas-hero-920.webp 920w, /assets/scrutas-hero.webp 1840w" width="1840"/>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-problem">The problem</div>
-<h2>Four risk domains, no single tool covers all of them</h2>
+<h2 id="the-problem">The problem</h2>
+<p class="cs-dek">Four risk domains, no single tool covers all of them</p>
 <p class="cs-p">Enterprise e-commerce and SaaS platforms carry measurable risk across four domains simultaneously: revenue suppression, regulatory exposure (GDPR, PIPEDA, Quebec Law 25), security vulnerabilities, and accessibility liability. Existing tools each cover a slice.</p>
 <div class="cs-table">
 <div class="cs-tr cs-tr-2 cs-th"><span>Tool category</span><span>What it misses</span></div>
@@ -159,8 +160,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="discovery">Discovery</div>
-<h2>Two buyers, one authorization problem</h2>
+<h2 id="discovery">Discovery</h2>
+<p class="cs-dek">Two buyers, one authorization problem</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <div class="cs-avrow"><span class="cs-av">EC</span><h3>E-commerce / SaaS ops <span class="cs-sub">· Primary</span></h3></div>
@@ -173,8 +174,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="backlog">Backlog</div>
-<h2>User stories behind the architecture</h2>
+<h2 id="backlog">Backlog</h2>
+<p class="cs-dek">User stories behind the architecture</p>
 <div class="cs-rows">
 <div class="cs-story">
 <span class="cs-story-id">US-01</span>
@@ -209,8 +210,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="requirements">Requirements</div>
-<h2>Spec'd as testable acceptance criteria</h2>
+<h2 id="requirements">Requirements</h2>
+<p class="cs-dek">Spec'd as testable acceptance criteria</p>
 <div class="cs-table">
 <div class="cs-tr cs-th">
 <span>Requirement</span><span>Priority</span>
@@ -225,13 +226,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="my-role">My role</div>
-<h2>Resolving the authorization tension before writing a spec</h2>
+<h2 id="my-role">My role</h2>
+<p class="cs-dek">Resolving the authorization tension before writing a spec</p>
 <p class="cs-p">Security audit products face a structural bind: customers need to see value before committing, but running a full audit without authorization creates legal exposure for both sides. I designed the two-stage model that resolves it, modeled on patterns operators already trust (Google Search Console, Let's Encrypt ACME), then specified the full module coverage, competitive positioning, and pricing anchor strategy end to end.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-architecture">The architecture</div>
-<h2>Lead with unauthenticated value. Convert with verified depth.</h2>
+<h2 id="the-architecture">The architecture</h2>
+<p class="cs-dek">Lead with unauthenticated value. Convert with verified depth.</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <div class="kick">Stage 1 · Open Reconnaissance</div>
@@ -246,8 +247,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="under-the-hood">Under the hood</div>
-<h2>A header, not a login, becomes the audit trail</h2>
+<h2 id="under-the-hood">Under the hood</h2>
+<p class="cs-dek">A header, not a login, becomes the audit trail</p>
 <p class="cs-p">The customer adds one HTTP response header; the platform polls for it every 60 seconds and logs the detection as a timestamped, immutable authorization record, attachable to any regulatory filing or client deliverable.</p>
 <div class="cs-code">
 <span class="cs-c-comment">// Nginx</span><br/>
@@ -257,18 +258,18 @@ format: <span class="cs-c-val">scr_[domain-hash]_[random-256-bit-hex]</span> · 
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="pricing-strategy">Pricing strategy</div>
-<h2>Anchor the price against the penalty, not the competitor</h2>
+<h2 id="pricing-strategy">Pricing strategy</h2>
+<p class="cs-dek">Anchor the price against the penalty, not the competitor</p>
 <p class="cs-p">Every Stage 2 report states the maximum statutory penalty exposure identified. For pre-consent tracking under Quebec Law 25, that figure runs to $25M CAD per violation category. Against that, a $299 audit isn't a hard sell; it's the obvious next step.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="outcome">Outcome</div>
-<h2>Live internally, running the full 23-module audit</h2>
+<h2 id="outcome">Outcome</h2>
+<p class="cs-dek">Live internally, running the full 23-module audit</p>
 <p class="cs-p">Scrutas is built and running internally: the two-stage authorization model, all 23 audit modules, and the verification protocol are live. That two-stage model was the hard problem to solve: it's what turns a legally risky idea (auditing a site you don't own) into a defensible, authorized audit.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="roadmap">Roadmap</div>
-<h2>Five phases to platform</h2>
+<h2 id="roadmap">Roadmap</h2>
+<p class="cs-dek">Five phases to platform</p>
 <div class="cs-grid-sm">
 <div class="card">
 <div class="kick">Phase 1–2</div>
@@ -294,19 +295,19 @@ format: <span class="cs-c-val">scr_[domain-hash]_[random-256-bit-hex]</span> · 
 <span class="tag">Live</span>
 <span class="cs-rel-title">ShiftFlow PRO</span>
 <span class="cs-rel-desc">AI retail workforce scheduler with a deterministic compliance layer.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/squint">
-<span class="tag">Live · internal use</span>
+<span class="tag">Live, internal use</span>
 <span class="cs-rel-title">Squint</span>
 <span class="cs-rel-desc">Website audit to client-ready pitch report in under two minutes.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/dwell">
 <span class="tag">Validated concept</span>
 <span class="cs-rel-title">Dwell</span>
 <span class="cs-rel-desc">A renter trust score for the newcomers credit bureaus can't see.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 </div>
 </div>
@@ -321,7 +322,7 @@ format: <span class="cs-c-val">scr_[domain-hash]_[random-256-bit-hex]</span> · 
 <div class="btnrow">
 <a class="btn btn-ghost" href="/work">All work</a>
 <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" onclick="gtag('event','book_call',{'location':'case_study'})" rel="noopener" target="_blank">Book a call</a>
-<a class="go" href="/about#hiring">Hiring? See my background →</a>
+<a class="go" href="/about#hiring">Hiring? My background</a>
 </div>
 </div>
 </div>

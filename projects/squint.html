@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -80,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -113,7 +114,7 @@
 </svg>
 </div>
 </div>
-<span class="badge">Live · Internal use</span>
+<span class="badge">Live, internal use</span>
 </div>
 <h1>Squint</h1>
 <div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated July 2026</div>
@@ -148,18 +149,18 @@
 <img alt="Squint report screenshot" class="cs-heroimg" fetchpriority="high" height="1021" sizes="(max-width: 920px) 100vw, 864px" src="/assets/squint-hero.webp" srcset="/assets/squint-hero-920.webp 920w, /assets/squint-hero.webp 1840w" width="1840"/>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-problem">The problem</div>
-<h2>Generic pitches get ignored</h2>
+<h2 id="the-problem">The problem</h2>
+<p class="cs-dek">Generic pitches get ignored</p>
 <p class="cs-p">Every agency, CRO consultant, and freelancer faces the same cold-outreach problem. Manual audits take 4–8 hours per prospect. Nobody does them at outreach scale, so cold emails stay generic and convert below 1%. Individual site owners have the opposite problem: they know their site underperforms but can't articulate why, and can't afford a $5K agency audit to find out.</p>
 <ul class="cs-list">
-<li><span class="cs-arrow">→</span>Existing tools (Lighthouse, axe, WAVE, PageSpeed) are built for engineers: raw diagnostics, never the business question.</li>
-<li><span class="cs-arrow">→</span>Nobody answers: "what is this costing me, and compared to whom?"</li>
-<li><span class="cs-arrow">→</span>The original positioning framed this as a dev QA tool: a crowded, free, commoditized space. The real asset is the persuasive output artifact.</li>
+<li>Existing tools (Lighthouse, axe, WAVE, PageSpeed) are built for engineers: raw diagnostics, never the business question.</li>
+<li>Nobody answers: "what is this costing me, and compared to whom?"</li>
+<li>The original positioning framed this as a dev QA tool: a crowded, free, commoditized space. The real asset is the persuasive output artifact.</li>
 </ul>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="discovery">Discovery</div>
-<h2>Two segments, one growth loop</h2>
+<h2 id="discovery">Discovery</h2>
+<p class="cs-dek">Two segments, one growth loop</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <div class="cs-avrow"><span class="cs-av">AG</span><h3>Agencies &amp; consultants <span class="cs-sub">· Revenue</span></h3></div>
@@ -174,8 +175,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="backlog">Backlog</div>
-<h2>User stories that shaped the build</h2>
+<h2 id="backlog">Backlog</h2>
+<p class="cs-dek">User stories that shaped the build</p>
 <div class="cs-rows">
 <div class="cs-story">
 <span class="cs-story-id">US-01</span>
@@ -210,8 +211,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="requirements">Requirements</div>
-<h2>Spec'd as testable acceptance criteria</h2>
+<h2 id="requirements">Requirements</h2>
+<p class="cs-dek">Spec'd as testable acceptance criteria</p>
 <div class="cs-table">
 <div class="cs-tr cs-th">
 <span>Requirement</span><span>Priority</span>
@@ -225,13 +226,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="my-role">My role</div>
-<h2>Repositioning the product, then building the pipeline</h2>
+<h2 id="my-role">My role</h2>
+<p class="cs-dek">Repositioning the product, then building the pipeline</p>
 <p class="cs-p">Squint originally shipped as a developer accessibility/QA extension: a crowded, free, commoditized space. I repositioned it around the actual asset: the persuasive, branded report that wins business, not the diagnostics that produce it. From there I defined the two-segment growth loop, wrote the capability ladder toward a defensible product, and built the audit pipeline (competitor discovery, capture, telemetry harvest, and AI critique) end to end.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="what-i-built">What I built</div>
-<h2>An audit pipeline that ends in a pitch, not a diagnostic</h2>
+<h2 id="what-i-built">What I built</h2>
+<p class="cs-dek">An audit pipeline that ends in a pitch, not a diagnostic</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <h3>AI competitor discovery</h3>
@@ -252,8 +253,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="under-the-hood">Under the hood</div>
-<h2>URL in, pitch-ready report out</h2>
+<h2 id="under-the-hood">Under the hood</h2>
+<p class="cs-dek">URL in, pitch-ready report out</p>
 <div class="cs-flow">
 <div class="cs-flow-row"><span class="cs-flow-n">1</span><span class="cs-flow-t">Prospect URL submitted → Gemini identifies their strongest competitor (cached 7 days)</span></div>
 <div class="cs-flow-row"><span class="cs-flow-n">2</span><span class="cs-flow-t">Both sites captured full-page via stealth Puppeteer (or scroll-and-stitch fallback)</span></div>
@@ -263,13 +264,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="outcome">Outcome</div>
-<h2>Live and in daily use: the wedge is now distribution</h2>
+<h2 id="outcome">Outcome</h2>
+<p class="cs-dek">Live and in daily use: the wedge is now distribution</p>
 <p class="cs-p">The full audit-to-pitch loop (competitor discovery, capture, telemetry, AI critique, branded delivery) is built, live, and in daily internal use as a Chrome extension + local backend. The repositioning from "dev QA tool" to "pitch generator" reframed the entire go-to-market. The next milestone is the hosted web app that removes the extension/localhost barrier standing between agencies and the product.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="roadmap">Roadmap</div>
-<h2>The 10/10 ladder</h2>
+<h2 id="roadmap">Roadmap</h2>
+<p class="cs-dek">The 10/10 ladder</p>
 <div class="cs-grid-sm">
 <div class="card">
 <div class="kick">Next</div>
@@ -292,22 +293,22 @@
 <div class="kick">Related case studies</div>
 <div class="cs-grid-sm">
 <a class="card cs-rel" href="/projects/scrutas">
-<span class="tag">Live · internal use</span>
+<span class="tag">Live, internal use</span>
 <span class="cs-rel-title">Scrutas</span>
 <span class="cs-rel-desc">23-module forensic web audit behind a two-stage authorization model.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/matchstick">
-<span class="tag">Built · v1.3.0</span>
+<span class="tag">Built, v1.3.0</span>
 <span class="cs-rel-title">Matchstick</span>
 <span class="cs-rel-desc">Chrome extension that scores a resume against a posting with quoted evidence, then writes an honest cover letter.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/council-of-ais">
 <span class="tag">Open source</span>
 <span class="cs-rel-title">Council of AIs</span>
 <span class="cs-rel-desc">Budget-driven router that sends each task to the cheapest capable model.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 </div>
 </div>
@@ -322,7 +323,7 @@
 <div class="btnrow">
 <a class="btn btn-ghost" href="/work">All work</a>
 <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" onclick="gtag('event','book_call',{'location':'case_study'})" rel="noopener" target="_blank">Book a call</a>
-<a class="go" href="/about#hiring">Hiring? See my background →</a>
+<a class="go" href="/about#hiring">Hiring? My background</a>
 </div>
 </div>
 </div>

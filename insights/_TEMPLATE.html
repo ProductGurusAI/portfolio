@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -56,7 +57,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -80,9 +81,9 @@
 <article class="art">
   <header class="art-hero">
     <div class="art-prose">
-      <p data-reveal class="art-back"><a class="backlink" href="/insights">← All insights</a></p>
+      <p data-reveal class="art-back"><a class="backlink" href="/insights">All insights</a></p>
       <!-- PER-POST: tag / date / read time -->
-      <div data-reveal class="art-meta">DECISION MOMENT · JULY 6, 2026 · 4 MIN READ</div>
+      <div data-reveal class="art-meta"><span>Decision moment</span><span>July 6, 2026</span><span>4 min read</span></div>
       <h1 data-reveal>Why ShiftFlow's break planner <span class="hl">refuses to use AI</span></h1>
       <div data-reveal class="art-byline">By Abhay Kumar · Founder, ProductGurus</div>
       <div data-reveal class="art-share" aria-label="Share this article">
@@ -116,8 +117,8 @@
 
   <div class="art-related">
     <!-- PER-POST: related case study link -->
-    <a class="backlink" href="/projects/shiftflow">Read the full ShiftFlow case study →</a>
-    <a class="backlink" href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">Discuss on LinkedIn →</a>
+    <a class="backlink" href="/projects/shiftflow">Read the full ShiftFlow case study</a>
+    <a class="backlink" href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">Discuss on LinkedIn</a>
   </div>
   </div>
 </article>

@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -54,7 +55,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -78,12 +79,11 @@
 <header class="page-hero">
   <div class="wrap has-il">
   <div>
-    <p data-reveal class="mb-3"><a class="backlink" href="/services">← Services</a></p>
-    <div data-reveal><span class="badge">Research</span></div>
+    <p data-reveal class="mb-3"><a class="backlink" href="/services">Services</a></p>
     <h1 data-reveal>Pick the right corner <span class="grad">before you sign a five-year lease</span>.</h1>
     <p data-reveal class="lead">Opening a café, clinic, gym, or shop? We find out who lives, works, and spends around each address on your list, how they get there, and what the businesses already on that block have figured out. Then we rank the list and tell you which one.</p>
     <div data-reveal class="btnrow">
-      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call →</a>
+      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call</a>
       <a class="btn btn-ghost" href="/engagements">See engagement shapes</a>
     </div>
   </div>
@@ -111,7 +111,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Who this is for</div><h2>Three situations where this pays for itself</h2></div>
+    <div class="sec-head" data-reveal><h2>Three situations where this pays for itself</h2></div>
     <div class="grid3" data-reveal>
       <div class="card"><h3>You have two or three units in mind</h3><p>A leasing agent has shown you a few spaces and each one has a story. You'd like an independent view of which neighbourhood actually has your customer in it, at the hours you'll be open, before you commit to the rent.</p></div>
       <div class="card"><h3>You're opening a second location</h3><p>The first one works and you're not entirely sure why. Before you copy it somewhere else, you want to know which parts of the first location's catchment made it work, and whether the new address has the same ingredients.</p></div>
@@ -122,7 +122,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">What you get</div><h2>A ranked shortlist with the reasons written down</h2><p class="lead">You get one report per address on your list, in the same format, so you can compare them side by side. The recommendation at the end names one address and says why the others came second.</p></div>
+    <div class="sec-head" data-reveal><h2>A ranked shortlist with the reasons written down</h2><p class="lead">You get one report per address on your list, in the same format, so you can compare them side by side. The recommendation at the end names one address and says why the others came second.</p></div>
     <div class="deliv" data-reveal><div><b>Catchment profile</b><p>Who lives and works within a walk, a short drive, and a transit ride of each address. Age, household type, income bands, and daytime population from public census and municipal data, with sources cited. Written so you can see whether your customer is there or somewhere else.</p></div>
 <div><b>Foot traffic and transit</b><p>How people move past the door: pedestrian counts where a city publishes them, transit stops and frequency, parking, and which side of the street the flow is on. For a café, the morning side of the street matters. For a clinic, the parking does.</p></div>
 <div><b>Competitor and neighbour map</b><p>Every business of your type within the catchment, plus the complementary ones that would send you customers. Who's been there a long time, who opened recently, and what has closed.</p></div>
@@ -133,7 +133,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">How it runs</div><h2>Two weeks from your list to a recommendation</h2><p class="lead">A location research sprint typically runs two weeks. Most of it is desk research and site visits. If you don't have a list yet, we can start with a neighbourhood and build the shortlist as part of the work.</p></div>
+    <div class="sec-head" data-reveal><h2>Two weeks from your list to a recommendation</h2><p class="lead">A location research sprint typically runs two weeks. Most of it is desk research and site visits. If you don't have a list yet, we can start with a neighbourhood and build the shortlist as part of the work.</p></div>
     <div class="steps" data-reveal><div class="step"><div><h3>Define the customer and the criteria</h3><p>A working session on who you're serving, when they'll visit, how far they'll travel, and what would rule an address out. Rent ceiling, minimum floor area, parking, whatever matters for your business. These become the scoring criteria.</p></div></div>
 <div class="step"><div><h3>Profile the catchments</h3><p>For each address we pull the demographic and daytime population data for the walk, drive, and transit catchments and compare it to the customer you described. This is where an address that looked good on the leasing tour sometimes drops off the list.</p></div></div>
 <div class="step"><div><h3>Walk the block</h3><p>We visit each address at the hours you'd be open. We count what passes the door, note which side of the street is busy, check the transit stops, and talk to nearby operators who are willing to chat. Photos and notes go in the report.</p></div></div>
@@ -146,7 +146,7 @@
   <div class="wrap">
     <div class="kick" data-reveal>Proof</div>
     <div class="proof" data-reveal>
-      <div><h2>The first case study is being written</h2><p>Location research is a new service and the first case study will come from the first engagement. The method is the same research pipeline we've run on seven shipped products: define the question, gather evidence from people and public data, and let the findings change the plan. On Dwell, nine customer interviews produced two that rewrote the product. We'll say plainly when a location doesn't pass, the same way.</p><a href="/work">See how we run research on the seven products →</a></div>
+      <div><h2>The first case study is being written</h2><p>Location research is a new service and the first case study will come from the first engagement. The method is the same research pipeline we've run on seven shipped products: define the question, gather evidence from people and public data, and let the findings change the plan. On Dwell, nine customer interviews produced two that rewrote the product. We'll say plainly when a location doesn't pass, the same way.</p><a href="/work">See how we run research on the seven products</a></div>
       <div class="nums"><div><b>7</b><span>products shipped</span></div>
 <div><b>9</b><span>interviews on Dwell</span></div>
 <div><b>2 of 9</b><span>changed the plan</span></div></div>
@@ -156,7 +156,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Questions we get on the first call</div><h2>Straight answers before you book</h2></div>
+    <div class="sec-head" data-reveal><h2>Straight answers before you book</h2></div>
     <div class="faq" data-reveal><details><summary>Where does the demographic data come from?</summary><p>Public sources: the census, municipal open data, transit agency schedules and ridership where published, and business licence registers. Every figure in the report has its source next to it. We don't buy or resell personal data.</p></details>
 <details><summary>Can you do this for a city outside Vancouver?</summary><p>Yes for the desk research, which uses public data available across Canada. The site visits are easiest in Metro Vancouver. For other cities we can work from photos, street-level imagery, and a local contact, and we'll be clear in the report about what was observed in person and what wasn't.</p></details>
 <details><summary>I don't have a shortlist yet. Can you start from a neighbourhood?</summary><p>Yes. Give us the area and the kind of business, and building the shortlist becomes the first part of the sprint. It usually adds a few days.</p></details>
@@ -171,7 +171,7 @@
       <div class="kick">Next step</div>
       <p class="lead">Send us the addresses you're considering, or just the neighbourhood and the kind of business. In thirty minutes we'll tell you what the public data can answer for that area and what a two-week sprint would cover. Pricing is quoted after the call.</p>
       <div class="btnrow">
-        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call →</a>
+        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call</a>
         <a class="btn btn-ghost" href="/engagements">Engagement shapes and timelines</a>
       </div>
     </div>

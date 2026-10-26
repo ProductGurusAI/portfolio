@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -60,7 +61,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -83,12 +84,11 @@
 <main id="main">
 <header class="page-hero">
   <div class="wrap">
-    <p data-reveal class="hub-back"><a class="backlink" href="/">← Home</a></p>
-    <div data-reveal><span class="badge">Industries · Marketplaces</span></div>
+    <p data-reveal class="hub-back"><a class="backlink" href="/">Home</a></p>
     <h1 data-reveal>Find out which side of the marketplace <span class="grad">actually wants it.</span></h1>
     <p data-reveal class="lead">Two-sided marketplaces fail quietly when one side never shows up. We interview both sides, benchmark who's already there, and tell you whether to build, wait or stop before the platform gets funded.</p>
     <div data-reveal class="btnrow">
-      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call →</a>
+      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call</a>
       <a class="btn btn-ghost" href="/engagements">See engagement shapes</a>
     </div>
   </div>
@@ -96,7 +96,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">What we see in this industry</div><h2>Three situations that keep coming up</h2><p class="lead">A marketplace idea usually arrives with a big public market number and a lot of confidence about one side of the exchange. The other side is where it goes wrong.</p></div>
+    <div class="sec-head" data-reveal><h2>Three situations that keep coming up</h2><p class="lead">A marketplace idea usually arrives with a big public market number and a lot of confidence about one side of the exchange. The other side is where it goes wrong.</p></div>
     <div class="grid3" data-reveal>
       <div class="card"><h3>The demand side hasn't been asked</h3><p>The founder knows the supply side well, often because they are it. Nobody has sat down with nine potential buyers and asked what they do today instead.</p></div>
       <div class="card"><h3>Pricing is a placeholder</h3><p>"We'll take a percentage" is not a price. Until someone has tested what each side will pay, the unit economics are fiction, and the pitch deck knows it.</p></div>
@@ -107,11 +107,11 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Where we start</div><h2>The services that fit</h2><p class="lead">For marketplaces the research order matters. Interviews first, then benchmarking to position against what exists, then feasibility on the numbers those two produce.</p></div>
+    <div class="sec-head" data-reveal><h2>The services that fit</h2><p class="lead">For marketplaces the research order matters. Interviews first, then benchmarking to position against what exists, then feasibility on the numbers those two produce.</p></div>
     <div class="grid3" data-reveal>
-      <div class="card"><h3>Product research</h3><p>Interviews with both sides of the exchange before anything is built. Dwell ran nine, and two of the nine confirmed the core need, which changed the plan.</p><p class="hub-more"><a class="go" href="/services/product-research">Product research →</a></p></div>
-      <div class="card"><h3>Competitor benchmarking</h3><p>Who already serves each side, what they charge and where the gap is. For Squint this work set both the positioning and the price range.</p><p class="hub-more"><a class="go" href="/services/competitor-benchmarking">Competitor benchmarking →</a></p></div>
-      <div class="card"><h3>Feasibility research</h3><p>Market sizing with every assumption footnoted, unit economics per transaction, and a build, wait or no call in writing.</p><p class="hub-more"><a class="go" href="/services/feasibility-research">Feasibility research →</a></p></div>
+      <div class="card"><h3>Product research</h3><p>Interviews with both sides of the exchange before anything is built. Dwell ran nine, and two of the nine confirmed the core need, which changed the plan.</p><p class="hub-more"><a class="go" href="/services/product-research">Product research</a></p></div>
+      <div class="card"><h3>Competitor benchmarking</h3><p>Who already serves each side, what they charge and where the gap is. For Squint this work set both the positioning and the price range.</p><p class="hub-more"><a class="go" href="/services/competitor-benchmarking">Competitor benchmarking</a></p></div>
+      <div class="card"><h3>Feasibility research</h3><p>Market sizing with every assumption footnoted, unit economics per transaction, and a build, wait or no call in writing.</p><p class="hub-more"><a class="go" href="/services/feasibility-research">Feasibility research</a></p></div>
     </div>
   </div>
 </section>
@@ -119,13 +119,13 @@
 <section>
   <div class="wrap">
     <div class="kick" data-reveal>Proof</div>
-    <div class="hub-proofs" data-reveal><div class="proof"> <div> <h2>Dwell: a marketplace for newcomers to Canada</h2> <p>A marketplace concept aimed at the 1.2M newcomers who arrive in Canada, the public market figure used in the sizing. Nine customer interviews were run before a line of code. Two of nine confirmed the core need, which changed the plan, and pricing was flagged as unresolved rather than guessed.</p> <a href="/projects/dwell">Read the Dwell case study →</a> </div> <div class="nums"><div><b>9</b><span>customer interviews</span></div><div><b>2 of 9</b><span>confirmed the need</span></div><div><b>1.2M</b><span>newcomers, public figure</span></div></div> </div> <div class="proof"> <div> <h2>Squint: an audit-to-pitch tool priced from benchmarking</h2> <p>Squint turns an audit into a pitch in under two minutes. Competitor benchmarking was central to positioning and pricing, and willingness to pay was tested at $79 to $249 per month before the price was set.</p> <a href="/projects/squint">Read the Squint case study →</a> </div> <div class="nums"><div><b>&lt;2 min</b><span>audit to pitch</span></div><div><b>$79–$249</b><span>monthly, tested</span></div></div> </div></div>
+    <div class="hub-proofs" data-reveal><div class="proof"> <div> <h2>Dwell: a marketplace for newcomers to Canada</h2> <p>A marketplace concept aimed at the 1.2M newcomers who arrive in Canada, the public market figure used in the sizing. Nine customer interviews were run before a line of code. Two of nine confirmed the core need, which changed the plan, and pricing was flagged as unresolved rather than guessed.</p> <a href="/projects/dwell">Read the Dwell case study</a> </div> <div class="nums"><div><b>9</b><span>customer interviews</span></div><div><b>2 of 9</b><span>confirmed the need</span></div><div><b>1.2M</b><span>newcomers, public figure</span></div></div> </div> <div class="proof"> <div> <h2>Squint: an audit-to-pitch tool priced from benchmarking</h2> <p>Squint turns an audit into a pitch in under two minutes. Competitor benchmarking was central to positioning and pricing, and willingness to pay was tested at $79 to $249 per month before the price was set.</p> <a href="/projects/squint">Read the Squint case study</a> </div> <div class="nums"><div><b>&lt;2 min</b><span>audit to pitch</span></div><div><b>$79–$249</b><span>monthly, tested</span></div></div> </div></div>
   </div>
 </section>
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Questions we get on the first call</div><h2>Marketplaces, before you book</h2></div>
+    <div class="sec-head" data-reveal><h2>Marketplaces, before you book</h2></div>
     <div class="faq" data-reveal><details><summary>How many interviews does a marketplace sprint need?</summary><p>Dwell ran nine and that was enough to change the plan: two of nine confirmed the core need, which told us the original framing was off. A two-week sprint covers that number across both sides of the exchange.</p></details>
       <details><summary>Can you test pricing before we build?</summary><p>Yes. For Squint, willingness to pay was tested at $79 to $249 a month and the benchmarking set the positioning. For Dwell, the honest finding was that pricing was unresolved, and the case study says so.</p></details>
       <details><summary>We already have a market size. Do we need sizing again?</summary><p>Usually the number is a top-down figure like the 1.2M newcomers used for Dwell. Feasibility research footnotes it and works down to the segment you can reach in year one, which is the number a bank or investor will ask about.</p></details>
@@ -135,10 +135,10 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Other industries</div><h2>Work in the other verticals</h2><p class="lead">Marketplace work overlaps with the local businesses that sell through them and the hardware concepts that sometimes sit inside them.</p></div>
+    <div class="sec-head" data-reveal><h2>Work in the other verticals</h2><p class="lead">Marketplace work overlaps with the local businesses that sell through them and the hardware concepts that sometimes sit inside them.</p></div>
     <div data-reveal class="btnrow">
-      <a class="btn btn-ghost" href="/industries/local-businesses">Local businesses →</a>
-      <a class="btn btn-ghost" href="/industries/hardware-concepts">Hardware concepts →</a>
+      <a class="btn btn-ghost" href="/industries/local-businesses">Local businesses</a>
+      <a class="btn btn-ghost" href="/industries/hardware-concepts">Hardware concepts</a>
     </div>
   </div>
 </section>
@@ -149,7 +149,7 @@
       <div class="kick">Next step</div>
       <p class="lead">Bring the idea and the market number you've been using. We'll tell you which side to interview first and what a sprint would cover.</p>
       <div class="btnrow">
-        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call →</a>
+        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call</a>
         <a class="btn btn-ghost" href="/engagements">Engagement shapes and timelines</a>
       </div>
     </div>

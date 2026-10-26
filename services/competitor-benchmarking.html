@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -54,7 +55,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -78,12 +79,11 @@
 <header class="page-hero">
   <div class="wrap has-il">
   <div>
-    <p data-reveal class="mb-3"><a class="backlink" href="/services">← Services</a></p>
-    <div data-reveal><span class="badge">Research</span></div>
+    <p data-reveal class="mb-3"><a class="backlink" href="/services">Services</a></p>
     <h1 data-reveal>See exactly where you fit <span class="grad">and what to charge</span>.</h1>
     <p data-reveal class="lead">We take apart the companies you'd be up against: how they describe themselves, what they charge, what they built, what their customers complain about, and what they've quietly removed. It all lands in one side-by-side report you can hand to anyone.</p>
     <div data-reveal class="btnrow">
-      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call →</a>
+      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call</a>
       <a class="btn btn-ghost" href="/engagements">See engagement shapes</a>
     </div>
   </div>
@@ -114,7 +114,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Who this is for</div><h2>Three situations where this pays for itself</h2></div>
+    <div class="sec-head" data-reveal><h2>Three situations where this pays for itself</h2></div>
     <div class="grid3" data-reveal>
       <div class="card"><h3>You're setting a price for the first time</h3><p>You have a number in your head and no idea if it's high, low, or in a range nobody buys at. Seeing every competitor's pricing page laid out on one sheet, with what each tier includes, turns a guess into a decision.</p></div>
       <div class="card"><h3>Your pitch sounds like everyone else's</h3><p>You've read your own homepage and three competitors' homepages and can't tell them apart. A positioning map shows which claims are crowded and which corner is empty.</p></div>
@@ -125,7 +125,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">What you get</div><h2>One side-by-side report, five angles on each competitor</h2><p class="lead">Every competitor gets the same treatment so you can compare like with like. Claims are quoted from their own pages and reviews, with the date we looked, so the report is checkable.</p></div>
+    <div class="sec-head" data-reveal><h2>One side-by-side report, five angles on each competitor</h2><p class="lead">Every competitor gets the same treatment so you can compare like with like. Claims are quoted from their own pages and reviews, with the date we looked, so the report is checkable.</p></div>
     <div class="deliv" data-reveal><div><b>Positioning map</b><p>How each competitor describes itself, who it says it's for, and the one promise its homepage leads with. Plotted so you can see which claims are crowded and which are open.</p></div>
 <div><b>Pricing teardown</b><p>Every public price and tier, what each includes, and the hidden costs: setup fees, per-seat charges, add-ons. Where pricing isn't public, we note what we could find out and how. This is what sets the bounds for your own willingness-to-pay test.</p></div>
 <div><b>Feature matrix</b><p>A grid of what each product actually does, verified from trials, demos, or documentation rather than the marketing page. Table stakes marked separately from differentiators.</p></div>
@@ -137,7 +137,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">How it runs</div><h2>Two weeks from a list of names to a positioning brief</h2><p class="lead">A benchmarking sprint typically runs two weeks. It's desk research, product trials, and review mining. If you already know your competitors, we start on day one. If you don't, finding them is the first step.</p></div>
+    <div class="sec-head" data-reveal><h2>Two weeks from a list of names to a positioning brief</h2><p class="lead">A benchmarking sprint typically runs two weeks. It's desk research, product trials, and review mining. If you already know your competitors, we start on day one. If you don't, finding them is the first step.</p></div>
     <div class="steps" data-reveal><div class="step"><div><h3>Pick the field</h3><p>A working session to agree on which competitors matter: the direct ones, the substitutes your customers use today, and the adjacent players who could move into your space. We usually land on five to eight.</p></div></div>
 <div class="step"><div><h3>Collect</h3><p>We sign up for trials, book demos where needed, read the documentation, and pull pricing pages, review sites, and archived versions of each site. Everything is dated and screenshotted so the report can be checked later.</p></div></div>
 <div class="step"><div><h3>Compare</h3><p>The raw material goes into the same grid for every competitor: positioning, pricing, features, reviews, and what they've dropped. Patterns show up quickly once the columns line up.</p></div></div>
@@ -149,7 +149,7 @@
   <div class="wrap">
     <div class="kick" data-reveal>Proof</div>
     <div class="proof" data-reveal>
-      <div><h2>Squint: benchmarking set the price and the pitch</h2><p>Squint turns an audit into a pitch in under two minutes. Competitor benchmarking was central to both its positioning and its pricing. The teardown of what existing tools charged and what they left out gave us the range to test, and willingness to pay came back at $79 to $249 a month. Positioning followed from the gaps the reviews pointed at.</p><a href="/projects/squint">Read the Squint case study →</a></div>
+      <div><h2>Squint: benchmarking set the price and the pitch</h2><p>Squint turns an audit into a pitch in under two minutes. Competitor benchmarking was central to both its positioning and its pricing. The teardown of what existing tools charged and what they left out gave us the range to test, and willingness to pay came back at $79 to $249 a month. Positioning followed from the gaps the reviews pointed at.</p><a href="/projects/squint">Read the Squint case study</a></div>
       <div class="nums"><div><b>$79–$249</b><span>per month, willingness to pay tested</span></div>
 <div><b>&lt; 2 min</b><span>audit to pitch</span></div></div>
     </div>
@@ -158,7 +158,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Questions we get on the first call</div><h2>Straight answers before you book</h2></div>
+    <div class="sec-head" data-reveal><h2>Straight answers before you book</h2></div>
     <div class="faq" data-reveal><details><summary>I already know my competitors. What do I get that I don't have?</summary><p>Knowing the names and having them laid out on one grid are different things. Most clients are surprised by the pricing tiers they hadn't noticed, the features that were quietly removed, and how similar the positioning claims are once they're side by side.</p></details>
 <details><summary>How do you find out what they dropped?</summary><p>Archived versions of their websites, old pricing pages, changelogs, and review threads where customers complain about a feature going away. We date each finding so you can see when it happened.</p></details>
 <details><summary>What if competitors don't publish their prices?</summary><p>We book demos and ask, read what customers report in reviews and forums, and check procurement disclosures where they exist. The report says which prices are confirmed and which are estimated, and how.</p></details>
@@ -173,7 +173,7 @@
       <div class="kick">Next step</div>
       <p class="lead">Send us the names you're up against, or the problem you're solving if you're not sure who they are. In thirty minutes we'll tell you what a two-week benchmarking sprint would cover and which of the five angles is likely to matter most for you. Pricing is quoted after the call.</p>
       <div class="btnrow">
-        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call →</a>
+        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call</a>
         <a class="btn btn-ghost" href="/engagements">Engagement shapes and timelines</a>
       </div>
     </div>

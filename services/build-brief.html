@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -54,7 +55,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -78,12 +79,11 @@
 <header class="page-hero">
   <div class="wrap has-il">
   <div>
-    <p data-reveal class="mb-3"><a class="backlink" href="/services">← Services</a></p>
-    <div data-reveal><span class="badge">Build</span></div>
+    <p data-reveal class="mb-3"><a class="backlink" href="/services">Services</a></p>
     <h1 data-reveal>Hand your developer a brief they can <span class="grad">actually quote</span></h1>
     <p data-reveal class="lead">You know what your business needs. We turn that into process maps, user stories with acceptance criteria and a product requirements document, so a developer or vendor can price the work and build the right thing first time.</p>
     <div data-reveal class="btnrow">
-      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call →</a>
+      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call</a>
       <a class="btn btn-ghost" href="/engagements">See engagement shapes</a>
     </div>
   </div>
@@ -108,7 +108,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Who this is for</div><h2>You know the problem. The brief is the hard part.</h2></div>
+    <div class="sec-head" data-reveal><h2>You know the problem. The brief is the hard part.</h2></div>
     <div class="grid3" data-reveal>
       <div class="card"><h3>You've been quoted three wildly different prices</h3><p>Three developers, three numbers, and none of them are quoting the same thing, because each one filled the gaps differently. A written brief makes the quotes comparable.</p></div>
       <div class="card"><h3>The spreadsheet has stopped coping</h3><p>Scheduling, approvals, stock, audits: something that lives in a spreadsheet and three people's heads now needs to become a system. Nobody has written down how the work actually flows today.</p></div>
@@ -119,14 +119,14 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">What you get</div><h2>A brief that survives contact with a developer</h2><p class="lead">Everything below is written in plain language first, with the technical detail underneath. You should recognise your own business in all of it.</p></div>
+    <div class="sec-head" data-reveal><h2>A brief that survives contact with a developer</h2><p class="lead">Everything below is written in plain language first, with the technical detail underneath. You should recognise your own business in all of it.</p></div>
     <div class="deliv" data-reveal><div><b>Requirements workshop</b><p>A half-day session with you and the people who do the work. We walk through what happens today, what goes wrong, and what "done" would look like. Notes come back to you within two days.</p></div><div><b>Process maps: as-is and to-be</b><p>Two diagrams. The first shows how the work runs now, including the workarounds nobody admits to. The second shows how it should run once the system exists. The gap between them is the scope.</p></div><div><b>User stories with acceptance criteria</b><p>Each piece of the system written as a short story: who needs it, what they need, why. Under each one, a checklist of what has to be true for it to count as finished. Stories are ranked Must, Should, Could or Won't (MoSCoW), so the first release stays small.</p></div><div><b>Product requirements document</b><p>A PRD is the single document a developer builds from: goals, users, the stories above, the rules the system must never break, and what's out of scope. Yours will be short enough to read in one sitting.</p></div><div><b>Software or vendor selection</b><p>When an off-the-shelf tool covers most of what you need, we say so. You get a shortlist scored against your own stories, a recommendation, and a note on what you'd give up by buying instead of building.</p></div><div><b>Developer briefing</b><p>We walk your chosen developer or vendor through the brief on a call, answer their questions, and stay available while they quote. Fewer assumptions means a tighter price.</p></div></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">How it runs</div><h2>Workshop to signed-off brief in about two weeks</h2><p class="lead">A build brief typically takes two weeks, run as a research sprint. You'll spend roughly one working day of your own time across the whole thing, mostly in the workshop and the review.</p></div>
+    <div class="sec-head" data-reveal><h2>Workshop to signed-off brief in about two weeks</h2><p class="lead">A build brief typically takes two weeks, run as a research sprint. You'll spend roughly one working day of your own time across the whole thing, mostly in the workshop and the review.</p></div>
     <div class="steps" data-reveal><div class="step"><div><h3>Workshop</h3><p>You, us, and the two or three people closest to the work. We map how things run today, list every pain point, and agree what a good outcome looks like. If a rule exists in a contract or an agreement, we ask to see it rather than guess.</p></div></div><div class="step"><div><h3>Process mapping</h3><p>We draw the as-is and to-be maps and send them back for a correction pass. This is where most surprises appear: a step nobody mentioned, an approval that happens by text message, a report that three people produce separately.</p></div></div><div class="step"><div><h3>Stories and priorities</h3><p>Every requirement becomes a user story with acceptance criteria. We rank them together using MoSCoW so the first version covers the Musts and nothing else. Scrutas ended up with 23 modules, all of which were ranked before a line of code was written.</p></div></div><div class="step"><div><h3>Build or buy check</h3><p>Before we write the PRD, we look at whether an existing product covers the Musts. If it does, the brief becomes a vendor selection instead. Either way you get a written recommendation.</p></div></div><div class="step"><div><h3>PRD and handover</h3><p>You get the finished document, a review call to sign it off, and a briefing call with your developer or vendor. If you'd like us to stay on while it gets built, that's our <a href="/services/product-ownership">product ownership</a> service.</p></div></div></div>
   </div>
 </section>
@@ -135,7 +135,7 @@
   <div class="wrap">
     <div class="kick" data-reveal>Proof</div>
     <div class="proof" data-reveal>
-      <div><h2>Scrutas: from workshop to a 23-module audit tool</h2><p>Scrutas, an internal audit platform, began with a requirements workshop and as-is / to-be process mapping. The hard problem turned out to be legal rather than technical, and the brief captured it as a two-stage authorization flow before any code existed. ShiftFlow ran the same way: its scheduling and break rules were encoded straight from the union agreement, clause by clause.</p><a href="/projects/scrutas">Read the Scrutas case study →</a></div>
+      <div><h2>Scrutas: from workshop to a 23-module audit tool</h2><p>Scrutas, an internal audit platform, began with a requirements workshop and as-is / to-be process mapping. The hard problem turned out to be legal rather than technical, and the brief captured it as a two-stage authorization flow before any code existed. ShiftFlow ran the same way: its scheduling and break rules were encoded straight from the union agreement, clause by clause.</p><a href="/projects/scrutas">Read the Scrutas case study</a></div>
       <div class="nums"><div><b>23</b><span>audit modules specified</span></div><div><b>2-stage</b><span>authorization flow</span></div><div><b>Live</b><span>running internally</span></div></div>
     </div>
   </div>
@@ -143,7 +143,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Questions we get on the first call</div><h2>Straight answers before you book</h2></div>
+    <div class="sec-head" data-reveal><h2>Straight answers before you book</h2></div>
     <div class="faq" data-reveal><details><summary>Do I need to know anything technical?</summary><p>No. You need to know your business and be willing to show us how the work really happens, workarounds included. We handle the translation into stories, criteria and a PRD. If a developer later uses a term you don't recognise, ask us and we'll explain it.</p></details><details><summary>What if you find we shouldn't build anything?</summary><p>Then we tell you, in writing, with the reasoning. Sometimes an existing product covers the Musts and the honest advice is to buy it and configure it. The brief becomes a vendor shortlist and selection instead, and you've spent two weeks rather than six months finding out.</p></details><details><summary>Can my existing developer work from this?</summary><p>Yes, that's the point. The PRD and user stories are written in the format developers already expect, and we brief them directly. Most developers are relieved to get one; it means fewer change requests and fewer arguments about what was agreed. Read more on <a href="/insights/user-stories-with-acceptance-criteria">writing user stories with acceptance criteria</a>.</p></details><details><summary>How much of my time does it take?</summary><p>Plan for the half-day workshop, an hour reviewing the process maps, and an hour on the sign-off call. Around one working day in total, spread across two weeks. The people who do the work day to day should join the workshop; their knowledge is usually where the real requirements live.</p></details><details><summary>Will you build it too?</summary><p>We can build a clickable prototype to test the brief with real users before a developer starts, and we can act as your product owner while the developer builds. Production code for client work is done by your developer or vendor, working from the brief. Pricing for any of it is quoted after a call.</p></details></div>
   </div>
 </section>
@@ -154,7 +154,7 @@
       <div class="kick">Next step</div>
       <p class="lead">Tell us what your business needs to do that it can't do today. In 30 minutes we'll say whether a build brief is the right next step, and what it would cover.</p>
       <div class="btnrow">
-        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call →</a>
+        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call</a>
         <a class="btn btn-ghost" href="/engagements">Engagement shapes and timelines</a>
       </div>
     </div>

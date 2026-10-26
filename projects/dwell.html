@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -80,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -148,12 +149,12 @@
 <div class="cs-figband"><b>2 of 9</b><span>discovery interviews</span></div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-problem">The problem</div>
-<h2>Equifax and TransUnion are blind to 1.2M people a year</h2>
+<h2 id="the-problem">The problem</h2>
+<p class="cs-dek">Equifax and TransUnion are blind to 1.2M people a year</p>
 <p class="cs-p">1.2 million newcomers enter Canada every year with no Canadian credit history, which means no rental history, which means landlords reject them on sight regardless of how reliable they actually are. The result: 6-month housing searches and 25–30 applications to rent a single room.</p>
 <ul class="cs-list">
-<li><span class="cs-arrow">→</span>References are unverified; WhatsApp screenshots aren't evidence. No portable record of "what kind of tenant is this" exists anywhere.</li>
-<li><span class="cs-arrow">→</span>Genuinely reliable renters are turned away by a broken proxy signal (Canadian credit history) that has nothing to do with how they actually pay rent.</li>
+<li>References are unverified; WhatsApp screenshots aren't evidence. No portable record of "what kind of tenant is this" exists anywhere.</li>
+<li>Genuinely reliable renters are turned away by a broken proxy signal (Canadian credit history) that has nothing to do with how they actually pay rent.</li>
 </ul>
 </div>
 <div class="cs-sec" data-reveal="">
@@ -173,8 +174,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="personas">Personas</div>
-<h2>Four people, four different frictions</h2>
+<h2 id="personas">Personas</h2>
+<p class="cs-dek">Four people, four different frictions</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <h3>Maya <span class="cs-sub">· International student</span></h3>
@@ -195,8 +196,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="backlog">Backlog</div>
-<h2>User stories that shaped the roadmap</h2>
+<h2 id="backlog">Backlog</h2>
+<p class="cs-dek">User stories that shaped the roadmap</p>
 <div class="cs-rows">
 <div class="cs-story">
 <span class="cs-story-id">US-01</span>
@@ -231,8 +232,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="requirements">Requirements</div>
-<h2>The 90-day MVP, spec'd as acceptance criteria</h2>
+<h2 id="requirements">Requirements</h2>
+<p class="cs-dek">The 90-day MVP, spec'd as acceptance criteria</p>
 <div class="cs-table">
 <div class="cs-tr cs-th">
 <span>Requirement</span><span>Priority</span>
@@ -247,13 +248,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="my-role">My role</div>
-<h2>Running discovery and letting it actually change the plan</h2>
+<h2 id="my-role">My role</h2>
+<p class="cs-dek">Running discovery and letting it actually change the plan</p>
 <p class="cs-p">I ran the discovery interviews, and treated every one as a chance to break the existing plan rather than confirm it. Ashmita's answer added an entire pillar. The realtor's answer put the pricing model on hold rather than let it ship on an unvalidated assumption. I then designed the trust-score algorithm, anti-gaming mechanics, and database schema so the next 5 interviews have something concrete to react to.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="what-i-designed">What I designed</div>
-<h2>Four pillars, one trust graph</h2>
+<h2 id="what-i-designed">What I designed</h2>
+<p class="cs-dek">Four pillars, one trust graph</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <h3>The Agreement</h3>
@@ -274,8 +275,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="under-the-hood">Under the hood</div>
-<h2>What actually moves the score</h2>
+<h2 id="under-the-hood">Under the hood</h2>
+<p class="cs-dek">What actually moves the score</p>
 <div class="cs-rows">
 <div class="cs-bar-row"><span class="cs-bar-k">Rent on-time rate</span><div class="cs-bar"><div class="cs-bar-fill cs-w-30"></div></div><span class="cs-bar-v">30%</span></div>
 <div class="cs-bar-row"><span class="cs-bar-k">Utility / bill payment</span><div class="cs-bar"><div class="cs-bar-fill cs-w-15"></div></div><span class="cs-bar-v">15%</span></div>
@@ -288,18 +289,18 @@
 <p class="cs-note">A velocity flag <em>lowers</em> confidence on a suspiciously perfect record: 100% completion with zero disputes reads as gaming, not virtue.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="competitive-moat">Competitive moat</div>
-<h2>The renter's advocate, not another blacklist</h2>
+<h2 id="competitive-moat">Competitive moat</h2>
+<p class="cs-dek">The renter's advocate, not another blacklist</p>
 <p class="cs-p">Openroom and FrontLobby already own the landlord-protection, negative-data side of this market. Their model requires renters to distrust them; no one hands their bank data to the platform built to report them. Dwell's Renter Trust Score only works if renters willingly connect their bank, which only happens if the product is renter-owned and never becomes a blacklist. That's a moat built from trust, not a feature list, and it's the one thing an incumbent can't copy by shipping a new module.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="outcome">Outcome</div>
-<h2>A build decision that waits on evidence, on purpose</h2>
+<h2 id="outcome">Outcome</h2>
+<p class="cs-dek">A build decision that waits on evidence, on purpose</p>
 <p class="cs-p">Dwell is 2 of 9 discovery interviews in, with a working score algorithm, database schema, and a 90-day MVP plan ready to execute, and, just as importantly, a monetization assumption correctly flagged as unresolved rather than shipped blind. The build/no-build decision waits for the remaining 7 interviews, on purpose.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="roadmap">Roadmap</div>
-<h2>Discovery → MVP → B2B → scale</h2>
+<h2 id="roadmap">Roadmap</h2>
+<p class="cs-dek">Discovery → MVP → B2B → scale</p>
 <div class="cs-grid-sm">
 <div class="card">
 <div class="kick">Now</div>
@@ -325,19 +326,19 @@
 <span class="tag">Validated concept</span>
 <span class="cs-rel-title">GridSentinel</span>
 <span class="cs-rel-desc">Battery-free grid-edge sensor for outage and fault detection.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/paviq">
 <span class="tag">Validated concept</span>
 <span class="cs-rel-title">PavIQ</span>
 <span class="cs-rel-desc">Fleet-mounted sensors that survey road condition every day.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/scrutas">
-<span class="tag">Live · internal use</span>
+<span class="tag">Live, internal use</span>
 <span class="cs-rel-title">Scrutas</span>
 <span class="cs-rel-desc">23-module forensic web audit behind a two-stage authorization model.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 </div>
 </div>
@@ -352,7 +353,7 @@
 <div class="btnrow">
 <a class="btn btn-ghost" href="/work">All work</a>
 <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" onclick="gtag('event','book_call',{'location':'case_study'})" rel="noopener" target="_blank">Book a call</a>
-<a class="go" href="/about#hiring">Hiring? See my background →</a>
+<a class="go" href="/about#hiring">Hiring? My background</a>
 </div>
 </div>
 </div>

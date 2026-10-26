@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -80,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -149,19 +150,19 @@
 <img alt="ShiftFlow PRO interface, Employees and Roles screen, shown with illustrative data" class="cs-heroimg" fetchpriority="high" height="924" sizes="(max-width: 920px) 100vw, 864px" src="/assets/shiftflow-hero.webp" srcset="/assets/shiftflow-hero-920.webp 920w, /assets/shiftflow-hero.webp 1840w" width="1840"/>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-problem">The problem</div>
-<h2>A schedule is a constraint-satisfaction problem, done by hand</h2>
+<h2 id="the-problem">The problem</h2>
+<p class="cs-dek">A schedule is a constraint-satisfaction problem, done by hand</p>
 <p class="cs-p">Every pay period, a manager rebuilds the roster from scratch in a spreadsheet, reconciling contractual hour guarantees, shifting statutory-holiday hours, labor budgets, and role coverage all at once, entirely from memory and habit.</p>
 <ul class="cs-list">
-<li><span class="cs-arrow">→</span>Guaranteed weekly hours differ by employment type, and each type has its own band.</li>
-<li><span class="cs-arrow">→</span>Statutory holidays shift opening hours and require auto-populated <code class="cs-inline-code">STAT</code> shift codes.</li>
-<li><span class="cs-arrow">→</span>Coverage rules keep conflicting employees apart and guarantee critical roles (openers, key holders) are always staffed.</li>
-<li><span class="cs-arrow">→</span>A missed hours guarantee is a contract breach, so the cost of a mistake is real, not cosmetic.</li>
+<li>Guaranteed weekly hours differ by employment type, and each type has its own band.</li>
+<li>Statutory holidays shift opening hours and require auto-populated <code class="cs-inline-code">STAT</code> shift codes.</li>
+<li>Coverage rules keep conflicting employees apart and guarantee critical roles (openers, key holders) are always staffed.</li>
+<li>A missed hours guarantee is a contract breach, so the cost of a mistake is real, not cosmetic.</li>
 </ul>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="discovery">Discovery</div>
-<h2>Who the schedule actually serves</h2>
+<h2 id="discovery">Discovery</h2>
+<p class="cs-dek">Who the schedule actually serves</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <div class="cs-avrow"><span class="cs-av">SM</span><h3>Scheduling Manager <span class="cs-sub">· Primary</span></h3></div>
@@ -176,8 +177,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="backlog">Backlog</div>
-<h2>User stories that shaped the build</h2>
+<h2 id="backlog">Backlog</h2>
+<p class="cs-dek">User stories that shaped the build</p>
 <div class="cs-rows">
 <div class="cs-story">
 <span class="cs-story-id">US-01</span>
@@ -217,8 +218,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="requirements">Requirements</div>
-<h2>Spec'd as testable acceptance criteria</h2>
+<h2 id="requirements">Requirements</h2>
+<p class="cs-dek">Spec'd as testable acceptance criteria</p>
 <div class="cs-table">
 <div class="cs-tr cs-th">
 <span>Requirement</span><span>Priority</span>
@@ -233,13 +234,13 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="my-role">My role</div>
-<h2>From the manager's actual workflow to a shipped tool</h2>
+<h2 id="my-role">My role</h2>
+<p class="cs-dek">From the manager's actual workflow to a shipped tool</p>
 <p class="cs-p">I sat with the scheduling process directly, translated every contractual and operational rule into an explicit constraint set, and specified how an LLM could generate a compliant draft a manager could trust. I then built the application end to end: the rules engine, the AI integration layer (designed to work across multiple model providers), and the editing surface managers actually use every pay period.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="what-i-built">What I built</div>
-<h2>A rules engine wrapped around three AI providers</h2>
+<h2 id="what-i-built">What I built</h2>
+<p class="cs-dek">A rules engine wrapped around three AI providers</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <h3>Multi-provider AI generator</h3>
@@ -260,8 +261,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="under-the-hood">Under the hood</div>
-<h2>The schedule is generated, not typed</h2>
+<h2 id="under-the-hood">Under the hood</h2>
+<p class="cs-dek">The schedule is generated, not typed</p>
 <p class="cs-p">Compiled constraints (availability, holidays, budgets, roles) go to the model as a single context. It returns a shift-code grid plus its reasoning, which the manager reviews inline before publishing.</p>
 <div class="cs-code">
 <span class="cs-c-comment">// forced structured output</span>{<br/>
@@ -271,8 +272,8 @@
           </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="outcome">Outcome</div>
-<h2>Compliance checks moved from memory into code</h2>
+<h2 id="outcome">Outcome</h2>
+<p class="cs-dek">Compliance checks moved from memory into code</p>
 <p class="cs-p">ShiftFlow v2.5 is in active use. Every draft roster is checked against guaranteed-hour bands, labour budget, statutory holidays and coverage rules before a manager sees it, so the manager reviews a schedule that already complies. Break planning and sick-call coverage run as client-side heuristics, so the tool keeps working if an AI provider fails. Roster data and API keys stay in the browser. There is no backend and no server-held personal information.</p>
 <div class="stats cs-stats">
 <div class="stat"><b>v2.5</b><span>Live and in active use</span></div>
@@ -281,8 +282,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="roadmap">Roadmap</div>
-<h2>What ships next</h2>
+<h2 id="roadmap">Roadmap</h2>
+<p class="cs-dek">What ships next</p>
 <div class="cs-grid-sm">
 <div class="card">
 <div class="kick">v2.6.0</div>
@@ -305,22 +306,22 @@
 <div class="kick">Related case studies</div>
 <div class="cs-grid-sm">
 <a class="card cs-rel" href="/projects/scrutas">
-<span class="tag">Live · internal use</span>
+<span class="tag">Live, internal use</span>
 <span class="cs-rel-title">Scrutas</span>
 <span class="cs-rel-desc">23-module forensic web audit behind a two-stage authorization model.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/squint">
-<span class="tag">Live · internal use</span>
+<span class="tag">Live, internal use</span>
 <span class="cs-rel-title">Squint</span>
 <span class="cs-rel-desc">Website audit to client-ready pitch report in under two minutes.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/council-of-ais">
 <span class="tag">Open source</span>
 <span class="cs-rel-title">Council of AIs</span>
 <span class="cs-rel-desc">Budget-driven router that sends each task to the cheapest capable model.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 </div>
 </div>
@@ -335,7 +336,7 @@
 <div class="btnrow">
 <a class="btn btn-ghost" href="/work">All work</a>
 <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" onclick="gtag('event','book_call',{'location':'case_study'})" rel="noopener" target="_blank">Book a call</a>
-<a class="go" href="/about#hiring">Hiring? See my background →</a>
+<a class="go" href="/about#hiring">Hiring? My background</a>
 </div>
 </div>
 </div>

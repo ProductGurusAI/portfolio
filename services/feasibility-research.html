@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -54,7 +55,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -78,12 +79,11 @@
 <header class="page-hero">
   <div class="wrap has-il">
   <div>
-    <p data-reveal class="mb-3"><a class="backlink" href="/services">← Services</a></p>
-    <div data-reveal><span class="badge">Research</span></div>
+    <p data-reveal class="mb-3"><a class="backlink" href="/services">Services</a></p>
     <h1 data-reveal>Find out if the idea works on paper <span class="grad">before it costs real money</span>.</h1>
     <p data-reveal class="lead">How big is the market, what does one unit cost to make and sell, and can the thing physically be built? We answer all three with the working shown, then write down whether to build, wait, or walk away.</p>
     <div data-reveal class="btnrow">
-      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call →</a>
+      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call</a>
       <a class="btn btn-ghost" href="/engagements">See engagement shapes</a>
     </div>
   </div>
@@ -114,7 +114,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Who this is for</div><h2>Three situations where this pays for itself</h2></div>
+    <div class="sec-head" data-reveal><h2>Three situations where this pays for itself</h2></div>
     <div class="grid3" data-reveal>
       <div class="card"><h3>You're about to spend on a build</h3><p>An engineer, a factory, or an agency has given you a quote. Before you sign, you want an independent read on whether the market is big enough and the margins hold. A two-week check is cheap next to a twenty-week build.</p></div>
       <div class="card"><h3>An investor asked for numbers you don't have</h3><p>Someone asked about market size or cost per unit and you gave a guess. You'd like the next answer to come with sources, a spreadsheet, and assumptions you can defend.</p></div>
@@ -125,7 +125,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">What you get</div><h2>Numbers with the working shown, and a decision at the end</h2><p class="lead">Every figure in the report has a source or a stated assumption. If a number is a guess, it's labelled as a guess. Change one input and you can see what happens to the answer.</p></div>
+    <div class="sec-head" data-reveal><h2>Numbers with the working shown, and a decision at the end</h2><p class="lead">Every figure in the report has a source or a stated assumption. If a number is a guess, it's labelled as a guess. Change one input and you can see what happens to the answer.</p></div>
     <div class="deliv" data-reveal><div><b>Market sizing</b><p>TAM, SAM, and SOM: the total addressable market, the part you could realistically serve, and the share you could obtain in the first few years. Each layer footnoted to a public source or a stated assumption. Our article on <a href="/insights/market-sizing-tam-sam-som-before-you-build">market sizing before you build</a> walks through the method.</p></div>
 <div><b>Unit economics</b><p>What it costs to make, deliver, and support one unit or one customer, set against what you could charge. Includes the costs people forget: shipping, returns, support, and the survey or certification runs that hardware often needs.</p></div>
 <div><b>Technical and physics check</b><p>For hardware: bill of materials, power budget, range, and whether the sensing approach can actually do the job. For software: which parts are solved problems and which parts nobody has made work yet.</p></div>
@@ -136,7 +136,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">How it runs</div><h2>Two weeks from first call to a build, wait, or no</h2><p class="lead">A feasibility sprint typically runs two weeks. It's desk research, modelling, and a few expert calls rather than customer interviews, though we'll pair it with interviews if the demand question is still open.</p></div>
+    <div class="sec-head" data-reveal><h2>Two weeks from first call to a build, wait, or no</h2><p class="lead">A feasibility sprint typically runs two weeks. It's desk research, modelling, and a few expert calls rather than customer interviews, though we'll pair it with interviews if the demand question is still open.</p></div>
     <div class="steps" data-reveal><div class="step"><div><h3>Frame the question</h3><p>A working session to pin down what we're testing: the product as currently scoped, the price you have in mind, and the number that would make you stop. Everything downstream is measured against that.</p></div></div>
 <div class="step"><div><h3>Size the market</h3><p>We build the TAM, SAM, and SOM from public data, industry reports, and your own sales evidence where it exists. Each step from the big number to the small one is written down, so an investor can argue with an assumption instead of the conclusion.</p></div></div>
 <div class="step"><div><h3>Model the economics</h3><p>A unit-cost model with the real inputs: materials, labour, delivery, support, and any regulatory or field-testing costs. We test it at three volumes so you can see where the margin appears, if it does.</p></div></div>
@@ -149,7 +149,7 @@
   <div class="wrap">
     <div class="kick" data-reveal>Proof</div>
     <div class="proof" data-reveal>
-      <div><h2>PavIQ: a $40B market and a $580 bill of materials</h2><p>PavIQ is a hardware concept. Feasibility work put the addressable market at $40B, footnoted, with a CAD $580 bill of materials and a 20-week build plan. The number that shaped the call was different: the field survey runs needed to validate the product cost between $26K and $105K each. On GridSentinel, a hardware concept at about CAD $95 per node, the same check re-scoped the product from theft detection to outage detection.</p><a href="/projects/paviq">Read the PavIQ case study →</a></div>
+      <div><h2>PavIQ: a $40B market and a $580 bill of materials</h2><p>PavIQ is a hardware concept. Feasibility work put the addressable market at $40B, footnoted, with a CAD $580 bill of materials and a 20-week build plan. The number that shaped the call was different: the field survey runs needed to validate the product cost between $26K and $105K each. On GridSentinel, a hardware concept at about CAD $95 per node, the same check re-scoped the product from theft detection to outage detection.</p><a href="/projects/paviq">Read the PavIQ case study</a></div>
       <div class="nums"><div><b>$40B</b><span>addressable market, footnoted</span></div>
 <div><b>CAD $580</b><span>bill of materials</span></div>
 <div><b>$26K–$105K</b><span>per survey run</span></div></div>
@@ -159,7 +159,7 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Questions we get on the first call</div><h2>Straight answers before you book</h2></div>
+    <div class="sec-head" data-reveal><h2>Straight answers before you book</h2></div>
     <div class="faq" data-reveal><details><summary>What do TAM, SAM, and SOM actually mean?</summary><p>TAM is the total addressable market: everyone who could conceivably buy. SAM is the serviceable part of it: the segment your product and channels can reach. SOM is the obtainable share: what you could win in the first few years against the people already selling there. The first number is for the pitch. The third is the one you plan around.</p></details>
 <details><summary>Isn't market sizing just a made-up number?</summary><p>It is when the assumptions are hidden. Ours are footnoted, and if you disagree with a step you can change it and the model recalculates. The $40B figure on PavIQ is defensible because the case study shows how it was reached.</p></details>
 <details><summary>Do you do hardware as well as software?</summary><p>Yes. PavIQ and GridSentinel are both hardware concepts. For hardware, the feasibility work includes bill of materials, power budget, and a physics check on whether the sensing approach works. Where a question needs a specialist engineer, we bring one in for a call.</p></details>
@@ -174,7 +174,7 @@
       <div class="kick">Next step</div>
       <p class="lead">Bring the idea, the price you have in mind, and any quotes you've received. In thirty minutes we'll tell you which question is most likely to be the problem and what a two-week feasibility sprint would cover. Pricing is quoted after the call.</p>
       <div class="btnrow">
-        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call →</a>
+        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call</a>
         <a class="btn btn-ghost" href="/engagements">Engagement shapes and timelines</a>
       </div>
     </div>

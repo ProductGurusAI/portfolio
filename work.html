@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -69,7 +70,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -92,7 +93,6 @@
 <main id="main">
 <header class="page-hero">
   <div class="wrap">
-    <div data-reveal><span class="badge">Selected work</span></div>
     <h1 data-reveal>Eight product case studies, <span class="grad">owned end to end</span></h1>
     <p data-reveal class="lead">Each case study covers the problem, discovery, requirements, what I built, and what I'd do next. No highlight reels; the unresolved parts are documented too.</p>
     <div data-reveal class="pg-filters">
@@ -192,7 +192,7 @@
           <div class="pg-wstat"><b>3</b><span>LLM providers</span></div>
           <div class="pg-wstat"><b>MIT</b><span>Open source</span></div>
         </div>
-        <span class="go">Read case study →</span>
+        <span class="go">Read case study</span>
       </div>
     </a>
 
@@ -207,49 +207,49 @@
           <div class="pg-wstat"><b>0</b><span>Servers hold roster data</span></div>
           <div class="pg-wstat"><b>3</b><span>LLM providers</span></div>
         </div>
-        <span class="go">Read case study →</span>
+        <span class="go">Read case study</span>
       </div>
     </a>
 
     <a class="pg-wcard" data-cat="prod" data-reveal href="/projects/matchstick">
       <div class="pg-wshot"><img src="/assets/work/matchstick.webp" srcset="/assets/work/matchstick-400.webp 400w, /assets/work/matchstick-560.webp 560w, /assets/work/matchstick-740.webp 740w, /assets/work/matchstick.webp 980w" sizes="(max-width: 760px) calc(100vw - 48px), 546px" width="980" height="543" alt="Matchstick side panel showing a match score and a requirements list with evidence" loading="lazy"></div>
       <div class="pg-wbody">
-        <div><span class="badge">Built · v1.3.0</span></div>
+        <div><span class="badge">Built, v1.3.0</span></div>
         <h2>Matchstick <span class="pg-sub">Resume Match and Cover Letter Extension</span></h2>
         <p>Scores a resume against every requirement in a job posting, quotes the resume line that proves it, and writes a cover letter that only claims what the resume supports. No servers, no accounts.</p>
         <div class="pg-wstats">
           <div class="pg-wstat"><b>26</b><span>Golden test cases</span></div>
           <div class="pg-wstat"><b>0</b><span>Servers</span></div>
         </div>
-        <span class="go">Read case study →</span>
+        <span class="go">Read case study</span>
       </div>
     </a>
 
     <a class="pg-wcard" data-cat="prod" data-reveal href="/projects/squint">
       <div class="pg-wshot"><img src="/assets/work/squint.webp" srcset="/assets/work/squint-400.webp 400w, /assets/work/squint-560.webp 560w, /assets/work/squint-740.webp 740w, /assets/work/squint.webp 980w" sizes="(max-width: 760px) calc(100vw - 48px), 546px" width="980" height="544" alt="Squint pitch generator interface" loading="lazy"></div>
       <div class="pg-wbody">
-        <div><span class="badge">Live · Internal use</span></div>
+        <div><span class="badge">Live, internal use</span></div>
         <h2>Squint <span class="pg-sub">Audit-Driven Pitch Generator</span></h2>
         <p>Turns a website audit into a client-winning pitch, benchmarked against the prospect's strongest competitor so the pitch opens with evidence instead of adjectives.</p>
         <div class="pg-wstats">
           <div class="pg-wstat"><b>&lt;2 min</b><span>Audit to pitch</span></div>
           <div class="pg-wstat"><b>1:1</b><span>Competitor benchmark</span></div>
         </div>
-        <span class="go">Read case study →</span>
+        <span class="go">Read case study</span>
       </div>
     </a>
 
     <a class="pg-wcard" data-cat="prod" data-reveal href="/projects/scrutas">
       <div class="pg-wshot"><img src="/assets/work/scrutas.webp" srcset="/assets/work/scrutas-400.webp 400w, /assets/work/scrutas-560.webp 560w, /assets/work/scrutas-740.webp 740w, /assets/work/scrutas.webp 980w" sizes="(max-width: 760px) calc(100vw - 48px), 546px" width="980" height="547" alt="Scrutas audit platform interface" loading="lazy"></div>
       <div class="pg-wbody">
-        <div><span class="badge">Live · Internal use</span></div>
+        <div><span class="badge">Live, internal use</span></div>
         <h2>Scrutas <span class="pg-sub">Forensic Web Audit Platform</span></h2>
         <p>A 23-module security, compliance and performance audit built on a two-stage, legally-defensible authorization model. Deep scans only ever run with explicit, recorded consent.</p>
         <div class="pg-wstats">
           <div class="pg-wstat"><b>23</b><span>Audit modules</span></div>
           <div class="pg-wstat"><b>2-stage</b><span>Authorization model</span></div>
         </div>
-        <span class="go">Read case study →</span>
+        <span class="go">Read case study</span>
       </div>
     </a>
 
@@ -263,7 +263,7 @@
           <div class="pg-wstat"><b>$40B+</b><span>TAM</span></div>
           <div class="pg-wstat"><b>2-sensor</b><span>Fusion approach</span></div>
         </div>
-        <span class="go">Read case study →</span>
+        <span class="go">Read case study</span>
       </div>
     </a>
 
@@ -277,7 +277,7 @@
           <div class="pg-wstat"><b>0</b><span>Batteries required</span></div>
           <div class="pg-wstat"><b>Clamp-on</b><span>Zero-downtime install</span></div>
         </div>
-        <span class="go">Read case study →</span>
+        <span class="go">Read case study</span>
       </div>
     </a>
 
@@ -292,7 +292,7 @@
           <div class="pg-wstat"><b>300–850</b><span>Trust score range</span></div>
           <div class="pg-wstat"><b>2 of 9</b><span>Discovery interviews</span></div>
         </div>
-        <span class="go">Read case study →</span>
+        <span class="go">Read case study</span>
       </div>
     </a>
 

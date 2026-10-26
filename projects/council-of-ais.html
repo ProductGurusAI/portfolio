@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -80,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -227,24 +228,24 @@
 <div class="cs-caption">System architecture: every dollar and every routing decision is enforced in code, not left to a model.</div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-problem">The problem</div>
-<h2>Subscriptions charge by the seat, not by the task</h2>
+<h2 id="the-problem">The problem</h2>
+<p class="cs-dek">Subscriptions charge by the seat, not by the task</p>
 <p class="cs-p">Power users pay for two or three AI subscriptions and still hit message caps in the middle of real work. The pricing has no relationship to the value of the request: a premium model answers "what is 15% of 240" for the same effective cost as designing a system, and rationing the good model to conserve quota just produces worse results.</p>
 <ul class="cs-list">
-<li><span class="cs-arrow">→</span>Message caps interrupt work mid-thought, regardless of how trivial the task is.</li>
-<li><span class="cs-arrow">→</span>Long chat histories re-bill the same context on every turn.</li>
-<li><span class="cs-arrow">→</span>Switching to a cheaper model means losing the conversation's memory.</li>
-<li><span class="cs-arrow">→</span>You either overpay a premium model for trivial work, or under-serve hard problems with a cheap one.</li>
+<li>Message caps interrupt work mid-thought, regardless of how trivial the task is.</li>
+<li>Long chat histories re-bill the same context on every turn.</li>
+<li>Switching to a cheaper model means losing the conversation's memory.</li>
+<li>You either overpay a premium model for trivial work, or under-serve hard problems with a cheap one.</li>
 </ul>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="the-idea">The idea</div>
-<h2>One prepaid budget, spent by capability</h2>
+<h2 id="the-idea">The idea</h2>
+<p class="cs-dek">One prepaid budget, spent by capability</p>
 <p class="cs-p">Most tasks do not need a genius. A few do. So the system uses a premium model only for the few, makes that routing call automatically, and protects a fixed prepaid pool the whole time. A Leader routes each task, a Thinker handles high-stakes reasoning, Explorers handle volume work, a Ledger meters every token, and a memory layer carries context across sessions and providers so nothing is lost when the model changes.</p>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="what-i-built">What I built</div>
-<h2>A router, a ledger, and a memory that outlives the model</h2>
+<h2 id="what-i-built">What I built</h2>
+<p class="cs-dek">A router, a ledger, and a memory that outlives the model</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <h3>Gate-based router</h3>
@@ -265,8 +266,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="under-the-hood">Under the hood</div>
-<h2>The hard part is judging difficulty cheaply</h2>
+<h2 id="under-the-hood">Under the hood</h2>
+<p class="cs-dek">The hard part is judging difficulty cheaply</p>
 <p class="cs-p">Deciding whether a task needs deep reasoning often requires deep reasoning, so asking a cheap model "is this hard" fails on exactly the tasks that matter. The router sidesteps that with observable gates, and a codebase graph tells it what a change actually reaches. A rename that looks trivial but touches a schema is escalated automatically.</p>
 <div class="cs-code">
 <span class="cs-c-comment">// routing decision, logged per turn</span>{<br/>
@@ -277,8 +278,8 @@
           </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="how-it-was-built">How it was built</div>
-<h2>Built by its own council</h2>
+<h2 id="how-it-was-built">How it was built</h2>
+<p class="cs-dek">Built by its own council</p>
 <p class="cs-p">I did not hand-code it, and I did not let one model generate the whole thing in one shot. I ran the project the way the product runs a task, using the same economics it preaches: premium reasoning only where it changes the outcome, cheap execution for the volume.</p>
 <div class="grid3 cs-grid">
 <div class="card">
@@ -294,8 +295,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="outcome">Outcome</div>
-<h2>A budget that cannot be blown, and memory you own</h2>
+<h2 id="outcome">Outcome</h2>
+<p class="cs-dek">A budget that cannot be blown, and memory you own</p>
 <p class="cs-p">After several build-and-verify rounds, the system ships with routing that measured a 35x cost gap between tiers on a live run, a ledger that physically cannot overspend, and a memory layer that lets any model resume a project cold. The guardrails are tested adversarially: injection through tool output, overspending through concurrency, and tampering with verification all have tests that try to break them.</p>
 <div class="stats cs-stats">
 <div class="stat"><b>47</b><span>Passing tests, including adversarial</span></div>
@@ -304,8 +305,8 @@
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
-<div class="kick cs-label" id="roadmap">Roadmap</div>
-<h2>What ships next</h2>
+<h2 id="roadmap">Roadmap</h2>
+<p class="cs-dek">What ships next</p>
 <div class="cs-grid-sm">
 <div class="card">
 <div class="kick">Sandbox</div>
@@ -322,7 +323,7 @@
 </div>
 </div>
 <div class="cs-center cs-sec" data-reveal="">
-<a class="btn btn-primary" href="https://github.com/ProductGurusAI/Council-of-AIs" rel="noopener" target="_blank">View the code on GitHub →</a>
+<a class="btn btn-primary" href="https://github.com/ProductGurusAI/Council-of-AIs" rel="noopener" target="_blank">View the code on GitHub</a>
 </div>
 </div>
 </section>
@@ -334,19 +335,19 @@
 <span class="tag">Live</span>
 <span class="cs-rel-title">ShiftFlow PRO</span>
 <span class="cs-rel-desc">AI retail workforce scheduler with a deterministic compliance layer.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/squint">
-<span class="tag">Live · internal use</span>
+<span class="tag">Live, internal use</span>
 <span class="cs-rel-title">Squint</span>
 <span class="cs-rel-desc">Website audit to client-ready pitch report in under two minutes.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/matchstick">
-<span class="tag">Built · v1.3.0</span>
+<span class="tag">Built, v1.3.0</span>
 <span class="cs-rel-title">Matchstick</span>
 <span class="cs-rel-desc">Chrome extension that scores a resume against a posting with quoted evidence, then writes an honest cover letter.</span>
-<span class="go">Read case study →</span>
+<span class="go">Read case study</span>
 </a>
 </div>
 </div>
@@ -361,7 +362,7 @@
 <div class="btnrow">
 <a class="btn btn-ghost" href="/work">All work</a>
 <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" onclick="gtag('event','book_call',{'location':'case_study'})" rel="noopener" target="_blank">Book a call</a>
-<a class="go" href="/about#hiring">Hiring? See my background →</a>
+<a class="go" href="/about#hiring">Hiring? My background</a>
 </div>
 </div>
 </div>

@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  document.documentElement.className += ' js';
   gtag('config', 'G-N7PBH45QNY');
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
@@ -60,7 +61,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -83,12 +84,11 @@
 <main id="main">
 <header class="page-hero">
   <div class="wrap">
-    <p data-reveal class="hub-back"><a class="backlink" href="/">← Home</a></p>
-    <div data-reveal><span class="badge">Industries · Local businesses</span></div>
+    <p data-reveal class="hub-back"><a class="backlink" href="/">Home</a></p>
     <h1 data-reveal>Open the right location, then <span class="grad">get found by the people near it.</span></h1>
     <p data-reveal class="lead">Cafés, clinics, gyms, studios, trades, and shops. We check the neighbourhood before you sign, build the site people find when they search, and set up the map listing that turns a search into a visit.</p>
     <div data-reveal class="btnrow">
-      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call →</a>
+      <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_hero'})">Book a 30-minute call</a>
       <a class="btn btn-ghost" href="/engagements">See engagement shapes</a>
     </div>
   </div>
@@ -96,7 +96,7 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">What we see with local businesses</div><h2>Three situations that keep coming up</h2><p class="lead">Owners opening a first or second location tend to face the same three problems. None of them is about the product. They're about who is nearby and whether those people can find you.</p></div>
+    <div class="sec-head" data-reveal><h2>Three situations that keep coming up</h2><p class="lead">Owners opening a first or second location tend to face the same three problems. None of them is about the product. They're about who is nearby and whether those people can find you.</p></div>
     <div class="grid3" data-reveal>
       <div class="card"><h3>The lease is signed on a feeling</h3><p>The unit looked busy on one Saturday. Nobody checked who lives within a ten-minute walk, where the transit stops are, or why the last tenant left. Five years is a long time to be wrong.</p></div>
       <div class="card"><h3>The website exists and does nothing</h3><p>A page a cousin built in 2019, slow on a phone, no clear list of services, no way to book. It doesn't show up for "near me" searches, so it doesn't bring anyone in.</p></div>
@@ -107,11 +107,11 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Where we start</div><h2>The services that fit</h2><p class="lead">For a local business the order usually runs: check the location, build the site, then get the listing and reviews working. Each is a short, fixed piece of work.</p></div>
+    <div class="sec-head" data-reveal><h2>The services that fit</h2><p class="lead">For a local business the order usually runs: check the location, build the site, then get the listing and reviews working. Each is a short, fixed piece of work.</p></div>
     <div class="grid3" data-reveal>
-      <div class="card"><h3>Location research</h3><p>Who lives, works, and spends around an address, from public data, plus what nearby businesses already learned the hard way. A shortlist with a recommendation before you sign anything.</p><p class="hub-more"><a class="go" href="/services/location-research">Location research →</a></p></div>
-      <div class="card"><h3>Websites</h3><p>A fast service site with your services, area, proof, and a way to book or call on every page. Built to pass Google's speed test on a phone. Two to three weeks.</p><p class="hub-more"><a class="go" href="/services/websites">Websites →</a></p></div>
-      <div class="card"><h3>Local SEO</h3><p>Google Business Profile set up properly, consistent listings, a simple routine for collecting reviews, and a page that answers the local search. Two weeks, then optional monthly upkeep.</p><p class="hub-more"><a class="go" href="/services/local-seo">Local SEO →</a></p></div>
+      <div class="card"><h3>Location research</h3><p>Who lives, works, and spends around an address, from public data, plus what nearby businesses already learned the hard way. A shortlist with a recommendation before you sign anything.</p><p class="hub-more"><a class="go" href="/services/location-research">Location research</a></p></div>
+      <div class="card"><h3>Websites</h3><p>A fast service site with your services, area, proof, and a way to book or call on every page. Built to pass Google's speed test on a phone. Two to three weeks.</p><p class="hub-more"><a class="go" href="/services/websites">Websites</a></p></div>
+      <div class="card"><h3>Local SEO</h3><p>Google Business Profile set up properly, consistent listings, a simple routine for collecting reviews, and a page that answers the local search. Two weeks, then optional monthly upkeep.</p><p class="hub-more"><a class="go" href="/services/local-seo">Local SEO</a></p></div>
     </div>
   </div>
 </section>
@@ -119,13 +119,13 @@
 <section>
   <div class="wrap">
     <div class="kick" data-reveal>Proof</div>
-    <div class="hub-proofs hub-proofs-1" data-reveal><div class="proof"> <div> <h2>The first local case study is being written</h2> <p>Location research and Local SEO are the newest services, and the first client case studies will be published from the first engagements. The method is the same one behind the seven products on the work page: real interviews, public data with sources, and a recommendation in writing. The site you're reading is the proof for the website work: it scores 99 for mobile performance and 100 for accessibility, best practices, and SEO on Google's PageSpeed test.</p> <a href="/work">See the seven products →</a> </div> <div class="nums"><div><b>7</b><span>products shipped end to end</span></div><div><b>99</b><span>mobile performance, this site</span></div><div><b>100</b><span>SEO score, this site</span></div></div> </div></div>
+    <div class="hub-proofs hub-proofs-1" data-reveal><div class="proof"> <div> <h2>The first local case study is being written</h2> <p>Location research and Local SEO are the newest services, and the first client case studies will be published from the first engagements. The method is the same one behind the seven products on the work page: real interviews, public data with sources, and a recommendation in writing. The site you're reading is the proof for the website work: it scores 99 for mobile performance and 100 for accessibility, best practices, and SEO on Google's PageSpeed test.</p> <a href="/work">See the seven products</a> </div> <div class="nums"><div><b>7</b><span>products shipped end to end</span></div><div><b>99</b><span>mobile performance, this site</span></div><div><b>100</b><span>SEO score, this site</span></div></div> </div></div>
   </div>
 </section>
 
 <section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Questions we get on the first call</div><h2>Local businesses, before you book</h2></div>
+    <div class="sec-head" data-reveal><h2>Local businesses, before you book</h2></div>
     <div class="faq" data-reveal><details><summary>We haven't signed the lease yet. Is it too early to talk?</summary><p>It's the best time. Location research is a two-week sprint and it's cheapest before you're committed. You get a shortlist with the numbers behind each option and a plain recommendation.</p></details>
       <details><summary>We already have a website. Do we need a new one?</summary><p>Not always. A one-week website audit scores what you have across speed, search, and accessibility, and ranks the fixes. Sometimes a fix list is all you need; sometimes the honest answer is to rebuild.</p></details>
       <details><summary>Do you sell online stores or run ads?</summary><p>No to both. We build service and brochure sites, not e-commerce, and we don't run paid ads. If you need either we'll say so on the first call and point you to someone who does that well.</p></details>
@@ -135,10 +135,10 @@
 
 <section>
   <div class="wrap">
-    <div class="sec-head" data-reveal><div class="kick">Other industries</div><h2>Work in the other verticals</h2><p class="lead">The same research runs on bigger questions too: a marketplace worth building, or a piece of hardware worth prototyping.</p></div>
+    <div class="sec-head" data-reveal><h2>Work in the other verticals</h2><p class="lead">The same research runs on bigger questions too: a marketplace worth building, or a piece of hardware worth prototyping.</p></div>
     <div data-reveal class="btnrow">
-      <a class="btn btn-ghost" href="/industries/marketplaces">Marketplaces →</a>
-      <a class="btn btn-ghost" href="/industries/hardware-concepts">Hardware concepts →</a>
+      <a class="btn btn-ghost" href="/industries/marketplaces">Marketplaces</a>
+      <a class="btn btn-ghost" href="/industries/hardware-concepts">Hardware concepts</a>
     </div>
   </div>
 </section>
@@ -149,7 +149,7 @@
       <div class="kick">Next step</div>
       <p class="lead">Bring the address you're considering, or the site you already have. Thirty minutes, and you leave with a written scope for the first step.</p>
       <div class="btnrow">
-        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call →</a>
+        <a class="btn btn-primary" href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'service_cta'})">Book a 30-minute call</a>
         <a class="btn btn-ghost" href="/engagements">Engagement shapes and timelines</a>
       </div>
     </div>
