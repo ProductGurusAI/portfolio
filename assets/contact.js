@@ -3,10 +3,10 @@
   var box = document.getElementById('reveal'); if (!box) return;
   var widget = document.getElementById('ts-widget'), btn = document.getElementById('reveal-btn'),
       status = document.getElementById('reveal-status'), out = document.getElementById('reveal-out'),
-      addr = document.getElementById('reveal-addr'), write = document.getElementById('reveal-write'), copy = document.getElementById('reveal-copy');
+      addr = document.getElementById('reveal-addr'), write = document.getElementById('reveal-write'), copy = document.getElementById('reveal-copy'), alt = document.getElementById('reveal-alt');
   var token = '', widgetId = null;
   function say(t) { status.textContent = t; }
-  function fail(t) { say(t + ' You can also reach me on LinkedIn.'); btn.disabled = true; }
+  function fail(t) { say(t + ' LinkedIn works in the meantime.'); btn.hidden = true; widget.hidden = true; alt.hidden = false; }
   box.hidden = false;
 
   fetch('/api/contact', { headers: { 'Accept': 'application/json' } })

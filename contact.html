@@ -28,7 +28,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=16">
+<link rel="stylesheet" href="/assets/site.css?v=17">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -50,12 +50,13 @@
 <main id="main">
 <header class="page-hero">
   <div class="wrap">
-    <h1 data-reveal>Get in <span class="grad">touch.</span></h1>
+    <h1 data-reveal class="h-icon-row"><span>Get in <span class="grad">touch.</span></span><img class="h-icon" src="/assets/icons/email-160.webp" srcset="/assets/icons/email-160.webp 1x, /assets/icons/email-320.webp 2x" width="96" height="96" alt=""></h1>
     <p data-reveal class="lead">I'm open to Product Owner and Technical Product Manager roles in Vancouver or remote across Canada. Email reaches me fastest. The address appears after a quick check that you're not a bot.</p>
     <div class="reveal" id="reveal" hidden>
       <div id="ts-widget" class="reveal-widget"></div>
       <button type="button" class="btn btn-primary" id="reveal-btn" disabled>Show my email address</button>
       <p class="reveal-status" id="reveal-status" role="status" aria-live="polite"></p>
+      <a class="btn btn-ghost" id="reveal-alt" href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener" hidden>Message me on LinkedIn</a>
       <div class="reveal-out" id="reveal-out" hidden>
         <p class="reveal-addr" id="reveal-addr"></p>
         <div class="btnrow">
@@ -74,7 +75,7 @@
     <div class="sec-head" data-reveal><h2>Other ways to reach me</h2></div>
     <div class="grid3">
       <article class="card" data-reveal><h3>LinkedIn</h3><p>No check needed. Message me or connect.</p><p><a href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">linkedin.com/in/abhay-kumar-vancouver</a></p></article>
-      <article class="card" data-reveal><h3>A 30-minute call</h3><p>Pick a time that suits you on my calendar.</p><p><a href="https://calendly.com/productgurus-proton/30min" target="_blank" rel="noopener" onclick="gtag('event','book_call',{'location':'contact'})">Book 30 minutes</a></p></article>
+      <article class="card" data-reveal><h3>GitHub</h3><p>The code behind Council of AIs and my other open work.</p><p><a href="https://github.com/ProductGurusAI" target="_blank" rel="noopener">github.com/ProductGurusAI</a></p></article>
       <article class="card" data-reveal><h3>Résumé</h3><p>Two pages, PDF. The version with my current employer named goes out by email.</p><p><a href="/abhay-kumar-resume.pdf" onclick="gtag('event','resume',{'location':'contact'})">Download résumé</a></p></article>
     </div>
   </div>
@@ -90,6 +91,6 @@
   </div>
 </footer>
 <script src="/assets/site.js?v=4" defer></script>
-<script src="/assets/contact.js?v=1" defer></script>
+<script src="/assets/contact.js?v=2" defer></script>
 </body>
 </html>
