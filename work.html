@@ -70,7 +70,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=19">
+<link rel="stylesheet" href="/assets/site.css?v=20">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -94,207 +94,103 @@
   <div class="wrap">
     <h1 data-reveal>Eight product case studies, <span class="grad">owned end to end</span></h1>
     <p data-reveal class="lead">Each case study covers the problem, discovery, requirements, what I built, and what I'd do next. No highlight reels; the unresolved parts are documented too.</p>
-    <div data-reveal class="pg-filters">
-      <button class="pg-fbtn act" data-filter="all">All · 8</button>
-      <button class="pg-fbtn" data-filter="prod">Built · 5</button>
-      <button class="pg-fbtn" data-filter="conc">Validated Concepts · 3</button>
-    </div>
   </div>
 </header>
 
-<section>
-  <div class="wrap pg-work">
-
-    <a class="pg-wcard" data-cat="prod" data-reveal href="/projects/council-of-ais">
-      <div class="pg-wshot"><svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Council of AIs system architecture: bypass gate, leader cascade, thinker and explorer tiers, graphify memory, budget ledger" class="pg-dg">
-          <defs>
-            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
-              <path d="M 0 1.5 L 8 5 L 0 8.5 z" class="arr" />
-            </marker>
-            <marker id="arrow-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
-              <path d="M 0 1.5 L 8 5 L 0 8.5 z" class="arr-yellow" />
-            </marker>
-            <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
-              <path d="M 0 1.5 L 8 5 L 0 8.5 z" class="arr-teal" />
-            </marker>
-          </defs>
-          <path d="M 85,62 L 85,122" class="line-normal" marker-end="url(#arrow)" />
-          <path d="M 85,172 L 85,257" class="line-normal" marker-end="url(#arrow)" />
-          <path d="M 150,150 L 174,150" class="line-yellow" marker-end="url(#arrow-yellow)" />
-          <path d="M 260,126 Q 260,65 365,65" class="line-yellow" marker-end="url(#arrow-yellow)" />
-          <path d="M 340,150 Q 355,160 365,160" class="line-teal" marker-end="url(#arrow-teal)" />
-          <path d="M 430,177 L 430,242" class="line-teal" marker-end="url(#arrow-teal)" />
-          <path d="M 500,265 C 520,265 520,65 496,65" class="line-yellow" marker-end="url(#arrow-yellow)" />
-          <path d="M 490,65 Q 510,65 510,112" class="line-yellow" marker-end="url(#arrow-yellow)" />
-          <path d="M 490,160 Q 510,160 510,112" class="line-teal" marker-end="url(#arrow-teal)" />
-          <path d="M 570,129 L 570,183" class="line-normal" marker-end="url(#arrow)" />
-          <path d="M 370,65 C 310,65 240,200 254,286" class="line-dashed" />
-          <path d="M 370,160 C 330,160 280,220 260,286" class="line-dashed" />
-          <text x="76" y="215" text-anchor="end" class="sec-label">trivial</text>
-          <text x="165" y="142" text-anchor="middle" class="sec-label">non-trivial</text>
-          <text x="290" y="80" text-anchor="start" class="sec-label">stakes / graph touch</text>
-          <text x="290" y="180" text-anchor="start" class="sec-label">volume / ambiguity</text>
-          <text x="438" y="215" text-anchor="start" class="sec-label">failure</text>
-          <g>
-            <rect x="20" y="28" width="130" height="34" rx="6" class="node node-user" />
-            <text x="85" y="49" class="lbl">User Task</text>
-          </g>
-          <g>
-            <path d="M 85,128 L 150,150 L 85,172 L 20,150 Z" class="node node-yellow node-gate" />
-            <text x="85" y="153" class="lbl lbl-s lbl-accent">Bypass Gate</text>
-          </g>
-          <g>
-            <rect x="20" y="263" width="130" height="34" rx="6" class="node" />
-            <text x="85" y="284" class="lbl">Cheap Model</text>
-          </g>
-          <g>
-            <path d="M 260,126 L 340,150 L 260,174 L 180,150 Z" class="node node-yellow node-leader" />
-            <text x="260" y="153" class="lbl lbl-s lbl-accent">Leader Gate</text>
-          </g>
-          <g>
-            <rect x="370" y="48" width="120" height="34" rx="6" class="node node-yellow node-thinker" />
-            <text x="430" y="69" class="lbl lbl-s lbl-accent">Thinker · Premium</text>
-          </g>
-          <g>
-            <rect x="370" y="143" width="120" height="34" rx="6" class="node node-teal node-explorer" />
-            <text x="430" y="164" class="lbl lbl-s lbl-teal">Explorer · Mid</text>
-          </g>
-          <g>
-            <rect x="360" y="248" width="140" height="34" rx="6" class="node node-escalation" />
-            <text x="430" y="269" class="lbl lbl-s">Escalation</text>
-          </g>
-          <g>
-            <rect x="515" y="95" width="110" height="34" rx="6" class="node node-graphify" />
-            <text x="570" y="116" class="lbl lbl-s">Graphify</text>
-          </g>
-          <g>
-            <ellipse cx="570" cy="189" rx="50" ry="6" class="node node-memory" />
-            <rect x="520" y="189" width="100" height="36" class="cyl" />
-            <path d="M 520,189 L 520,225 M 620,189 L 620,225" class="cyl-edge" />
-            <ellipse cx="570" cy="225" rx="50" ry="6" class="node node-memory" />
-            <text x="570" y="212" class="lbl">SQLite Mem</text>
-          </g>
-          <g>
-            <ellipse cx="260" cy="292" rx="55" ry="6" class="node node-ledger" />
-            <rect x="205" y="292" width="110" height="36" class="cyl" />
-            <path d="M 205,292 L 205,328 M 315,292 L 315,328" class="cyl-edge-ledger" />
-            <ellipse cx="260" cy="328" rx="55" ry="6" class="node node-ledger" />
-            <text x="260" y="315" class="lbl lbl-muted">Budget Ledger</text>
-          </g>
-        </svg></div>
-      <div class="pg-wbody">
-        <div><span class="badge">Open Source · In Production</span></div>
-        <h2>Council of AIs <span class="pg-sub">Budget-Driven Multi-Model Router</span></h2>
-        <p>An open-source engine that replaces AI subscriptions with one prepaid budget, routing each task to the cheapest capable model. Trivial work goes to cheap models, high-stakes reasoning to premium ones, with spending limits enforced in code. Built by its own council: Claude Fable 5 as architect and verifier, Gemini as builder.</p>
-        <div class="pg-wstats">
-          <div class="pg-wstat"><b>47</b><span>Passing tests</span></div>
-          <div class="pg-wstat"><b>3</b><span>LLM providers</span></div>
-          <div class="pg-wstat"><b>MIT</b><span>Open source</span></div>
-        </div>
-        <span class="go">Read case study</span>
+<section class="jira-sec">
+  <div class="wrap">
+    <div class="jira" data-reveal>
+      <div class="jira-bar"><h2>Live products</h2><span class="jira-count">5 items</span><p>Built, released and in use. Open a row for the case study.</p></div>
+      <div class="jira-scroll">
+      <table class="jira-table">
+        <thead><tr><th scope="col">Key</th><th scope="col">Summary</th><th scope="col">Status</th><th scope="col">Fix version</th><th scope="col">Labels</th><th scope="col">Proof</th><th scope="col"><span class="vh">Assignee</span></th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-live" aria-hidden="true"></span>PG-1</td>
+          <td class="j-sum" data-label="Summary"><a href="/projects/shiftflow">ShiftFlow PRO</a><span>AI scheduler for unionized hourly teams</span></td>
+          <td data-label="Status"><span class="loz loz-done">In active use</span></td>
+          <td class="j-ver" data-label="Fix version">v2.5.0</td>
+          <td class="j-labels" data-label="Labels"><span class="j-label">client-side</span><span class="j-label">llm</span></td>
+          <td class="j-proof" data-label="Proof">0 servers hold roster data</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-live" aria-hidden="true"></span>PG-2</td>
+          <td class="j-sum" data-label="Summary"><a href="/projects/council-of-ais">Council of AIs</a><span>Budget-driven multi-model router</span></td>
+          <td data-label="Status"><span class="loz loz-done">In production</span></td>
+          <td class="j-ver" data-label="Fix version">MIT, open source</td>
+          <td class="j-labels" data-label="Labels"><span class="j-label">python</span><span class="j-label">open-source</span></td>
+          <td class="j-proof" data-label="Proof">47 passing tests</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-live" aria-hidden="true"></span>PG-3</td>
+          <td class="j-sum" data-label="Summary"><a href="/projects/scrutas">Scrutas</a><span>Forensic web audit platform</span></td>
+          <td data-label="Status"><span class="loz loz-prog">Live, internal</span></td>
+          <td class="j-ver" data-label="Fix version">v1.0</td>
+          <td class="j-labels" data-label="Labels"><span class="j-label">security</span><span class="j-label">consent</span></td>
+          <td class="j-proof" data-label="Proof">23 audit modules</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-live" aria-hidden="true"></span>PG-4</td>
+          <td class="j-sum" data-label="Summary"><a href="/projects/squint">Squint</a><span>Audit-driven pitch generator</span></td>
+          <td data-label="Status"><span class="loz loz-prog">Live, internal</span></td>
+          <td class="j-ver" data-label="Fix version">v1.0</td>
+          <td class="j-labels" data-label="Labels"><span class="j-label">chrome-mv3</span><span class="j-label">gemini</span></td>
+          <td class="j-proof" data-label="Proof">Audit to pitch in under 2 min</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-live" aria-hidden="true"></span>PG-5</td>
+          <td class="j-sum" data-label="Summary"><a href="/projects/matchstick">Matchstick</a><span>Resume match and cover letter extension</span></td>
+          <td data-label="Status"><span class="loz loz-prog">Built</span></td>
+          <td class="j-ver" data-label="Fix version">v1.3.0</td>
+          <td class="j-labels" data-label="Labels"><span class="j-label">chrome-mv3</span><span class="j-label">gemini</span></td>
+          <td class="j-proof" data-label="Proof">26 golden test cases</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        </tbody>
+      </table>
       </div>
-    </a>
-
-    <a class="pg-wcard" data-cat="prod" data-reveal href="/projects/shiftflow">
-      <div class="pg-wshot"><img src="/assets/work/shiftflow.webp" srcset="/assets/work/shiftflow-400.webp 400w, /assets/work/shiftflow-560.webp 560w, /assets/work/shiftflow-740.webp 740w, /assets/work/shiftflow.webp 980w" sizes="(max-width: 760px) calc(100vw - 48px), 546px" width="980" height="492" alt="ShiftFlow PRO interface, shown with illustrative data" loading="lazy"></div>
-      <div class="pg-wbody">
-        <div><span class="badge">Live · In active use</span></div>
-        <h2>ShiftFlow PRO <span class="pg-sub">AI Scheduler for Unionized Hourly Teams</span></h2>
-        <p>A serverless web app that turns hours of manual rostering into a compliant, budget-aware draft for each pay period, with union rules and hour guarantees enforced before a manager ever opens the board.</p>
-        <div class="pg-wstats">
-          <div class="pg-wstat"><b>v2.5.0</b><span>Live, in active use</span></div>
-          <div class="pg-wstat"><b>0</b><span>Servers hold roster data</span></div>
-          <div class="pg-wstat"><b>3</b><span>LLM providers</span></div>
-        </div>
-        <span class="go">Read case study</span>
+    </div>
+    <div class="jira" data-reveal>
+      <div class="jira-bar"><h2>Validated concepts</h2><span class="jira-count">3 items</span><p>Taken through full discovery and technical design, then stopped or held on the evidence.</p></div>
+      <div class="jira-scroll">
+      <table class="jira-table">
+        <thead><tr><th scope="col">Key</th><th scope="col">Summary</th><th scope="col">Status</th><th scope="col">Stage</th><th scope="col">Labels</th><th scope="col">Proof</th><th scope="col"><span class="vh">Assignee</span></th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-concept" aria-hidden="true"></span>PG-6</td>
+          <td class="j-sum" data-label="Summary"><a href="/projects/dwell">Dwell</a><span>Renter trust score marketplace</span></td>
+          <td data-label="Status"><span class="loz loz-prog">In discovery</span></td>
+          <td class="j-ver" data-label="Stage">2 of 9 interviews</td>
+          <td class="j-labels" data-label="Labels"><span class="j-label">marketplace</span><span class="j-label">fintech</span></td>
+          <td class="j-proof" data-label="Proof">1.2M newcomers a year</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-concept" aria-hidden="true"></span>PG-7</td>
+          <td class="j-sum" data-label="Summary"><a href="/projects/paviq">PavIQ</a><span>Road-condition intelligence</span></td>
+          <td data-label="Status"><span class="loz loz-todo">Validated</span></td>
+          <td class="j-ver" data-label="Stage">v0.1, pre-build</td>
+          <td class="j-labels" data-label="Labels"><span class="j-label">hardware</span><span class="j-label">iot</span></td>
+          <td class="j-proof" data-label="Proof">CAD $580 per unit</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-concept" aria-hidden="true"></span>PG-8</td>
+          <td class="j-sum" data-label="Summary"><a href="/projects/gridsentinel">GridSentinel</a><span>Self-powered grid sensor</span></td>
+          <td data-label="Status"><span class="loz loz-todo">Validated</span></td>
+          <td class="j-ver" data-label="Stage">v0.2, phase 0 bench</td>
+          <td class="j-labels" data-label="Labels"><span class="j-label">hardware</span><span class="j-label">energy</span></td>
+          <td class="j-proof" data-label="Proof">About CAD $95 per node</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        </tbody>
+      </table>
       </div>
-    </a>
-
-    <a class="pg-wcard" data-cat="prod" data-reveal href="/projects/matchstick">
-      <div class="pg-wshot"><img src="/assets/work/matchstick.webp" srcset="/assets/work/matchstick-400.webp 400w, /assets/work/matchstick-560.webp 560w, /assets/work/matchstick-740.webp 740w, /assets/work/matchstick.webp 980w" sizes="(max-width: 760px) calc(100vw - 48px), 546px" width="980" height="543" alt="Matchstick side panel showing a match score and a requirements list with evidence" loading="lazy"></div>
-      <div class="pg-wbody">
-        <div><span class="badge">Built, v1.3.0</span></div>
-        <h2>Matchstick <span class="pg-sub">Resume Match and Cover Letter Extension</span></h2>
-        <p>Scores a resume against every requirement in a job posting, quotes the resume line that proves it, and writes a cover letter that only claims what the resume supports. No servers, no accounts.</p>
-        <div class="pg-wstats">
-          <div class="pg-wstat"><b>26</b><span>Golden test cases</span></div>
-          <div class="pg-wstat"><b>0</b><span>Servers</span></div>
-        </div>
-        <span class="go">Read case study</span>
-      </div>
-    </a>
-
-    <a class="pg-wcard" data-cat="prod" data-reveal href="/projects/squint">
-      <div class="pg-wshot"><img src="/assets/work/squint.webp" srcset="/assets/work/squint-400.webp 400w, /assets/work/squint-560.webp 560w, /assets/work/squint-740.webp 740w, /assets/work/squint.webp 980w" sizes="(max-width: 760px) calc(100vw - 48px), 546px" width="980" height="544" alt="Squint pitch generator interface" loading="lazy"></div>
-      <div class="pg-wbody">
-        <div><span class="badge">Live, internal use</span></div>
-        <h2>Squint <span class="pg-sub">Audit-Driven Pitch Generator</span></h2>
-        <p>Turns a website audit into a client-winning pitch, benchmarked against the prospect's strongest competitor so the pitch opens with evidence instead of adjectives.</p>
-        <div class="pg-wstats">
-          <div class="pg-wstat"><b>&lt;2 min</b><span>Audit to pitch</span></div>
-          <div class="pg-wstat"><b>1:1</b><span>Competitor benchmark</span></div>
-        </div>
-        <span class="go">Read case study</span>
-      </div>
-    </a>
-
-    <a class="pg-wcard" data-cat="prod" data-reveal href="/projects/scrutas">
-      <div class="pg-wshot"><img src="/assets/work/scrutas.webp" srcset="/assets/work/scrutas-400.webp 400w, /assets/work/scrutas-560.webp 560w, /assets/work/scrutas-740.webp 740w, /assets/work/scrutas.webp 980w" sizes="(max-width: 760px) calc(100vw - 48px), 546px" width="980" height="547" alt="Scrutas audit platform interface" loading="lazy"></div>
-      <div class="pg-wbody">
-        <div><span class="badge">Live, internal use</span></div>
-        <h2>Scrutas <span class="pg-sub">Forensic Web Audit Platform</span></h2>
-        <p>A 23-module security, compliance and performance audit built on a two-stage, legally-defensible authorization model. Deep scans only ever run with explicit, recorded consent.</p>
-        <div class="pg-wstats">
-          <div class="pg-wstat"><b>23</b><span>Audit modules</span></div>
-          <div class="pg-wstat"><b>2-stage</b><span>Authorization model</span></div>
-        </div>
-        <span class="go">Read case study</span>
-      </div>
-    </a>
-
-    <a class="pg-wcard" data-cat="conc" data-reveal href="/projects/paviq">
-      <div class="pg-wshot"><img src="/assets/work/paviq.webp" srcset="/assets/work/paviq-400.webp 400w, /assets/work/paviq-560.webp 560w, /assets/work/paviq-740.webp 740w, /assets/work/paviq.webp 980w" sizes="(max-width: 760px) calc(100vw - 48px), 546px" width="980" height="543" alt="PavIQ road-condition dashboard" loading="lazy"></div>
-      <div class="pg-wbody">
-        <div><span class="badge pg-tag-conc">Validated Concept</span></div>
-        <h2>PavIQ <span class="pg-sub">Road-Condition Intelligence</span></h2>
-        <p>A fleet-deployable sensor box mapping pothole severity city-wide through accelerometer and camera fusion. Road intelligence becomes a continuously updating data layer.</p>
-        <div class="pg-wstats">
-          <div class="pg-wstat"><b>$40B+</b><span>TAM</span></div>
-          <div class="pg-wstat"><b>2-sensor</b><span>Fusion approach</span></div>
-        </div>
-        <span class="go">Read case study</span>
-      </div>
-    </a>
-
-    <a class="pg-wcard" data-cat="conc" data-reveal href="/projects/gridsentinel">
-      <div class="pg-wshot pg-fig"><b>0</b><span>batteries required</span></div>
-      <div class="pg-wbody">
-        <div><span class="badge pg-tag-conc">Validated Concept</span></div>
-        <h2>GridSentinel <span class="pg-sub">Self-Powered Grid Sensor</span></h2>
-        <p>A battery-free, clamp-on sensor that turns the electricity grid edge into a live stream of outage and fault data, powered by the line it monitors.</p>
-        <div class="pg-wstats">
-          <div class="pg-wstat"><b>0</b><span>Batteries required</span></div>
-          <div class="pg-wstat"><b>Clamp-on</b><span>Zero-downtime install</span></div>
-        </div>
-        <span class="go">Read case study</span>
-      </div>
-    </a>
-
-    <a class="pg-wcard" data-cat="conc" data-reveal href="/projects/dwell">
-      <div class="pg-wshot pg-fig"><b>2 of 9</b><span>discovery interviews</span></div>
-      <div class="pg-wbody">
-        <div><span class="badge pg-tag-conc">Validated Concept</span></div>
-        <h2>Dwell <span class="pg-sub">Renter-Trust-Score Marketplace</span></h2>
-        <p>Bank-verified trust infrastructure for shared living: a portable rental reputation for the 1.2M newcomers a year that Equifax and TransUnion can't see.</p>
-        <div class="pg-wstats">
-          <div class="pg-wstat"><b>1.2M</b><span>Newcomers / year</span></div>
-          <div class="pg-wstat"><b>300–850</b><span>Trust score range</span></div>
-          <div class="pg-wstat"><b>2 of 9</b><span>Discovery interviews</span></div>
-        </div>
-        <span class="go">Read case study</span>
-      </div>
-    </a>
-
+    </div>
   </div>
 </section>
 </main>
