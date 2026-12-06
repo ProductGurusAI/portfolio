@@ -44,8 +44,29 @@
 /assets/work/council.jpg             /assets/og-card.png           301
 
 # 2026-09-13: What we do became the Services hub
-/what-we-do        /services   301
-/what-we-do.html   /services   301
+/what-we-do        /work   301
+/what-we-do.html   /work   301
 
 # 2026-09-15: Retail operations vertical replaced by Local businesses
-/industries/retail-operations   /industries/local-businesses   301
+/industries/retail-operations   /work   301
+
+# 2026-12-06: the site became a personal portfolio; the agency pages are gone
+/services                              /work                        301
+/services.html                         /work                        301
+/services/product-research             /projects/dwell              301
+/services/feasibility-research         /projects/gridsentinel       301
+/services/competitor-benchmarking      /projects/squint             301
+/services/build-brief                  /projects/matchstick         301
+/services/product-ownership            /about                       301
+/services/location-research            /work                        301
+/services/websites                     /work                        301
+/services/local-seo                    /work                        301
+/services/*                            /work                        301
+/engagements                           /about                       301
+/engagements.html                      /about                       301
+/industries/marketplaces               /projects/dwell              301
+/industries/hardware-concepts          /projects/paviq              301
+/industries/local-businesses           /work                        301
+/industries/*                          /work                        301
+/resume                                /abhay-kumar-resume.pdf      302
+/cv                                    /abhay-kumar-resume.pdf      302

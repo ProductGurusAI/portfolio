@@ -34,6 +34,8 @@
 --hair-paper:rgba(250,245,234,.18);
 --hair-paper-strong:rgba(255,255,255,.4);
 --amber-ink:#4A3B05;
+--icon-shadow:rgba(20,20,18,.30);
+--icon-shadow-soft:rgba(20,20,18,.14);
   /* type */
   --font-display:'Bricolage Grotesque',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif; --font-serif:'Instrument Serif',Georgia,serif; --font-mono:'JetBrains Mono',ui-monospace,monospace;
   /* spacing (4pt) */
@@ -547,3 +549,20 @@ footer .pg-fbrand{font-size:1rem}
 @media (max-width:480px){.btnrow .btn{width:100%;justify-content:center}}
 h1,h2,h3{text-wrap:balance}
 .lead,.cs-p,.art-body p{text-wrap:pretty}
+
+/* portfolio 2026-12-06: name wordmark and experience rows */
+.brand-name::before{content:'';width:14px;height:14px;background:var(--action);border:2px solid var(--ink);flex:none;transform:translateY(1px)}
+footer .brand-name::before{border-color:var(--paper)}
+.xp{border-top:var(--edge);max-width:1000px}
+.xp-row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:var(--s-8);padding:var(--s-6) 0;border-bottom:1px solid var(--hair)}
+.xp-when{font-family:var(--font-body);font-size:.95rem;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px}
+.xp-row h3{font-size:1.25rem;margin:0 0 var(--s-2)}
+.xp-row p{color:var(--text-2);margin:0;max-width:640px}
+.xp-row .xp-org{margin:0 0 var(--s-3);font-weight:600;color:var(--text)}
+.xp-row ul{margin:0;padding-left:1.1em;color:var(--text-2);max-width:680px}
+.xp-row li{margin:0 0 var(--s-2)}
+.xp-row li a{color:var(--text)}
+.endcta .btnrow{margin-bottom:0}
+@media (max-width:700px){.xp-row{grid-template-columns:minmax(0,1fr);gap:var(--s-2)}}
+.svcfam .head .fam-icon{display:block;width:72px;height:auto;margin:0 0 var(--s-4);padding-bottom:12px;background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/56px 12px;filter:drop-shadow(0 6px 6px var(--icon-shadow-soft))}
+.lost-wrap{display:block;width:120px;margin:0 auto 1.25rem;padding-bottom:16px;background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/92px 16px}
