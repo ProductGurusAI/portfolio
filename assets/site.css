@@ -566,3 +566,13 @@ footer .brand-name::before{border-color:var(--paper)}
 @media (max-width:700px){.xp-row{grid-template-columns:minmax(0,1fr);gap:var(--s-2)}}
 .svcfam .head .fam-icon{display:block;width:72px;height:auto;margin:0 0 var(--s-4);padding-bottom:12px;background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/56px 12px;filter:drop-shadow(0 6px 6px var(--icon-shadow-soft))}
 .lost-wrap{display:block;width:120px;margin:0 auto 1.25rem;padding-bottom:16px;background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/92px 16px}
+
+/* contact 2026-12-06: Turnstile-gated email reveal and a hidden honeypot address */
+.reveal{display:grid;gap:var(--s-4);justify-items:start;max-width:620px}
+.reveal[hidden],.reveal [hidden]{display:none}
+.reveal-widget:empty{display:none}
+.reveal-status{margin:0;font-size:.95rem;color:var(--muted);min-height:1.5em}
+.reveal-out[hidden]{display:none}
+.reveal-addr{font-family:var(--font-display);font-weight:800;font-size:clamp(1.4rem,3.4vw,2.1rem);letter-spacing:-.01em;margin:0 0 var(--s-4);overflow-wrap:anywhere;user-select:all}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none;box-shadow:var(--off) var(--off) 0 var(--ink)}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

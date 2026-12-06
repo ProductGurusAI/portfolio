@@ -1,4 +1,4 @@
-Contact: mailto:productgurus@proton.me
+Contact: https://productgurus.ai/contact
 Expires: 2027-09-11T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://productgurus.ai/.well-known/security.txt
