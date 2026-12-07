@@ -149,3 +149,18 @@
     }
   }
 })();
+
+/* Six cards: the chess piece makes one full turn when its card is hovered or focused. The turn always
+   finishes, even if the pointer leaves early, and won't restart until it has. */
+(function () {
+  'use strict';
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  Array.prototype.forEach.call(document.querySelectorAll('.svcfam'), function (card) {
+    var img = card.querySelector('.piece img'); if (!img) return;
+    function turn() { if (!img.classList.contains('spin')) img.classList.add('spin'); }
+    img.addEventListener('animationend', function () { img.classList.remove('spin'); });
+    img.addEventListener('animationcancel', function () { img.classList.remove('spin'); });
+    card.addEventListener('mouseenter', turn);
+    card.addEventListener('focusin', turn);
+  });
+})();
