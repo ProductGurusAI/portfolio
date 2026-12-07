@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js): queue is live immediately, the library loads after the page has painted -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  document.documentElement.className += ' js';
+  gtag('config', 'G-N7PBH45QNY');
+  window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
+</script>
+<!-- ===== PER-PAGE HEAD ===== -->
+<title>ShiftFlow Sandbox: Break the Rules, Watch Them Caught | Abhay Kumar</title>
+<meta name="description" content="A ShiftFlow sandbox: a fictional café team and one week. Change any shift and plain code re-checks contract hours, availability, time off, rest, coverage, budget and breaks.">
+<link rel="canonical" href="https://productgurus.ai/demos/shiftflow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ShiftFlow sandbox: break the rules and watch them get caught">
+<meta property="og:description" content="A ShiftFlow sandbox: a fictional café team and one week. Change any shift and plain code re-checks contract hours, availability, time off, rest, coverage, budget and breaks.">
+<meta property="og:url" content="https://productgurus.ai/demos/shiftflow">
+<meta property="og:image" content="https://productgurus.ai/assets/shiftflow-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ShiftFlow sandbox: break the rules and watch them get caught">
+<meta name="twitter:description" content="Change any shift and the code re-checks every rule.">
+<meta name="twitter:image" content="https://productgurus.ai/assets/shiftflow-og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebPage","name":"ShiftFlow sandbox","url":"https://productgurus.ai/demos/shiftflow","description":"A ShiftFlow sandbox: a fictional café team and one week. Change any shift and plain code re-checks contract hours, availability, time off, rest, coverage, budget and breaks.","author":{"@id":"https://productgurus.ai/#abhay"}},
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://productgurus.ai/"},{"@type":"ListItem","position":2,"name":"ShiftFlow PRO","item":"https://productgurus.ai/projects/shiftflow"},{"@type":"ListItem","position":3,"name":"Sandbox","item":"https://productgurus.ai/demos/shiftflow"}]}
+]}
+</script>
+<!-- ===== END PER-PAGE HEAD ===== -->
+<link rel="icon" href="/assets/favicon.ico?v=3" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/site.css?v=40">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<nav class="nav" aria-label="Primary navigation">
+  <div class="wrap">
+    <a class="brand brand-name has-icon" href="/"><img class="brand-icon" src="/assets/icons/brand-target-64.webp" srcset="/assets/icons/brand-target-64.webp 1x, /assets/icons/brand-target-128.webp 2x" width="32" height="32" alt="">Abhay Kumar</a>
+    <div class="navlinks">
+      <a href="/work">Work</a>
+      <a href="/about">About</a>
+      <a href="/insights">Writing</a>
+      <a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </div>
+    <a class="btn btn-ghost btn-sm" href="/contact" onclick="gtag('event','contact',{'location':'nav'})">Email me</a>
+  </div>
+</nav>
+
+<main id="main">
+<header class="page-hero demo-hero">
+  <div class="wrap">
+    <p class="art-back"><a class="backlink" href="/projects/shiftflow">ShiftFlow case study</a></p>
+    <h1>ShiftFlow sandbox: <span class="grad">break the rules, watch them get caught</span></h1>
+    <p class="lead">In ShiftFlow, AI drafts the roster and plain code checks every rule before a manager sees it. This sandbox runs that checking layer on a fictional café team for one week. Change any shift and the checks run again.</p>
+  </div>
+</header>
+
+<section class="demo-sec">
+  <div class="wrap">
+    <div id="sf-demo" class="sf">
+      <div class="sf-bar">
+        <div class="sf-presets" role="group" aria-label="Start from">
+          <button type="button" class="ms-tab" data-preset="mistakes"><b>Draft with mistakes</b><span>Seven typical errors</span></button>
+          <button type="button" class="ms-tab" data-preset="built"><b>Code-built draft</b><span>Built by the rules engine</span></button>
+          <button type="button" class="ms-tab" data-preset="empty"><b>Empty week</b><span>Build it yourself</span></button>
+        </div>
+      </div>
+      <div class="sf-status"><p id="sf-sum" class="sf-sum" aria-live="polite"></p><p id="sf-budget" class="sf-budgetline"></p></div>
+      <div class="sf-main">
+        <div><p class="sf-legend" id="sf-legend"></p><div class="sf-scroll" tabindex="0" aria-label="Week schedule, scrolls sideways on small screens"><table id="sf-grid" class="sf-grid"></table></div></div>
+        <aside class="sf-side">
+          <h2>Checks</h2>
+          <ol id="sf-issues" class="sf-issues"></ol>
+        </aside>
+      </div>
+
+      <div class="sf-breaks" id="sf-breaks">
+        <h2>Break planner</h2>
+        <p class="sf-rule">Shifts of 7 hours or more get two 30-minute breaks, 6 hours one 30-minute break, 4 to 5 hours one 15-minute break. Two people in the same role can’t be on break together, and their breaks need 15 minutes between them for the handover.</p>
+        <div class="sf-days" id="sf-days" role="group" aria-label="Day"></div>
+        <div id="sf-clashes" class="sf-clashes" aria-live="polite"></div>
+        <div class="ms-actions"><button type="button" class="btn btn-ghost btn-sm" id="sf-spread">Spread breaks automatically</button><button type="button" class="btn btn-ghost btn-sm" id="sf-resetb">Reset this day</button></div>
+        <div class="sf-axis" aria-hidden="true"><span style="left:0">6:00</span><span style="left:24.24%">10:00</span><span style="left:48.48%">14:00</span><span style="left:72.73%">18:00</span><span style="left:100%">22:30</span></div>
+        <div id="sf-timeline" class="sf-timeline"></div>
+      </div>
+
+      <div class="demo-how">
+        <h2>What’s real and what isn’t</h2>
+        <ul>
+          <li><b>Fictional:</b> the café, the twelve people, their contracts, availability and the rules’ numbers. Nothing here comes from a real team or employer.</li>
+          <li><b>Hand-made:</b> the “Draft with mistakes”. It is a clean week with seven typical errors dropped in, to show what the checks catch. It was not produced by an AI.</li>
+          <li><b>The approach is real:</b> in ShiftFlow the AI only drafts. Every rule a person relies on (hours, rest, availability, time off, who works with whom, coverage, breaks) is checked by deterministic code like this, so the same week always gets the same answer.</li>
+          <li><b>Runs in your browser:</b> no AI calls, no server, nothing saved. Reload to start again.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand brand-sm brand-name has-icon" href="/"><img class="brand-icon" src="/assets/icons/brand-target-64.webp" srcset="/assets/icons/brand-target-64.webp 1x, /assets/icons/brand-target-128.webp 2x" width="32" height="32" alt="">Abhay Kumar</a>
+    <div class="flinks">
+      <a href="/work">Work</a><a href="/about">About</a><a href="/insights">Writing</a><a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="/contact">Contact</a><a href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ProductGurusAI" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="copy">© 2026 Abhay Kumar, Vancouver BC. Products built under the ProductGurus name.</div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=10" defer></script>
+<script src="/assets/demos/shiftflow-engine.js?v=1" defer></script>
+<script src="/assets/demos/shiftflow-demo.js?v=1" defer></script>
+</body>
+</html>

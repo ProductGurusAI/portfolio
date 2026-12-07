@@ -21,6 +21,10 @@ Résumé: https://productgurus.ai/abhay-kumar-resume.pdf
 - [GridSentinel](https://productgurus.ai/projects/gridsentinel): battery-free grid-edge outage sensor, validated concept, about CAD $95 per node
 - [HoneyWire](https://productgurus.ai/projects/honeywire): open-source tripwire kit for home and small-business networks (Linux sensor plus ESP32 radio); concept with PRD written, no interviews or prototype yet; 12 tripwires mapped, passive-only guardrails
 
+## Demos (run in the browser)
+- [ShiftFlow sandbox](https://productgurus.ai/demos/shiftflow): a fictional café team and one week; edit any shift and deterministic code re-checks contract hours, availability, time off, rest, coverage, budget and breaks
+- [Matchstick demo](https://productgurus.ai/demos/matchstick): three fictional résumé and job pairs; recorded model answers replayed, with the quote check and score running live from the extension's own code
+
 ## Writing
 - [The page that never hit the cache: a Next.js lab you can run](https://productgurus.ai/insights/the-page-that-never-hit-the-cache): reproducible Next.js 15 caching lab; cookies() and no-store make a route dynamic; three fixes measured, each alone insufficient
 - [Copy the Homework: Using a Competitor's Decisions as Free Discovery](https://productgurus.ai/insights/copy-the-homework-competitor-decisions-as-discovery)
