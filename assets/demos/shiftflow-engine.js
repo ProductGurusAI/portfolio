@@ -74,7 +74,8 @@
   }
 
   /* ---------- checks ---------- */
-  function check(draft) {
+  function check(draft, budget) {
+    var B = budget || BUDGET;
     var issues = [];
     function add(kind, msg, cells) { issues.push({ kind: kind, msg: msg, cells: cells || [] }); }
     TEAM.forEach(function (p) {
@@ -107,7 +108,7 @@
       });
     });
     var total = TEAM.reduce(function (t, p) { return t + weekHours(draft, p.id); }, 0);
-    if (total > BUDGET) add('budget', 'The week uses ' + total + ' h; the budget is ' + BUDGET + ' h.', []);
+    if (total > B) add('budget', 'The week uses ' + total + ' h; the budget is ' + B + ' h.', []);
     return { issues: issues, total: total };
   }
 
