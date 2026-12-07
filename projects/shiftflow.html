@@ -14,11 +14,11 @@
 </script>
 <!-- ===== PER-PAGE HEAD: rendered ===== -->
 <title>ShiftFlow PRO: AI Scheduler for Unionized Hourly Teams | Abhay Kumar</title>
-<meta name="description" content="Scheduling for unionized, hourly workforces. Guaranteed hours, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.">
+<meta name="description" content="Scheduling for unionized, hourly workforces. Contract rules, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.">
 <link rel="canonical" href="https://productgurus.ai/projects/shiftflow">
 <meta property="og:type" content="article">
 <meta property="og:title" content="ShiftFlow PRO: AI Scheduler for Unionized Hourly Teams">
-<meta property="og:description" content="Scheduling for unionized, hourly workforces. Guaranteed hours, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.">
+<meta property="og:description" content="Scheduling for unionized, hourly workforces. Contract rules, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.">
 <meta property="og:url" content="https://productgurus.ai/projects/shiftflow">
 <meta property="og:image" content="https://productgurus.ai/assets/shiftflow-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,7 +32,7 @@
   {
    "@type": "Article", "datePublished": "2026-07-03", "dateModified": "2026-10-01",
    "headline": "ShiftFlow PRO: case study",
-   "description": "Scheduling for unionized, hourly workforces. Guaranteed hours, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.",
+   "description": "Scheduling for unionized, hourly workforces. Contract rules, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.",
    "url": "https://productgurus.ai/projects/shiftflow",
    "image": "https://productgurus.ai/assets/shiftflow-og.jpg",
    "author": {
@@ -81,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=37">
+<link rel="stylesheet" href="/assets/site.css?v=39">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -121,7 +121,7 @@
 <div class="cs-wrap cs-summary-wrap">
 <div class="cta-box cs-summary" data-reveal="">
 <div class="kick">The 30-second version</div>
-<p class="cs-summary-p"><strong>Live at v2.5 and in active use.</strong> Rostering that took hours of spreadsheet work every pay period is now a generated draft the manager edits. Union rules and hour guarantees run as deterministic code, so the manager reviews a schedule that already complies.</p>
+<p class="cs-summary-p"><strong>Live at v2.5 and in active use.</strong> Rostering that took hours of spreadsheet work every pay period is now a generated draft the manager edits. Union and contract rules run as deterministic code, so the manager reviews a schedule that already complies.</p>
 </div>
 </div>
 </header>
@@ -143,7 +143,7 @@
 <div class="cs-sec" data-reveal="">
 <h2 id="the-problem">The problem</h2>
 <p class="cs-dek">A schedule is a constraint-satisfaction problem, done by hand</p>
-<p class="cs-p">Every pay period, a manager rebuilds the roster from scratch in a spreadsheet, reconciling contractual hour guarantees, shifting statutory-holiday hours, labour budgets, and role coverage all at once, entirely from memory and habit.</p>
+<p class="cs-p">Every pay period, a manager rebuilds the roster from scratch in a spreadsheet, reconciling contract rules, shifting statutory-holiday hours, labour budgets, and role coverage all at once, entirely from memory and habit.</p>
 <ul class="cs-list">
 <li>Guaranteed weekly hours are set by each contract and differ from person to person.</li>
 <li>Statutory holidays shift opening hours and require auto-populated <code class="cs-inline-code">STAT</code> shift codes.</li>
@@ -215,7 +215,7 @@
 <div class="cs-tr cs-th">
 <span>Requirement</span><span>Priority</span>
 </div>
-<div class="cs-tr"><span>Enforce configurable contractual hour guarantees on every generated draft</span><span class="cs-pri-text cs-pri-must">Must</span></div>
+<div class="cs-tr"><span>Enforce configurable contract rules on every generated draft</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Force structured JSON output (schedule + reasoning) from every supported LLM provider</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Auto-populate STAT shift codes and Sunday-style hours on designated holidays</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Run break generation client-side, deterministically, never delegated to the LLM</span><span class="cs-pri-text cs-pri-must">Must</span></div>
@@ -238,8 +238,8 @@
 <p>Direct client-to-API calls, designed to work across Gemini, Claude, and GPT models. Every response is forced into a structured JSON schema: a shift-code grid plus a plain-language rationale for every decision.</p>
 </div>
 <div class="card">
-<h3>Guaranteed-hours rules engine</h3>
-<p>Enforces contractual hour guarantees, statutory-holiday shift codes, and role coverage before a draft ever reaches the manager.</p>
+<h3>Contract rules engine</h3>
+<p>Enforces configurable contract rules, statutory-holiday shift codes, and role coverage before a draft ever reaches the manager.</p>
 </div>
 <div class="card">
 <h3>Break planner &amp; conflict checker</h3>
@@ -265,7 +265,7 @@
 <div class="cs-sec" data-reveal="">
 <h2 id="outcome">Outcome</h2>
 <p class="cs-dek">Compliance checks moved from memory into code</p>
-<p class="cs-p">ShiftFlow v2.5 is in active use. Every draft roster is checked against contractual hour guarantees, labour budget, statutory holidays and coverage rules before a manager sees it, so the manager reviews a schedule that already complies. Break planning and sick-call coverage run as client-side heuristics, so the tool keeps working if an AI provider fails. Roster data and API keys stay in the browser. There is no backend and no server-held personal information.</p>
+<p class="cs-p">ShiftFlow v2.5 is in active use. Every draft roster is checked against contract rules, labour budget, statutory holidays and coverage rules before a manager sees it, so the manager reviews a schedule that already complies. Break planning and sick-call coverage run as client-side heuristics, so the tool keeps working if an AI provider fails. Roster data and API keys stay in the browser. There is no backend and no server-held personal information.</p>
 <div class="stats cs-stats">
 <div class="stat"><b>v2.5</b><span>Live and in active use</span></div>
 <div class="stat"><b>4</b><span>Rule families checked before a manager sees a draft</span></div>

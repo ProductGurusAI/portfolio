@@ -275,6 +275,7 @@
   if (window.scrollY < 40) assemble();
   else snapTo(poseFor(window.scrollY));
   if (replay) replay.addEventListener('click', function () {
+    var hero = board.closest('.hero-dark'); if (hero) hero.scrollLeft = 0;   // never leave the hero shifted sideways
     if (window.scrollY > 0) window.scrollTo(0, 0);
     assemble();
   });

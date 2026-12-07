@@ -29,6 +29,6 @@ Résumé: https://productgurus.ai/abhay-kumar-resume.pdf
 - [How to Write User Stories with Acceptance Criteria Engineers Can Build From](https://productgurus.ai/insights/user-stories-with-acceptance-criteria)
 - [How to Size a Market Before You Build (TAM, SAM, SOM Without Fooling Yourself)](https://productgurus.ai/insights/market-sizing-tam-sam-som-before-you-build)
 - [How to run product discovery before building an MVP](https://productgurus.ai/insights/product-discovery-before-building-an-mvp)
-- [Fractional product manager vs agency vs full-time hire](https://productgurus.ai/insights/fractional-product-manager-vs-agency-vs-full-time)
-- [How much does an MVP cost to build in Canada?](https://productgurus.ai/insights/how-much-does-an-mvp-cost-in-canada)
+- [Fractional PM, agency or full-time: what each one can't give a product](https://productgurus.ai/insights/fractional-product-manager-vs-agency-vs-full-time)
+- [What makes an MVP expensive: five decisions a product owner controls](https://productgurus.ai/insights/how-much-does-an-mvp-cost-in-canada)
 - [Why ShiftFlow's break planner refuses to use AI](https://productgurus.ai/insights/why-shiftflow-breaks-are-not-ai)

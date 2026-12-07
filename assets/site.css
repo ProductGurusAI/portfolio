@@ -104,7 +104,7 @@ section{padding:var(--sec) 0}
 .sec-head .lead{color:var(--text-2)}
 
 /* homepage hero: cream, big type, real product */
-.hero-dark{background:var(--bg);color:var(--text);padding:var(--s-20) 0 var(--s-16);position:relative;overflow:hidden;border-bottom:var(--edge)}
+.hero-dark{background:var(--bg);color:var(--text);padding:var(--s-20) 0 var(--s-16);position:relative;overflow:hidden;overflow:clip;border-bottom:var(--edge)}
 .hero-dark .wrap{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--s-16);align-items:center}
 .hero-dark h1{color:var(--text)}
 .hero-dark .grad{color:inherit}
@@ -112,6 +112,7 @@ section{padding:var(--sec) 0}
 .hero-dark .badge,.hero-dark span.badge{margin-bottom:var(--s-6)}
 .hero-dark span.badge i{display:none}
 .hero-meta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-6);margin-top:var(--s-8);font-family:var(--font-body);font-size:var(--fs-label);font-weight:500;color:var(--muted)}
+.hero-dark .hero-note{margin:var(--s-3) 0 0;font-size:var(--fs-label);line-height:1.5;color:var(--muted);max-width:56ch}
 .hero-shot{position:relative;align-self:center}
 .hero-shot img{display:block;width:100%;border:var(--edge);box-shadow:var(--off-lg) var(--off-lg) 0 var(--ink);background:var(--night)}
 .hero-cap{position:absolute;left:-14px;bottom:-18px;background:var(--action);border:var(--edge);box-shadow:4px 4px 0 var(--ink);padding:8px 12px;font-weight:700;font-size:var(--fs-label)}
@@ -338,7 +339,7 @@ details p{animation:rise .3s ease both}
 .pg-post{border-top:0;border-bottom:1px solid var(--hair);padding:var(--s-6) 0}
 .pg-post .pg-postmeta{display:flex;flex-wrap:wrap;gap:var(--s-3);align-items:center;margin-bottom:var(--s-3)}
 .pg-postdate{font-family:var(--font-body);font-size:var(--fs-label);color:var(--muted);letter-spacing:0}
-.pg-post h2{font-size:1.6rem;line-height:1.15;margin:0 0 var(--s-3)}
+.pg-post h2,.pg-post h3{font-size:1.6rem;line-height:1.15;margin:0 0 var(--s-3)}
 .pg-post p{color:var(--text-2);font-size:1rem;line-height:1.55;margin:0;max-width:62ch}
 footer .pg-fbrand{font-size:1rem}
 
