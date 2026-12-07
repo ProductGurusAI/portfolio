@@ -583,7 +583,7 @@
 
       <!-- TAB content 5: Prompt Compiler -->
       <section class="tab-content" id="tab-prompt-compiler">
-        <div class="card-grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem; width: 100%;">
+        <div class="card-grid" style="grid-template-columns: minmax(0, 1fr); gap: 1.5rem; width: 100%; max-width: 640px;">
           
           <!-- Direct Gemini API Scheduler Panel -->
           <div class="glass-panel" style="display: flex; flex-direction: column; height: 100%;">
@@ -647,8 +647,8 @@
             </div>
           </div>
 
-          <!-- Manual Prompt Compiler Panel -->
-          <div class="glass-panel" style="display: flex; flex-direction: column; height: 100%;">
+          <!-- Manual Prompt Compiler Panel (hidden; the prompt is still compiled here for the AI call) -->
+          <div class="glass-panel" hidden style="display: none;">
             <div class="panel-header-action mb-4" style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem;">
               <div>
                 <h3 class="panel-subtitle">Manual Copy Prompt (Fallback)</h3>
