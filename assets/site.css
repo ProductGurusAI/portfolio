@@ -802,7 +802,10 @@ html.mark-snap .mark path{transition:none}
 .svcfam .head .piece::after{content:'';position:absolute;left:0;bottom:0;width:80px;height:14px;background:radial-gradient(closest-side,var(--icon-shadow),transparent);z-index:-1}
 .svcfam .head .piece img{position:relative}
 .svcfam .head .piece img{display:block;height:112px;width:auto;transform-origin:50% 100%}
-/* on hover or focus each piece makes its own chess move (site.js): pawn and king step, rook and queen glide, bishop arcs, knight leaps an L */
+/* on hover or focus each piece makes its own chess move: in 3D where WebGL runs (assets/chess3d.js), otherwise as a flat move (site.js) */
+.svcfam .head .piece-cv{position:absolute;bottom:0;pointer-events:none}
+.svcfam .head .piece-3d img{visibility:hidden}
+.svcfam .head .piece-3d::after{display:none}
 .svcfam .head .move{margin:var(--s-3) 0 0;font-family:var(--font-serif);font-style:italic;font-size:1.2rem;line-height:1.35;color:var(--text)}
 .svcfam .head .move b{font-family:var(--font-body);font-style:normal;font-weight:700;font-size:var(--fs-label);letter-spacing:0;margin-right:4px}
 .svc .svcfam:first-child .head .move{color:var(--ink)}

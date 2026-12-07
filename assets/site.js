@@ -179,6 +179,7 @@
     });
     var a = null;
     function go(forward) {
+      if (card.hasAttribute('data-chess3d')) return;   // the 3D piece has taken over
       if (!a) {
         if (!forward) return;
         var opt = { duration: m.ms, fill: 'both' };
@@ -192,4 +193,26 @@
     card.addEventListener('focusin', function () { go(true); });
     card.addEventListener('focusout', function (e) { if (!card.contains(e.relatedTarget) && !card.matches(':hover')) go(false); });
   });
+})();
+
+/* Load the 3D chess pieces when the six cards come near the screen. If WebGL or modules aren't
+   available, nothing happens and the flat moves above stay. */
+(function () {
+  'use strict';
+  var svc = document.querySelector('.svc'); if (!svc || !document.querySelector('.svcfam .piece')) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('noModule' in HTMLScriptElement.prototype)) return;
+  var done = false;
+  function load() {
+    if (done) return; done = true;
+    if ('requestIdleCallback' in window) requestIdleCallback(add, { timeout: 1500 }); else setTimeout(add, 200);
+  }
+  function add() {
+    var s = document.createElement('script'); s.type = 'module'; s.src = '/assets/chess3d.js?v=1';
+    document.head.appendChild(s);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: '500px 0px' });
+    io.observe(svc);
+  } else load();
 })();
