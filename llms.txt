@@ -22,7 +22,7 @@ Résumé: https://productgurus.ai/abhay-kumar-resume.pdf
 - [HoneyWire](https://productgurus.ai/projects/honeywire): open-source tripwire kit for home and small-business networks (Linux sensor plus ESP32 radio); concept with PRD written, no interviews or prototype yet; 12 tripwires mapped, passive-only guardrails
 
 ## Demo (runs in the browser)
-- [ShiftFlow sandbox](https://productgurus.ai/demos/shiftflow): a fictional café team and one week; edit any shift and deterministic code re-checks contract hours, availability, time off, rest, coverage, budget and breaks
+- [ShiftFlow PRO demo](https://productgurus.ai/demos/shiftflow): the full scheduling app with a fictional café team and one week; the rules engine or an AI drafts the roster, and code checks contract hours, availability, time off, rest, lead coverage, budget and breaks. One free AI draft per visitor per week
 
 ## Writing
 - [The page that never hit the cache: a Next.js lab you can run](https://productgurus.ai/insights/the-page-that-never-hit-the-cache): reproducible Next.js 15 caching lab; cookies() and no-store make a route dynamic; three fixes measured, each alone insufficient
