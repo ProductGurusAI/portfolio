@@ -150,17 +150,46 @@
   }
 })();
 
-/* Six cards: the chess piece makes one full turn when its card is hovered or focused. The turn always
-   finishes, even if the pointer leaves early, and won't restart until it has. */
+/* Six cards: on hover or focus each chess piece makes its own move, then walks back when you leave.
+   Pawn and king take one step, rook and queen glide, the bishop arcs, the knight leaps an L.
+   Each frame is [time, x, y, tilt in degrees, shadow width]; the shadow (the piece's ::after) stays
+   on the ground and shrinks while the piece is in the air. */
 (function () {
   'use strict';
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (typeof Element.prototype.animate !== 'function') return;
+  var MOVES = {
+    pawn:   { ms: 460, f: [[0, 0, 0, 0, 80], [.5, 6, -9, 3, 62], [1, 12, 0, 0, 80]] },
+    king:   { ms: 480, f: [[0, 0, 0, 0, 80], [.5, 5, -7, 2, 66], [1, 10, 0, 0, 80]] },
+    rook:   { ms: 560, f: [[0, 0, 0, 0, 80], [.18, -2, 0, -1.5, 80], [.8, 24, 0, 1.5, 80], [1, 22, 0, 0, 80]] },
+    queen:  { ms: 620, f: [[0, 0, 0, 0, 80], [.18, -3, 0, -2, 80], [.8, 30, 0, 2, 80], [1, 28, 0, 0, 80]] },
+    bishop: { ms: 560, f: [[0, 0, 0, 0, 80], [.5, 11, -15, 6, 58], [.85, 21, -1, 1, 78], [1, 20, 0, 0, 80]] },
+    knight: { ms: 700, f: [[0, 0, 0, 0, 80], [.35, 0, -24, -6, 50], [.7, 20, -24, 8, 50], [1, 20, 0, 0, 80]] }
+  };
+  var EASE = 'cubic-bezier(.4,0,.2,1)';
   Array.prototype.forEach.call(document.querySelectorAll('.svcfam'), function (card) {
-    var img = card.querySelector('.piece img'); if (!img) return;
-    function turn() { if (!img.classList.contains('spin')) img.classList.add('spin'); }
-    img.addEventListener('animationend', function () { img.classList.remove('spin'); });
-    img.addEventListener('animationcancel', function () { img.classList.remove('spin'); });
-    card.addEventListener('mouseenter', turn);
-    card.addEventListener('focusin', turn);
+    var piece = card.querySelector('.piece'), img = piece && piece.querySelector('img');
+    var kind = piece && (piece.className.match(/piece-(\w+)/) || [])[1], m = MOVES[kind];
+    if (!img || !m) return;
+    var body = m.f.map(function (k) {
+      return { offset: k[0], easing: EASE, transform: 'translate(' + k[1] + 'px,' + k[2] + 'px) rotate(' + k[3] + 'deg)' };
+    });
+    var ground = m.f.map(function (k) {
+      return { offset: k[0], easing: EASE, transform: 'translateX(' + k[1] + 'px) scale(' + (k[4] / 80).toFixed(3) + ')' };
+    });
+    var a = null;
+    function go(forward) {
+      if (!a) {
+        if (!forward) return;
+        var opt = { duration: m.ms, fill: 'both' };
+        a = [img.animate(body, opt), piece.animate(ground, Object.assign({ pseudoElement: '::after' }, opt))];
+        return;
+      }
+      if ((a[0].playbackRate > 0) !== forward) a.forEach(function (x) { x.reverse(); });
+    }
+    card.addEventListener('pointerenter', function () { go(true); });
+    card.addEventListener('pointerleave', function () { if (!card.contains(document.activeElement)) go(false); });
+    card.addEventListener('focusin', function () { go(true); });
+    card.addEventListener('focusout', function (e) { if (!card.contains(e.relatedTarget) && !card.matches(':hover')) go(false); });
   });
 })();

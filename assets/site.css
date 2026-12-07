@@ -798,14 +798,12 @@ html.mark-snap .mark path{transition:none}
 @media (prefers-reduced-motion:reduce){.hero-board{animation:none}.mark-replay{display:none}}
 
 /* ===== Six cards as chess pieces: one piece per skill, shared ground line so heights compare like a real set ===== */
-.svcfam .head .piece{display:flex;align-items:flex-end;justify-content:center;width:80px;height:118px;margin:0 0 var(--s-4);padding-bottom:6px;background:radial-gradient(closest-side,var(--icon-shadow),transparent) no-repeat 50% 100%/80px 14px;transition:background-size .25s cubic-bezier(.2,.8,.2,1)}
-.svcfam .head .piece img{display:block;height:112px;width:auto;transition:translate .25s cubic-bezier(.2,.8,.2,1)}
-.svcfam:hover .head .piece img,.svcfam:focus-within .head .piece img{translate:0 -8px}
-.svcfam:hover .head .piece,.svcfam:focus-within .head .piece{background-size:60px 11px}
-/* one full turn on its own axis when the card is hovered or focused (site.js adds .spin, removes it when the turn ends) */
-.svcfam .head .piece img.spin{animation:piece-turn .9s cubic-bezier(.45,.05,.25,1)}
-@keyframes piece-turn{from{transform:perspective(520px) rotateY(0)}to{transform:perspective(520px) rotateY(360deg)}}
+.svcfam .head .piece{display:flex;align-items:flex-end;justify-content:center;width:80px;height:118px;margin:0 0 var(--s-4);padding-bottom:6px;position:relative;isolation:isolate}
+.svcfam .head .piece::after{content:'';position:absolute;left:0;bottom:0;width:80px;height:14px;background:radial-gradient(closest-side,var(--icon-shadow),transparent);z-index:-1}
+.svcfam .head .piece img{position:relative}
+.svcfam .head .piece img{display:block;height:112px;width:auto;transform-origin:50% 100%}
+/* on hover or focus each piece makes its own chess move (site.js): pawn and king step, rook and queen glide, bishop arcs, knight leaps an L */
 .svcfam .head .move{margin:var(--s-3) 0 0;font-family:var(--font-serif);font-style:italic;font-size:1.2rem;line-height:1.35;color:var(--text)}
 .svcfam .head .move b{font-family:var(--font-body);font-style:normal;font-weight:700;font-size:var(--fs-label);letter-spacing:0;margin-right:4px}
 .svc .svcfam:first-child .head .move{color:var(--ink)}
-@media (prefers-reduced-motion:reduce){.svcfam .head .piece,.svcfam .head .piece img{transition:none}.svcfam:hover .head .piece img,.svcfam:focus-within .head .piece img{translate:none}.svcfam:hover .head .piece,.svcfam:focus-within .head .piece{background-size:80px 14px}.svcfam .head .piece img.spin{animation:none}}
+
