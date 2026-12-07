@@ -696,3 +696,16 @@ html.js .svc:not(.playing) .fi *,html.js .svc:not(.playing) .fi::after{animation
 .j-sum-in{display:flex;align-items:center;gap:12px}
 .j-sum-t{min-width:0}
 .j-ico{flex:none;width:40px;height:40px;filter:drop-shadow(0 3px 3px var(--icon-shadow-soft))}
+
+/* big hero icons on every page but home (2026-12-07). Page heroes reuse .page-icon; the narrow-column
+   case-study and article heroes put .hero-side in the right gutter when there is room. */
+.hero-side{display:none}
+@media (min-width:1240px){
+  .hero-side{display:block;position:absolute;z-index:1;top:50%;--g:calc((100% - 868px) / 2);--w:clamp(150px,calc(var(--g) - 80px),230px);
+    width:var(--w);height:auto;right:calc((var(--g) - var(--w)) / 2);translate:0 -50%;rotate:-8deg;padding-bottom:20px;
+    background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/70% 20px;
+    filter:drop-shadow(0 10px 10px var(--icon-shadow-soft))}
+  .art-hero .hero-side{--g:calc((100% - 828px) / 2)}
+  .cs-hero .cs-mark-ico{display:none}
+}
+@media (min-width:961px){.page-hero .wrap:has(.page-icon) h1{max-width:calc(100% - clamp(220px,24vw,320px))}.page-hero h1 .grad{white-space:nowrap}}
