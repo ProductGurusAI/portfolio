@@ -592,6 +592,7 @@ footer .brand-name::before{border-color:var(--paper)}
 .fi .caret{position:absolute;z-index:2;left:49px;top:47px;width:3px;height:11px;background:var(--ink);rotate:-8deg;opacity:0}
 :root{--puff-core:rgba(236,233,226,.95);--puff-mid:rgba(140,136,128,.55)}
 
+html.js .svc:not(.playing) .fi *,html.js .svc:not(.playing) .fi::after{animation-play-state:paused}
 @media (prefers-reduced-motion:no-preference){
   .fi-discovery .fi-img{transform-origin:38% 38%;animation:fi-focus 3.4s ease-in-out infinite}
   .fi-discovery::after{animation:fi-focus-sh 3.4s ease-in-out infinite}

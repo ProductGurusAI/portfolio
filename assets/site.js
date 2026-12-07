@@ -102,4 +102,10 @@
       document.querySelectorAll('.pg-wcard').forEach(function(c){ c.classList.toggle('hide', f !== 'all' && c.getAttribute('data-cat') !== f); });
     }); });
   }
+
+  /* Six-card icons: only animate while the section is on screen. */
+  var svc = document.querySelector('.svc');
+  if (svc && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) { en.forEach(function (e) { svc.classList.toggle('playing', e.isIntersecting); }); }, { rootMargin: '80px' }).observe(svc);
+  } else if (svc) { svc.classList.add('playing'); }
 })();

@@ -46,6 +46,11 @@
 
   copy.addEventListener('click', function () {
     var t = addr.textContent;
-    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { copy.textContent = 'Copied'; setTimeout(function () { copy.textContent = 'Copy address'; }, 1800); });
+    function done(ok) { copy.textContent = ok ? 'Copied' : 'Select and copy it above'; setTimeout(function () { copy.textContent = 'Copy address'; }, 2200); }
+    function fallback() {
+      try { var r = document.createRange(); r.selectNodeContents(addr); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); done(document.execCommand('copy')); }
+      catch (e) { done(false); }
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(function () { done(true); }, fallback); else fallback();
   });
 })();
