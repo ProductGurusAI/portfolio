@@ -4,13 +4,13 @@
  * Hallmark · waive 37 · JetBrains Mono runs only inside <code> and the case-study code figure · the fourth family is the code sample's own voice
  * Hallmark · waive 24b · the 4pt scale holds at --s-1..--s-20; the odd 10/14px values are optical nudges on labels and buttons kept from v3 · a measured system, not a default
  * Hallmark · dismissed 3 · the amber rule beside a pull quote and the ink rule beside a dek are the v3 editorial marks, set once per article · they are not a card stripe
- * Hallmark · dismissed F19 · Bricolage 800 for display, Inter 400/500/600/700 for body, labels, links and buttons · the v3 system Abhay approved
+ * Hallmark · dismissed F19 · Bricolage 800 for display, Source Sans 3 400/500/600/700 for body, labels, links and buttons · the v3 system Abhay approved
  * Hallmark · dismissed F15 · 1200px pages and a 980px article measure · long reading gets a narrower column on purpose
  * Hallmark · dismissed 58 · the word counts are the owner's, every figure traces to a case study; a copy cut is a separate decision for Abhay */
 /* ProductGurus v3: cream paper, ink, flat amber, hard edges. Tokens + components. */
 /* Self-hosted fonts (SIL Open Font License). Latin subsets only. */
 @font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:200 900;font-display:swap;src:url(/assets/fonts/source-sans-3-latin-wght-normal.woff2) format('woff2')}
 @font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2')}
 :root{
@@ -37,7 +37,7 @@
 --icon-shadow:rgba(20,20,18,.30);
 --icon-shadow-soft:rgba(20,20,18,.14);
   /* type */
-  --font-display:'Bricolage Grotesque',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif; --font-serif:'Instrument Serif',Georgia,serif; --font-mono:'JetBrains Mono',ui-monospace,monospace;
+  --font-display:'Bricolage Grotesque',system-ui,sans-serif; --font-body:'Source Sans 3',system-ui,sans-serif; --font-serif:'Instrument Serif',Georgia,serif; --font-mono:'JetBrains Mono',ui-monospace,monospace;
   /* spacing (4pt) */
   --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:20px; --s-6:24px; --s-8:32px; --s-10:40px; --s-12:48px; --s-14:56px; --s-16:64px; --s-20:80px; --s-24:96px;
   --sec:var(--s-24);
@@ -693,5 +693,6 @@ html.js .svc:not(.playing) .fi *,html.js .svc:not(.playing) .fi::after{animation
 /* product icons: case-study heroes and work-table rows (2026-12-07) */
 .cs-mark.cs-mark-ico{width:auto;height:auto;background:none;border:0;box-shadow:none;padding-bottom:14px;background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/62px 12px}
 .cs-mark-ico img{display:block;width:88px;height:88px;filter:drop-shadow(0 6px 6px var(--icon-shadow-soft));rotate:-6deg}
-.j-ico{float:left;width:40px;height:40px;margin:1px 0 0 0;filter:drop-shadow(0 3px 3px var(--icon-shadow-soft))}
-.j-sum a,.j-sum span{margin-left:52px}
+.j-sum-in{display:flex;align-items:center;gap:12px}
+.j-sum-t{min-width:0}
+.j-ico{flex:none;width:40px;height:40px;filter:drop-shadow(0 3px 3px var(--icon-shadow-soft))}
