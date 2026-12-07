@@ -779,7 +779,7 @@ html.js .hero-dark:not(.playing)::before,html.js .page-hero:not(.playing)::befor
 .mark-slot{position:relative;aspect-ratio:1;background:var(--card);border:var(--edge);box-shadow:var(--off-lg) var(--off-lg) 0 var(--ink);background-image:linear-gradient(var(--hair) 1px,transparent 1px),linear-gradient(90deg,var(--hair) 1px,transparent 1px);background-size:10% 10%;background-position:-1px -1px}
 .mark{display:block;width:100%;height:100%;overflow:visible}
 .mark-slot>.mark{position:absolute;inset:7%;width:86%;height:86%}
-.mark path{stroke-width:.6;vector-effect:non-scaling-stroke;transform-box:view-box;transform-origin:0 0;transition:transform .72s cubic-bezier(.3,.7,.2,1),fill .4s ease,stroke .4s ease}
+.mark path{stroke-width:.6;vector-effect:non-scaling-stroke;transform-box:view-box;transform-origin:0 0;transition:transform .8s cubic-bezier(.65,0,.3,1),fill .45s ease,stroke .45s ease}
 .hero-board figcaption{display:flex;justify-content:space-between;align-items:center;gap:var(--s-4);margin-top:var(--s-5);font-size:var(--fs-label);color:var(--muted)}
 .mark-replay{font:inherit;font-weight:600;color:var(--text);background:none;border:0;border-bottom:2px solid var(--action);padding:6px 0;min-height:32px;cursor:pointer;flex:none}
 .mark-replay:hover{border-bottom-color:var(--ink)}
@@ -787,11 +787,14 @@ html.js .hero-dark:not(.playing)::before,html.js .page-hero:not(.playing)::befor
 html.mark-on .mark-dock{display:block;width:52px;height:52px;margin-left:auto;flex:none}
 html.mark-on .nav .btn{margin-left:0}
 .mark-replay{display:none}html.mark-on .mark-replay{display:inline-block}
-.mark-fly{position:fixed;left:0;top:0;z-index:60;pointer-events:none;transform-origin:0 0;will-change:transform}
+.mark-fly{position:fixed;left:0;top:0;z-index:60;pointer-events:none;transform-origin:0 0;opacity:0;will-change:transform,opacity}
+.mark-dock .mark,.mark-dock-ph .mark{opacity:0}
+.mark-dock-ph{display:none;position:absolute;pointer-events:none}
+html.mark-on .nav .brand{position:relative}
 html.mark-snap .mark path{transition:none}
 @media (min-width:1001px){.hero-dark .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.hero-board{max-width:440px;justify-self:end;width:100%}}
 @media (max-width:1000px){.hero-board{max-width:420px}}
-@media (max-width:720px){html.mark-on .mark-dock{display:none}html.mark-on .nav .btn{margin-left:auto}.hero-board{max-width:300px}}
+@media (max-width:720px){html.mark-on .mark-dock{display:none}html.mark-on .mark-dock-ph{display:block}html.mark-on .nav .btn{margin-left:auto}.hero-board{max-width:300px}}
 @media (prefers-reduced-motion:reduce){.hero-board{animation:none}.mark-replay{display:none}}
 
 /* ===== Six cards as chess pieces: one piece per skill, shared ground line so heights compare like a real set ===== */
