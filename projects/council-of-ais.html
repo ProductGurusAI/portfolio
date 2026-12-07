@@ -17,12 +17,12 @@
 <meta name="description" content="An open-source engine that replaces AI subscriptions with one prepaid budget, routing each task to the cheapest capable model. Built by a council of AIs.">
 <link rel="canonical" href="https://productgurus.ai/projects/council-of-ais">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Council of AIs · Budget-Driven Multi-Model Router Case Study">
+<meta property="og:title" content="Council of AIs: Budget-Driven Multi-Model Router Case Study">
 <meta property="og:description" content="An open-source engine that replaces AI subscriptions with one prepaid budget, routing each task to the cheapest capable model.">
 <meta property="og:url" content="https://productgurus.ai/projects/council-of-ais">
 <meta property="og:image" content="https://productgurus.ai/assets/og-card.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Council of AIs · Budget-Driven Multi-Model Router Case Study">
+<meta name="twitter:title" content="Council of AIs: Budget-Driven Multi-Model Router Case Study">
 <meta name="twitter:description" content="An open-source engine that replaces AI subscriptions with one prepaid budget.">
 <meta name="twitter:image" content="https://productgurus.ai/assets/og-card.png?v=2">
 <script type="application/ld+json">
@@ -31,7 +31,7 @@
  "@graph": [
   {
    "@type": "Article", "datePublished": "2026-07-13", "dateModified": "2026-07-13",
-   "headline": "Council of AIs — case study",
+   "headline": "Council of AIs: case study",
    "description": "An open-source engine that replaces AI subscriptions with a single prepaid budget, routing each task to the cheapest capable model. Built by a council of AIs: Claude Fable 5 as architect and verifier, Gemini as builder.",
    "url": "https://productgurus.ai/projects/council-of-ais",
    "image": "https://productgurus.ai/assets/og-card.png?v=2",
@@ -81,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=27">
+<link rel="stylesheet" href="/assets/site.css?v=28">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -106,16 +106,16 @@
 <div class="cs-wrap">
 <div class="cs-hero-top">
 <div class="cs-mark cs-mark-ico"><img src="/assets/icons/p-council-of-ais-96.webp" srcset="/assets/icons/p-council-of-ais-96.webp 1x, /assets/icons/p-council-of-ais-192.webp 2x" width="88" height="88" alt=""></div>
-<span class="badge">Open Source · In Production</span>
+<span class="badge">Open source, in production</span>
 </div>
 <h1>Council of AIs</h1>
 <div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated July 2026</div>
 <p class="lead">An open-source engine that replaces AI subscriptions with a single prepaid budget, routing each task to the cheapest model that can actually handle it. Trivial work goes to cheap models, high-stakes reasoning to premium ones, with spending limits enforced in code instead of trusted to a model.</p>
 <div class="cs-meta">
-<div><div class="cs-meta-k">My role</div><div class="cs-meta-v">Architect · Verifier</div></div>
-<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">In production · MIT</div></div>
-<div><div class="cs-meta-k">Stack</div><div class="cs-meta-v">Python · SQLite · MCP</div></div>
-<div><div class="cs-meta-k">AI providers</div><div class="cs-meta-v">Claude · Gemini · GPT</div></div>
+<div><div class="cs-meta-k">My role</div><div class="cs-meta-v">Architect and verifier</div></div>
+<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">In production, MIT licence</div></div>
+<div><div class="cs-meta-k">Stack</div><div class="cs-meta-v">Python, SQLite and MCP</div></div>
+<div><div class="cs-meta-k">AI providers</div><div class="cs-meta-v">Claude, Gemini and GPT</div></div>
 </div>
 </div>
 <div class="cs-wrap cs-summary-wrap">
@@ -186,11 +186,11 @@
 </g>
 <g>
 <rect class="node node-yellow node-thinker" height="34" rx="6" width="120" x="370" y="48"></rect>
-<text class="lbl lbl-accent cs-lbl-sm" x="430" y="69">Thinker · Premium</text>
+<text class="lbl lbl-accent cs-lbl-sm" x="430" y="69">Thinker, premium</text>
 </g>
 <g>
 <rect class="node node-teal node-explorer" height="34" rx="6" width="120" x="370" y="143"></rect>
-<text class="lbl lbl-teal cs-lbl-sm" x="430" y="164">Explorer · Mid</text>
+<text class="lbl lbl-teal cs-lbl-sm" x="430" y="164">Explorer, mid</text>
 </g>
 <g>
 <rect class="node node-escalation" height="34" rx="6" width="140" x="360" y="248"></rect>
@@ -274,12 +274,12 @@
 <p class="cs-p">I did not hand-code it, and I did not let one model generate the whole thing in one shot. I ran the project the way the product runs a task, using the same economics it preaches: premium reasoning only where it changes the outcome, cheap execution for the volume.</p>
 <div class="grid3 cs-grid">
 <div class="card">
-<div class="cs-avrow"><span class="cs-av">T</span><h3>Claude Fable 5 <span class="cs-sub">· Thinker</span></h3></div>
+<div class="cs-avrow"><span class="cs-av">T</span><h3>Claude Fable 5 <span class="cs-sub">(thinker)</span></h3></div>
 <p>Acted as principal architect. Wrote the spec, red-teamed its own design (it found six holes in its escalation logic worth fixing), reviewed every batch of code, and caught bugs that only surfaced against live API traffic.</p>
 <div class="cs-pain">Cheap input tokens make an elite reviewer affordable</div>
 </div>
 <div class="card">
-<div class="cs-avrow"><span class="cs-av">B</span><h3>Gemini <span class="cs-sub">· Builder</span></h3></div>
+<div class="cs-avrow"><span class="cs-av">B</span><h3>Gemini <span class="cs-sub">(builder)</span></h3></div>
 <p>Wrote the modules and the first pass of the tests, and iterated on them. Cheaper to run as the high-volume builder doing the bulk of the typing.</p>
 <div class="cs-pain">The build was itself a demonstration of the thesis</div>
 </div>
@@ -325,7 +325,7 @@
 <a class="card cs-rel" href="/projects/shiftflow">
 <span class="tag">Live</span>
 <span class="cs-rel-title">ShiftFlow PRO</span>
-<span class="cs-rel-desc">AI retail workforce scheduler with a deterministic compliance layer.</span>
+<span class="cs-rel-desc">AI scheduler for unionized hourly teams, with a deterministic compliance layer.</span>
 <span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/squint">
@@ -369,6 +369,6 @@
     <div class="copy">© 2026 Abhay Kumar, Vancouver BC. Products built under the ProductGurus name.</div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6" defer></script>
+<script src="/assets/site.js?v=7" defer></script>
 </body>
 </html>

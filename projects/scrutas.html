@@ -13,16 +13,16 @@
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
 <!-- ===== PER-PAGE HEAD: rendered ===== -->
-<title>Scrutas · Forensic Web Audit Platform Case Study | Abhay Kumar</title>
+<title>Scrutas: Forensic Web Audit Platform Case Study | Abhay Kumar</title>
 <meta name="description" content="A 23-module security, compliance & performance audit built on a two-stage, legally-defensible authorization model.">
 <link rel="canonical" href="https://productgurus.ai/projects/scrutas">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Scrutas · Forensic Web Audit Platform Case Study">
+<meta property="og:title" content="Scrutas: Forensic Web Audit Platform Case Study">
 <meta property="og:description" content="A 23-module security, compliance & performance audit built on a two-stage, legally-defensible authorization model.">
 <meta property="og:url" content="https://productgurus.ai/projects/scrutas">
 <meta property="og:image" content="https://productgurus.ai/assets/scrutas-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Scrutas · Forensic Web Audit Platform Case Study">
+<meta name="twitter:title" content="Scrutas: Forensic Web Audit Platform Case Study">
 <meta name="twitter:description" content="A 23-module security, compliance & performance audit platform.">
 <meta name="twitter:image" content="https://productgurus.ai/assets/scrutas-og.jpg">
 <script type="application/ld+json">
@@ -81,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=27">
+<link rel="stylesheet" href="/assets/site.css?v=28">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -113,7 +113,7 @@
 <p class="lead">A forensic web audit platform, architected around a two-stage authorization model that earns trust before asking for access, then turns findings into a legally defensible, engineer-ready audit.</p>
 <div class="cs-meta">
 <div><div class="cs-meta-k">My role</div><div class="cs-meta-v">Architecture → spec</div></div>
-<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">v1.0 · Live internally</div></div>
+<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">v1.0, live internally</div></div>
 <div><div class="cs-meta-k">Modules spec'd</div><div class="cs-meta-v">23 across 4 domains</div></div>
 <div><div class="cs-meta-k">Target</div><div class="cs-meta-v">Mid-market → enterprise</div></div>
 </div>
@@ -157,11 +157,11 @@
 <p class="cs-dek">Two buyers, one authorization problem</p>
 <div class="grid3 cs-grid">
 <div class="card">
-<div class="cs-avrow"><span class="cs-av">EC</span><h3>E-commerce / SaaS ops <span class="cs-sub">· Primary</span></h3></div>
+<div class="cs-avrow"><span class="cs-av">EC</span><h3>E-commerce / SaaS ops <span class="cs-sub">(primary)</span></h3></div>
 <p>CAD $50M–$500M GMV, in-house engineering, no dedicated security audit capacity. Needs findings in dollars and regulation, not just severity labels.</p>
 </div>
 <div class="card">
-<div class="cs-avrow"><span class="cs-av">AG</span><h3>Agencies &amp; consultancies <span class="cs-sub">· Secondary</span></h3></div>
+<div class="cs-avrow"><span class="cs-av">AG</span><h3>Agencies &amp; consultancies <span class="cs-sub">(secondary)</span></h3></div>
 <p>Deliver technical audits to clients; need a platform to underpin findings with defensible, structured data.</p>
 </div>
 </div>
@@ -228,12 +228,12 @@
 <p class="cs-dek">Lead with unauthenticated value. Convert with verified depth.</p>
 <div class="grid3 cs-grid">
 <div class="card">
-<div class="kick">Stage 1 · Open Reconnaissance</div>
+<div class="kick">Stage 1: Open Reconnaissance</div>
 <h3>Zero commitment, immediate value</h3>
 <p>Runs on public HTTP responses only: headers, CSP, SSL, script inventory, WCAG contrast. Delivers 3–5 high-impact findings in under 3 minutes, no account required.</p>
 </div>
 <div class="card">
-<div class="kick">Stage 2 · Verified Forensic Audit</div>
+<div class="kick">Stage 2: Verified Forensic Audit</div>
 <h3>Authorized, legally defensible, complete</h3>
 <p>Gated behind a cryptographic domain-verification header. All 23 modules run: authenticated flows, storage analysis, credential scanning, subdomain enumeration.</p>
 </div>
@@ -247,7 +247,7 @@
 <span class="cs-c-comment">// Nginx</span><br/>
 add_header <span class="cs-c-key">X-Scrutas-Verify</span> <span class="cs-c-val">"scr_abc123_[token]"</span>;<br/><br/>
 <span class="cs-c-comment">// token properties</span><br/>
-format: <span class="cs-c-val">scr_[domain-hash]_[random-256-bit-hex]</span> · validity: <span class="cs-c-val">72h</span> · reuse: <span class="cs-c-val">single-use</span>
+format: <span class="cs-c-val">scr_[domain-hash]_[random-256-bit-hex]</span>; validity: <span class="cs-c-val">72h</span>; reuse: <span class="cs-c-val">single-use</span>
 </div>
 </div>
 <div class="cs-sec" data-reveal="">
@@ -287,7 +287,7 @@ format: <span class="cs-c-val">scr_[domain-hash]_[random-256-bit-hex]</span> · 
 <a class="card cs-rel" href="/projects/shiftflow">
 <span class="tag">Live</span>
 <span class="cs-rel-title">ShiftFlow PRO</span>
-<span class="cs-rel-desc">AI retail workforce scheduler with a deterministic compliance layer.</span>
+<span class="cs-rel-desc">AI scheduler for unionized hourly teams, with a deterministic compliance layer.</span>
 <span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/squint">
@@ -331,6 +331,6 @@ format: <span class="cs-c-val">scr_[domain-hash]_[random-256-bit-hex]</span> · 
     <div class="copy">© 2026 Abhay Kumar, Vancouver BC. Products built under the ProductGurus name.</div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6" defer></script>
+<script src="/assets/site.js?v=7" defer></script>
 </body>
 </html>

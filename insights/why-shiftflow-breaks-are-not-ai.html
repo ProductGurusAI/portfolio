@@ -59,7 +59,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=27">
+<link rel="stylesheet" href="/assets/site.css?v=28">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -83,7 +83,7 @@
   <header class="art-hero">
 <img class="hero-side" src="/assets/icons/h-decision-256.webp" srcset="/assets/icons/h-decision-256.webp 256w, /assets/icons/h-decision-512.webp 512w" sizes="(max-width: 960px) 104px, 260px" width="256" height="256" alt="">
     <div class="art-prose">
-      <p data-reveal class="art-back"><a class="backlink" href="/insights">All insights</a></p>
+      <p data-reveal class="art-back"><a class="backlink" href="/insights">All writing</a></p>
       <!-- PER-POST: tag / date / read time -->
       <div data-reveal class="art-meta"><span>Decision moment</span><span>July 6, 2026</span><span>4 min read</span></div>
       <h1 data-reveal>Why ShiftFlow's break planner <span class="hl">refuses to use AI</span></h1>
@@ -104,14 +104,14 @@
 <p>ShiftFlow PRO is, by most descriptions, an AI product. It generates rosters for unionized hourly teams with an LLM at its core, designed to work across multiple providers. So the design decision people find most surprising is that the break planner, the feature that decides when every employee steps away from the floor, contains no AI at all. It's deterministic, client-side code, and it will stay that way.</p>
 
 <h2>The stakes hiding in a fifteen-minute break</h2>
-<p>A break schedule for a unionized team looks trivial until you read the collective agreement. Guaranteed hours differ by employment type. Two employees covering the same role can't be gone at once. An opener and a key holder have to be on the floor at specific times. Get it wrong and the cost isn't a UX bug. It's a contract breach, with real money and someone's trust attached.</p>
+<p>A break schedule for a unionized team looks trivial until you read the collective agreement. Guaranteed hours differ from contract to contract. Two employees covering the same role can't be gone at once. Critical roles have to be covered at specific times. Get it wrong and the cost isn't a UX bug. It's a contract breach, with real money and someone's trust attached.</p>
 <p>During discovery, I sat with the scheduling manager who rebuilt this roster from memory every pay period. What they feared wasn't inefficiency; they'd survived that for years. It was the <em>silent</em> mistake: the schedule that looks fine, gets published, and turns out to have under-scheduled someone with a guaranteed-hours contract.</p>
 
 <div class="art-pull">That's the test I now apply to every feature: if this goes wrong silently, who pays, and how much? If the answer is a real person, the model doesn't get the job.</div>
 
 <h2>Where the line actually sits</h2>
 <p>Generating a <em>draft</em> schedule is a perfect LLM task. The search space is huge, the constraints are many, and a human reviews every draft before publishing. The failure mode is "manager edits a bad suggestion," which costs minutes. So ShiftFlow happily sends roster generation to Gemini or Claude, forces the output into a strict JSON schema, and asks the model to explain its reasoning next to every decision.</p>
-<p>Compliance is the opposite shape of problem. The rules are few and they're absolute; nothing about them rewards creativity. An LLM doing this work is a probabilistic system performing arithmetic with a liability attached, and its failure mode is invisible until someone finds the breach. So the whole compliance layer (break allocation, coverage-overlap checks, the guaranteed-hours math) runs as plain deterministic code. Same inputs, same output, every time. A model update can't quietly change what a guaranteed-hours band means.</p>
+<p>Compliance is the opposite shape of problem. The rules are few and they're absolute; nothing about them rewards creativity. An LLM doing this work is a probabilistic system performing arithmetic with a liability attached, and its failure mode is invisible until someone finds the breach. So the whole compliance layer (break allocation, coverage-overlap checks, the guaranteed-hours math) runs as plain deterministic code. Same inputs, same output, every time. A model update can't quietly change what a guaranteed-hours rule means.</p>
 
 <h2>The rule, portable</h2>
 <p>Every product I've shipped since has the same split somewhere. In <a href="/projects/scrutas">Scrutas</a>, the audit modules that carry legal weight run deterministic checks and the AI writes the explanations. The rule of thumb I ended up with: let the model generate where a wrong answer is cheap and a human reviews it, and use boring code where a wrong answer is expensive and nobody's watching.</p>
@@ -149,6 +149,6 @@
     <div class="copy">© 2026 Abhay Kumar, Vancouver BC. Products built under the ProductGurus name.</div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6" defer></script>
+<script src="/assets/site.js?v=7" defer></script>
 </body>
 </html>

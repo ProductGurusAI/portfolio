@@ -17,12 +17,12 @@
 <meta name="description" content="Scheduling for unionized, hourly workforces. Guaranteed hours, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.">
 <link rel="canonical" href="https://productgurus.ai/projects/shiftflow">
 <meta property="og:type" content="article">
-<meta property="og:title" content="ShiftFlow PRO · AI Scheduler for Unionized Hourly Teams">
+<meta property="og:title" content="ShiftFlow PRO: AI Scheduler for Unionized Hourly Teams">
 <meta property="og:description" content="Scheduling for unionized, hourly workforces. Guaranteed hours, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.">
 <meta property="og:url" content="https://productgurus.ai/projects/shiftflow">
 <meta property="og:image" content="https://productgurus.ai/assets/shiftflow-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ShiftFlow PRO · AI Scheduler for Unionized Hourly Teams">
+<meta name="twitter:title" content="ShiftFlow PRO: AI Scheduler for Unionized Hourly Teams">
 <meta name="twitter:description" content="Scheduling for unionized, hourly workforces, with compliance checks in code.">
 <meta name="twitter:image" content="https://productgurus.ai/assets/shiftflow-og.jpg">
 <script type="application/ld+json">
@@ -81,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=27">
+<link rel="stylesheet" href="/assets/site.css?v=28">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -106,16 +106,16 @@
 <div class="cs-wrap">
 <div class="cs-hero-top">
 <div class="cs-mark cs-mark-ico"><img src="/assets/icons/p-shiftflow-96.webp" srcset="/assets/icons/p-shiftflow-96.webp 1x, /assets/icons/p-shiftflow-192.webp 2x" width="88" height="88" alt=""></div>
-<span class="badge">Live · In active use</span>
+<span class="badge">Live, in active use</span>
 </div>
 <h1>ShiftFlow PRO</h1>
 <div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated October 2026</div>
-<p class="lead">An AI-assisted scheduling tool for unionized, hourly workforces: retail, hospitality and healthcare support. It turns hours of manual spreadsheet work into a compliant, budget-aware roster for the pay period in minutes.</p>
+<p class="lead">An AI-assisted scheduling tool for unionized, hourly workforces. It turns hours of manual spreadsheet work into a compliant, budget-aware roster for the pay period in minutes.</p>
 <div class="cs-meta">
 <div><div class="cs-meta-k">My role</div><div class="cs-meta-v">Requirements → build</div></div>
-<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">v2.5.0 · Live</div></div>
+<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">v2.5.0, live</div></div>
 <div><div class="cs-meta-k">Stack</div><div class="cs-meta-v">Client-side JS + LLM APIs</div></div>
-<div><div class="cs-meta-k">AI providers</div><div class="cs-meta-v">Gemini · Claude</div></div>
+<div><div class="cs-meta-k">AI providers</div><div class="cs-meta-v">Gemini and Claude</div></div>
 </div>
 </div>
 <div class="cs-wrap cs-summary-wrap">
@@ -143,11 +143,11 @@
 <div class="cs-sec" data-reveal="">
 <h2 id="the-problem">The problem</h2>
 <p class="cs-dek">A schedule is a constraint-satisfaction problem, done by hand</p>
-<p class="cs-p">Every pay period, a manager rebuilds the roster from scratch in a spreadsheet, reconciling contractual hour guarantees, shifting statutory-holiday hours, labor budgets, and role coverage all at once, entirely from memory and habit.</p>
+<p class="cs-p">Every pay period, a manager rebuilds the roster from scratch in a spreadsheet, reconciling contractual hour guarantees, shifting statutory-holiday hours, labour budgets, and role coverage all at once, entirely from memory and habit.</p>
 <ul class="cs-list">
-<li>Guaranteed weekly hours differ by employment type, and each type has its own band.</li>
+<li>Guaranteed weekly hours are set by each contract and differ from person to person.</li>
 <li>Statutory holidays shift opening hours and require auto-populated <code class="cs-inline-code">STAT</code> shift codes.</li>
-<li>Coverage rules keep conflicting employees apart and guarantee critical roles (openers, key holders) are always staffed.</li>
+<li>Coverage rules keep conflicting employees apart and guarantee critical roles are always staffed.</li>
 <li>A missed hours guarantee is a contract breach, so the cost of a mistake is real, not cosmetic.</li>
 </ul>
 </div>
@@ -156,12 +156,12 @@
 <p class="cs-dek">Who the schedule actually serves</p>
 <div class="grid3 cs-grid">
 <div class="card">
-<div class="cs-avrow"><span class="cs-av">SM</span><h3>Scheduling Manager <span class="cs-sub">· Primary</span></h3></div>
+<div class="cs-avrow"><span class="cs-av">SM</span><h3>Scheduling Manager <span class="cs-sub">(primary)</span></h3></div>
 <p>Needs a compliant draft fast, a quick replacement during call-ins, and confidence that guarantees and budgets are met without doing the math themselves.</p>
 <div class="cs-pain">Pain: contract breaches from under-scheduling, budget overruns, split-shift math</div>
 </div>
 <div class="card">
-<div class="cs-avrow"><span class="cs-av">EM</span><h3>Employee <span class="cs-sub">· Indirect</span></h3></div>
+<div class="cs-avrow"><span class="cs-av">EM</span><h3>Employee <span class="cs-sub">(indirect)</span></h3></div>
 <p>Needs consistent scheduling patterns, fast approval on time-off, and confidence their availability window is actually respected.</p>
 <div class="cs-pain">Pain: inconsistent shifts, slow time-off turnaround</div>
 </div>
@@ -215,7 +215,7 @@
 <div class="cs-tr cs-th">
 <span>Requirement</span><span>Priority</span>
 </div>
-<div class="cs-tr"><span>Enforce configurable guaranteed-hour bands per employment type on every generated draft</span><span class="cs-pri-text cs-pri-must">Must</span></div>
+<div class="cs-tr"><span>Enforce configurable contractual hour guarantees on every generated draft</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Force structured JSON output (schedule + reasoning) from every supported LLM provider</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Auto-populate STAT shift codes and Sunday-style hours on designated holidays</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Run break generation client-side, deterministically, never delegated to the LLM</span><span class="cs-pri-text cs-pri-must">Must</span></div>
@@ -239,7 +239,7 @@
 </div>
 <div class="card">
 <h3>Guaranteed-hours rules engine</h3>
-<p>Enforces per-employment-type hour bands, statutory-holiday shift codes, and role coverage before a draft ever reaches the manager.</p>
+<p>Enforces contractual hour guarantees, statutory-holiday shift codes, and role coverage before a draft ever reaches the manager.</p>
 </div>
 <div class="card">
 <h3>Break planner &amp; conflict checker</h3>
@@ -258,14 +258,14 @@
 <div class="cs-code">
 <span class="cs-c-comment">// forced structured output</span>{<br/>
   <span class="cs-c-key">"schedule"</span>: [<span class="cs-c-val">{ "empId": "E07", "days": ["M","M","O","C","OFF","OFF","P"] }</span>],<br/>
-  <span class="cs-c-key">"reasoning"</span>: <span class="cs-c-val">"Kept both key holders off Sat together per coverage rule; E07 held at the full-time guarantee…"</span><br/>
+  <span class="cs-c-key">"reasoning"</span>: <span class="cs-c-val">"Kept two senior staff off Saturday together per coverage rule; E07 held at their contract minimum…"</span><br/>
 }
           </div>
 </div>
 <div class="cs-sec" data-reveal="">
 <h2 id="outcome">Outcome</h2>
 <p class="cs-dek">Compliance checks moved from memory into code</p>
-<p class="cs-p">ShiftFlow v2.5 is in active use. Every draft roster is checked against guaranteed-hour bands, labour budget, statutory holidays and coverage rules before a manager sees it, so the manager reviews a schedule that already complies. Break planning and sick-call coverage run as client-side heuristics, so the tool keeps working if an AI provider fails. Roster data and API keys stay in the browser. There is no backend and no server-held personal information.</p>
+<p class="cs-p">ShiftFlow v2.5 is in active use. Every draft roster is checked against contractual hour guarantees, labour budget, statutory holidays and coverage rules before a manager sees it, so the manager reviews a schedule that already complies. Break planning and sick-call coverage run as client-side heuristics, so the tool keeps working if an AI provider fails. Roster data and API keys stay in the browser. There is no backend and no server-held personal information.</p>
 <div class="stats cs-stats">
 <div class="stat"><b>v2.5</b><span>Live and in active use</span></div>
 <div class="stat"><b>4</b><span>Rule families checked before a manager sees a draft</span></div>
@@ -343,6 +343,6 @@
     <div class="copy">© 2026 Abhay Kumar, Vancouver BC. Products built under the ProductGurus name.</div>
   </div>
 </footer>
-<script src="/assets/site.js?v=6" defer></script>
+<script src="/assets/site.js?v=7" defer></script>
 </body>
 </html>

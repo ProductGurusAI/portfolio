@@ -109,6 +109,13 @@
     new IntersectionObserver(function (en) { en.forEach(function (e) { svc.classList.toggle('playing', e.isIntersecting); }); }, { rootMargin: '80px' }).observe(svc);
   } else if (svc) { svc.classList.add('playing'); }
 
+  /* Hero bands: the breathing amber circle only runs while its band is on screen. */
+  var bands = document.querySelectorAll('.hero-dark, .page-hero, .cs-hero, .art-hero');
+  if (bands.length && 'IntersectionObserver' in window) {
+    var bio = new IntersectionObserver(function (en) { en.forEach(function (e) { e.target.classList.toggle('playing', e.isIntersecting); }); });
+    bands.forEach(function (b) { bio.observe(b); });
+  } else { bands.forEach(function (b) { b.classList.add('playing'); }); }
+
   /* Articles: a contents rail built from the section headings (shown on wide screens by CSS). */
   var body = document.querySelector('.art-body');
   var heads = body ? body.querySelectorAll('h2') : [];
