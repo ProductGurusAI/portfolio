@@ -28,7 +28,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=28">
+<link rel="stylesheet" href="/assets/site.css?v=29">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -41,7 +41,7 @@
       <a href="/work">Work</a>
       <a href="/about">About</a>
       <a href="/insights">Writing</a>
-      <a href="/abhay-kumar-resume.pdf">Résumé</a>
+      <a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a>
     </div>
     <a class="btn btn-ghost btn-sm" href="/contact" onclick="gtag('event','contact',{'location':'nav'})">Email me</a>
   </div>
@@ -55,7 +55,7 @@
       <p>I'm Abhay Kumar, a product owner and technical product manager in Vancouver. Eight products from first interview to a decision: five built and running, three validated concepts held until the evidence says build.</p>
       <div class="btnrow">
         <a class="btn btn-primary" href="/work">See my work</a>
-        <a class="btn btn-ghost" href="/abhay-kumar-resume.pdf" onclick="gtag('event','resume',{'location':'hero'})">Download résumé</a>
+        <a class="btn btn-ghost" href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener" onclick="gtag('event','resume',{'location':'hero'})">Download résumé</a>
       </div>
       <div class="hero-meta" aria-label="Availability"><span>Open to Product Owner and Technical PM roles</span><span>Vancouver or remote in Canada</span><span>Studying for PSPO I</span></div>
     </div>
@@ -172,13 +172,28 @@
   </div>
 </section>
 
+<section class="sec-alt fun-sec" aria-labelledby="fun-h">
+  <div class="wrap">
+    <div class="fun" data-reveal>
+      <div class="fun-pic"><img src="/assets/icons/h-lotofchaos-256.webp" srcset="/assets/icons/h-lotofchaos-256.webp 256w, /assets/icons/h-lotofchaos-512.webp 512w" sizes="(max-width: 720px) 150px, 220px" width="256" height="256" alt="" loading="lazy"></div>
+      <div class="fun-t">
+        <p class="kick">Built for fun</p>
+        <h2 id="fun-h">Parking is the <span class="grad">final boss.</span></h2>
+        <p>I built Lot of Chaos after a bad Saturday hunting for a spot in a warehouse-store parking lot in Vancouver. Find a space before your patience runs out, push stray carts back for points, and try not to honk. Three dings and the car catches fire.</p>
+        <p class="tag">A parody game in the browser, on phone or desktop.</p>
+        <a class="btn btn-primary" href="https://lotofchaos.xyz" target="_blank" rel="noopener">Play Lot of Chaos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="endcta" id="contact">
   <div class="wrap">
     <h2>Hiring a product owner?</h2>
     <p>I'm open to Product Owner and Technical Product Manager roles in Vancouver or remote across Canada, especially in operations, workforce and retail tech. Email is the fastest way to reach me.</p>
     <div class="btnrow">
       <a class="btn btn-primary" href="/contact" onclick="gtag('event','contact',{'location':'home_cta'})">Email me</a>
-      <a class="btn btn-ghost" href="/abhay-kumar-resume.pdf" onclick="gtag('event','resume',{'location':'home_cta'})">Download résumé</a>
+      <a class="btn btn-ghost" href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener" onclick="gtag('event','resume',{'location':'home_cta'})">Download résumé</a>
     </div>
     <p class="fine">Or find me on <a href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">LinkedIn</a>.</p>
   </div>
@@ -188,7 +203,7 @@
   <div class="wrap">
     <a class="brand brand-sm brand-name has-icon" href="/"><img class="brand-icon" src="/assets/icons/brand-target-64.webp" srcset="/assets/icons/brand-target-64.webp 1x, /assets/icons/brand-target-128.webp 2x" width="32" height="32" alt="">Abhay Kumar</a>
     <div class="flinks">
-      <a href="/work">Work</a><a href="/about">About</a><a href="/insights">Writing</a><a href="/abhay-kumar-resume.pdf">Résumé</a><a href="/contact">Contact</a><a href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ProductGurusAI" target="_blank" rel="noopener">GitHub</a>
+      <a href="/work">Work</a><a href="/about">About</a><a href="/insights">Writing</a><a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="/contact">Contact</a><a href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ProductGurusAI" target="_blank" rel="noopener">GitHub</a>
     </div>
     <div class="copy">© 2026 Abhay Kumar, Vancouver BC. Products built under the ProductGurus name.</div>
   </div>

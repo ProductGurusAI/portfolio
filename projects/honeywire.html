@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js): queue is live immediately, the library loads after the page has painted -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  document.documentElement.className += ' js';
+  gtag('config', 'G-N7PBH45QNY');
+  window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
+</script>
+<!-- ===== PER-PAGE HEAD: rendered ===== -->
+<title>HoneyWire: Home Network Tripwire Concept Case Study | Abhay Kumar</title>
+<meta name="description" content="Concept case study: an open-source kit that turns a small Linux machine and a $20 ESP32 radio into a tripwire for home and small-business networks. PRD written, not yet validated.">
+<link rel="canonical" href="https://productgurus.ai/projects/honeywire">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HoneyWire: Home Network Tripwire Concept Case Study">
+<meta property="og:description" content="Concept case study: an open-source kit that turns a small Linux machine and a $20 ESP32 radio into a tripwire for home and small-business networks. PRD written, not yet validated.">
+<meta property="og:url" content="https://productgurus.ai/projects/honeywire">
+<meta property="og:image" content="https://productgurus.ai/assets/og-card-abhay.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HoneyWire: Home Network Tripwire Concept Case Study">
+<meta name="twitter:description" content="A plug-in tripwire kit for home and small-business networks. PRD written, not yet validated.">
+<meta name="twitter:image" content="https://productgurus.ai/assets/og-card-abhay.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article", "datePublished": "2026-12-07", "dateModified": "2026-12-07",
+   "headline": "HoneyWire: case study",
+   "description": "Concept case study: an open-source kit that turns a small Linux machine and a $20 ESP32 radio into a tripwire for home and small-business networks. PRD written, not yet validated.",
+   "url": "https://productgurus.ai/projects/honeywire",
+   "image": "https://productgurus.ai/assets/og-card-abhay.png",
+   "author": {
+    "@type": "Person",
+    "name": "Abhay Kumar"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "ProductGurus",
+    "url": "https://productgurus.ai/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://productgurus.ai/assets/logo.svg"
+    }
+   },
+   "mainEntityOfPage": "https://productgurus.ai/projects/honeywire"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://productgurus.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work",
+     "item": "https://productgurus.ai/work"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "HoneyWire",
+     "item": "https://productgurus.ai/projects/honeywire"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- ===== END PER-PAGE HEAD ===== -->
+<link rel="icon" href="/assets/favicon.ico?v=3" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/site.css?v=29">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<nav class="nav" aria-label="Primary navigation">
+  <div class="wrap">
+    <a class="brand brand-name has-icon" href="/"><img class="brand-icon" src="/assets/icons/brand-target-64.webp" srcset="/assets/icons/brand-target-64.webp 1x, /assets/icons/brand-target-128.webp 2x" width="32" height="32" alt="">Abhay Kumar</a>
+    <div class="navlinks">
+      <a href="/work" aria-current="page">Work</a>
+      <a href="/about">About</a>
+      <a href="/insights">Writing</a>
+      <a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </div>
+    <a class="btn btn-ghost btn-sm" href="/contact" onclick="gtag('event','contact',{'location':'nav'})">Email me</a>
+  </div>
+</nav>
+
+<main id="main">
+<header class="cs-hero">
+<img class="hero-side" src="/assets/icons/h-honeywire-256.webp" srcset="/assets/icons/h-honeywire-256.webp 256w, /assets/icons/h-honeywire-512.webp 512w" sizes="(max-width: 960px) 104px, 260px" width="256" height="256" alt="">
+<div class="cs-wrap">
+<div class="cs-hero-top">
+<div class="cs-mark cs-mark-ico"><img src="/assets/icons/p-honeywire-96.webp" srcset="/assets/icons/p-honeywire-96.webp 1x, /assets/icons/p-honeywire-192.webp 2x" width="88" height="88" alt=""></div>
+<span class="badge">Concept, PRD written</span>
+</div>
+<h1>HoneyWire</h1>
+<div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated December 2026</div>
+<p class="lead">An open-source kit that turns a small Linux machine and a $20 ESP32 radio into a tripwire for home and small-business networks. It plants decoys, alerts your phone when anyone touches one, and makes probing slow and costly for AI agents. HoneyWire is a working name.</p>
+<div class="cs-meta">
+<div><div class="cs-meta-k">My role</div><div class="cs-meta-v">Research → PRD</div></div>
+<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">PRD written</div></div>
+<div><div class="cs-meta-k">Starter hardware</div><div class="cs-meta-v">About $20 CAD</div></div>
+<div><div class="cs-meta-k">Setup target</div><div class="cs-meta-v">Under 15 minutes</div></div>
+</div>
+</div>
+<div class="cs-wrap cs-summary-wrap">
+<div class="cta-box cs-summary" data-reveal="">
+<div class="kick">The 30-second version</div>
+<p class="cs-summary-p"><strong>Concept, PRD written. No interviews or prototype yet; the first phase is validation.</strong> Decoys on a company network are a solved problem. The gap I found is the home: the Wi-Fi layer, setup a non-technical person can finish, and decoys that slow down AI agents. The PRD maps 12 tripwires (5 in the MVP), about $20 CAD of starter hardware, and passive-only guardrails.</p>
+</div>
+</div>
+</header>
+<nav aria-label="Sections" class="cs-jump">
+<div class="cs-wrap cs-jump-row">
+<a class="cs-jump-link" href="#the-problem">Problem</a>
+<a class="cs-jump-link" href="#who-its-for">Users</a>
+<a class="cs-jump-link" href="#prior-art">Prior art</a>
+<a class="cs-jump-link" href="#how-it-works">How it works</a>
+<a class="cs-jump-link" href="#tripwires">Tripwires</a>
+<a class="cs-jump-link" href="#guardrails">Guardrails</a>
+<a class="cs-jump-link" href="#metrics">Metrics</a>
+<a class="cs-jump-link" href="#next">Next</a>
+</div>
+</nav>
+<section class="cs-body">
+<div class="cs-wrap cs-stack">
+<div class="cs-sec" data-reveal="">
+<h2 id="the-problem">The problem</h2>
+<p class="cs-dek">Home networks are flat, and nobody is watching</p>
+<p class="cs-p">Home and small-business networks are flat and invisible. Someone who gets on the Wi-Fi can scan every device on it, and nobody finds out.</p>
+<ul class="cs-list">
+<li>Wi-Fi passwords leak through sticky notes, guests, contractors and shared docs, and owners never know which leak happened.</li>
+<li>Smart plugs, cameras and TVs sit on the same network as laptops, so one compromised device can explore the rest.</li>
+<li>People now run AI agents on their home networks, and an agent that goes out of scope looks like any other device.</li>
+<li>Routers supplied by internet providers show almost nothing and run no add-ons.</li>
+<li>The tools that solve this today assume security skills and skip the Wi-Fi layer.</li>
+</ul>
+<p class="cs-p">The promise I wrote into the PRD: know within a minute when someone starts poking around, which device did it, and what to do next. HoneyWire detects, contains and guides. It does not claim to block attacks on its own.</p>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="who-its-for">Who it's for</h2>
+<p class="cs-dek">Five personas; the MVP serves the first two</p>
+<div class="grid3 cs-grid">
+<div class="card">
+<h3>Privacy-minded household <span class="cs-sub">(MVP)</span></h3>
+<p>15 or more smart devices, debloats their TV, shares Wi-Fi with guests. Wants to know if anything on the network is snooping.</p>
+<div class="cs-pain">Gets: a plug-in sensor and radio, phone alerts, one-tap next steps</div>
+</div>
+<div class="card">
+<h3>Landlord or shared-suite host <span class="cs-sub">(MVP)</span></h3>
+<p>One Wi-Fi shared across a basement suite or rental. Wants to know if the password spread beyond the tenants.</p>
+<div class="cs-pain">Gets: leak-tracking Wi-Fi passwords that show which copy leaked</div>
+</div>
+<div class="card">
+<h3>Small business owner <span class="cs-sub">(later)</span></h3>
+<p>A shop, clinic or café with staff and guest Wi-Fi and no IT team. Wants early warning without a security budget.</p>
+<div class="cs-pain">Gets: the same kit plus a printable incident checklist</div>
+</div>
+<div class="card">
+<h3>Workplace IT ally <span class="cs-sub">(later)</span></h3>
+<p>An office manager working with approval from IT. Needs tripwires that IT signs off on.</p>
+<div class="cs-pain">Gets: a workplace pack and an approval record</div>
+</div>
+<div class="card">
+<h3>AI agent user <span class="cs-sub">(later)</span></h3>
+<p>Runs coding or browsing agents on their home network. Wants to know if an agent roams out of scope, and to stop it.</p>
+<div class="cs-pain">Gets: honey hostnames plus refusal strings for their own agent hooks</div>
+</div>
+</div>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="prior-art">What already exists</h2>
+<p class="cs-dek">Decoys on a company network are solved. Homes are not.</p>
+<p class="cs-p">Decoys are not a new idea, so I started by checking what is already out there. Decoy services on a local network are a solved problem. The Wi-Fi layer, home-friendly setup and decoys built with AI agents in mind are not.</p>
+<div class="cs-table">
+<div class="cs-tr cs-tr-2 cs-th"><span>What exists</span><span>Why it doesn't cover a home</span></div>
+<div class="cs-tr cs-tr-2"><span><a href="https://canary.tools/" target="_blank" rel="noopener">Thinkst Canary</a>: commercial decoy appliances for companies</span><span>Priced and designed for enterprises, not homes</span></div>
+<div class="cs-tr cs-tr-2"><span><a href="https://github.com/thinkst/opencanary" target="_blank" rel="noopener">OpenCanary</a>: free multi-protocol honeypot, configured by file</span><span>No wizard and no Wi-Fi decoys. HoneyWire can reuse its service modules.</span></div>
+<div class="cs-tr cs-tr-2"><span><a href="https://docs.canarytokens.org/guide/" target="_blank" rel="noopener">Canarytokens</a>: 20+ hosted token types, such as documents, cloud keys and WireGuard configs</span><span>Tokens are files and credentials, not network or Wi-Fi decoys</span></div>
+<div class="cs-tr cs-tr-2"><span><a href="https://anthropic.com/research/honeytokens" target="_blank" rel="noopener">Anthropic honeytokens</a>: refusal strings that end an AI agent's session the moment it reads one</span><span>Works only for agents run under the owner's own hooks</span></div>
+<div class="cs-tr cs-tr-2"><span>Nepenthes and Cloudflare AI Labyrinth: endless generated pages that waste web crawlers' resources</span><span>Built for public websites, not private networks</span></div>
+</div>
+<p class="cs-p">So HoneyWire builds on open tools instead of competing with them. Unlike OpenCanary, it needs no config files, covers the Wi-Fi layer, and is designed to slow down AI agents as well as people.</p>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="how-it-works">How it works</h2>
+<p class="cs-dek">A sensor, a radio, and a laptop you need once</p>
+<p class="cs-p">A small Linux machine hosts the network decoys and the alert engine. An ESP32 radio handles everything on the air. The laptop is needed only once, for setup. Real devices are never touched: the sensor and radio only watch the decoys, and the decoy Wi-Fi has no path to the real network.</p>
+<p class="cs-p">Setup is meant to work like CleanYourTV: a guided wizard on your laptop, recommended presets, no config files.</p>
+<div class="cs-flow">
+<div class="cs-flow-row"><span class="cs-flow-n">1</span><span class="cs-flow-t"><strong>Flash.</strong> The laptop wizard installs HoneyWire on the sensor and flashes the ESP32 from a browser page over USB.</span></div>
+<div class="cs-flow-row"><span class="cs-flow-n">2</span><span class="cs-flow-t"><strong>Plug in.</strong> The sensor joins the router by Ethernet or Wi-Fi; the ESP32 plugs into the sensor by USB.</span></div>
+<div class="cs-flow-row"><span class="cs-flow-n">3</span><span class="cs-flow-t"><strong>Answer plain questions.</strong> Home or workplace, where the Wi-Fi password might leak, who gets alerts.</span></div>
+<div class="cs-flow-row"><span class="cs-flow-n">4</span><span class="cs-flow-t"><strong>Point DNS at the sensor.</strong> The wizard shows the router steps, or turns honey hostnames off if the router won't allow it.</span></div>
+<div class="cs-flow-row"><span class="cs-flow-n">5</span><span class="cs-flow-t"><strong>Test.</strong> "Test my tripwires" fires a harmless fake intrusion, and the phone alert arrives.</span></div>
+<div class="cs-flow-row"><span class="cs-flow-n">6</span><span class="cs-flow-t"><strong>Learn.</strong> 48 hours of learning normal device chatter, then alerts go live.</span></div>
+</div>
+<p class="cs-p">Target: a working tripwire in under 15 minutes, with no command line.</p>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="on-an-alert">What happens on an alert</h2>
+<p class="cs-dek">Detect, contain, guide, slow down</p>
+<div class="grid3 cs-grid">
+<div class="card">
+<div class="kick">Detect</div>
+<p>No legitimate device touches a decoy, so any touch is an alert: address, device name if known, which decoy, and when.</p>
+</div>
+<div class="card">
+<div class="kick">Contain</div>
+<p>The decoy Wi-Fi has no internet and no bridge to the real network. A visitor with a leaked password lands in an empty, watched room.</p>
+</div>
+<div class="card">
+<div class="kick">Guide</div>
+<p>Each alert ends with one next step, such as "Change your Wi-Fi password; the contractor copy leaked."</p>
+</div>
+<div class="card">
+<div class="kick">Slow down</div>
+<p>Decoys make an AI agent take many small steps. Each step resends its whole context, which is what costs it most.</p>
+</div>
+</div>
+<p class="cs-p">One finding shaped the agent design: refusal strings only stop your own agents, because an attacker's agent runs on the attacker's account. So the wizard exports refusal strings as a kill switch for your own agents, and the decoy maze and alerts handle everyone else.</p>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="tripwires">Tripwires</h2>
+<p class="cs-dek">12 tripwires mapped, 5 in the MVP</p>
+<div class="cs-table">
+<div class="cs-tr cs-th"><span>Tripwire and what it tells you</span><span>Phase</span></div>
+<div class="cs-tr"><span><strong>Decoy Wi-Fi with leak-tracking passwords.</strong> The password leaked, and which copy leaked.</span><span class="cs-pri-text cs-pri-must">MVP</span></div>
+<div class="cs-tr"><span><strong>Honey hostnames.</strong> A device looked up a local name nothing real uses, so something is exploring.</span><span class="cs-pri-text cs-pri-must">MVP</span></div>
+<div class="cs-tr"><span><strong>Dark IPs.</strong> A direct connection to an unused address means someone is scanning.</span><span class="cs-pri-text cs-pri-must">MVP</span></div>
+<div class="cs-tr"><span><strong>Fake router login page.</strong> Someone is trying to take over the router.</span><span class="cs-pri-text cs-pri-must">MVP</span></div>
+<div class="cs-tr"><span><strong>Fake file share, camera stream and printer.</strong> Someone is hunting for files or devices.</span><span class="cs-pri-text cs-pri-must">MVP</span></div>
+<div class="cs-tr"><span><strong>Evil-twin honey-probe.</strong> Someone nearby is running an evil-twin attack.</span><span class="cs-pri-text cs-pri-should">v1.1</span></div>
+<div class="cs-tr"><span><strong>Deauth flood detection.</strong> Someone is knocking devices off the Wi-Fi.</span><span class="cs-pri-text cs-pri-should">v1.1</span></div>
+<div class="cs-tr"><span><strong>Breadcrumb maze.</strong> Each step an intruder follows alerts and costs an agent another turn.</span><span class="cs-pri-text cs-pri-should">v1.1</span></div>
+<div class="cs-tr"><span><strong>Slow-drip SSH and Telnet.</strong> Ties up the visitor's tool call.</span><span class="cs-pri-text cs-pri-should">v1.1</span></div>
+<div class="cs-tr"><span><strong>Agent refusal strings.</strong> Your own agent's session ends if it reads a decoy.</span><span class="cs-pri-text cs-pri-should">v1.1</span></div>
+<div class="cs-tr"><span><strong>Auto-block.</strong> On a high-confidence alert, an OpenWrt router drops the device within seconds.</span><span class="cs-pri-text cs-pri-could">Pro</span></div>
+<div class="cs-tr"><span><strong>Workplace pack.</strong> A decoy staff account or network catches insiders or intruders testing credentials, with IT approval.</span><span class="cs-pri-text cs-pri-could">Pro</span></div>
+</div>
+<p class="cs-p">Around the tripwires, the MVP also needs a setup wizard with presets, phone alerts by ntfy, Telegram or email, a "Test my tripwires" button, a weekly "all quiet" heartbeat with an offline alert, and a local alert history page.</p>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="hardware">Hardware and cost</h2>
+<p class="cs-dek">About $20 CAD if you reuse a machine you own</p>
+<div class="cs-table">
+<div class="cs-tr cs-tr-2 cs-th"><span>Part</span><span>Price, checked December 2026</span></div>
+<div class="cs-tr cs-tr-2"><span>Linux sensor: any machine you already own</span><span>$0</span></div>
+<div class="cs-tr cs-tr-2"><span>Linux sensor: used thin client (HP T620 Plus or Dell Wyse 5070), the best dedicated option</span><span>$35 to $50 USD used, for a T620 Plus</span></div>
+<div class="cs-tr cs-tr-2"><span>Linux sensor: Raspberry Pi 3 Model A+</span><span>$50 CAD</span></div>
+<div class="cs-tr cs-tr-2"><span>Linux sensor: Raspberry Pi Zero 2 W</span><span>$21 CAD when in stock; sold out at every Canadian seller I checked</span></div>
+<div class="cs-tr cs-tr-2"><span>ESP32 radio with external antenna, needed for the Wi-Fi tripwires</span><span>About $18.50 CAD each ($36.99 for a 2-pack)</span></div>
+<div class="cs-tr cs-tr-2"><span>OpenWrt router for Pro auto-block, optional</span><span>$86.90 USD (GL.iNet Beryl AX)</span></div>
+</div>
+<ul class="cs-list">
+<li>The ESP32 has one radio that runs one mode at a time, so it listens full time and the sensor sends the alerts.</li>
+<li>The ESP32 covers 2.4 GHz only, so an evil twin on 5 GHz goes unseen. The product says so plainly.</li>
+<li>Nothing depends on the Pi Zero 2 W, since it was sold out. I rejected the Radxa Zero 3W at about $100 CAD.</li>
+</ul>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="guardrails">Guardrails</h2>
+<p class="cs-dek">Passive only, written as product requirements</p>
+<ul class="cs-list">
+<li>No radio interference: no deauth floods or jamming, even against an intruder. Canadian law prohibits interfering with radio communication, and the firmware contains no transmit-attack code.</li>
+<li>Nothing runs on the visitor's device.</li>
+<li>Own networks only: the owner confirms the network is theirs, and the workplace pack requires an IT approver's name.</li>
+<li>No copying a neighbour's or a business's real network name.</li>
+<li>Privacy by default: alert data stays on the sensor, there is no HoneyWire cloud, and history is deleted after 30 days.</li>
+<li>Every decoy shows a clear "Monitored system" notice.</li>
+<li>The sensor is not a new weak spot: no default passwords, SSH off unless enabled, automatic security updates.</li>
+</ul>
+<p class="cs-p">I also wrote down what it won't do: no automatic blocking in the MVP, no active countermeasures, no internet-facing honeypot or enterprise console, no replacing the router firewall, and no AI model on the sensor.</p>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="metrics">How I'd measure it</h2>
+<p class="cs-dek">Targets, not results</p>
+<p class="cs-p">These are first proposals, to be checked against beta data. The north star is detection rate in scripted intrusion tests, with false alerts as the counterweight.</p>
+<div class="cs-table">
+<div class="cs-tr cs-tr-2 cs-th"><span>Metric</span><span>Target</span></div>
+<div class="cs-tr cs-tr-2"><span>Detection rate</span><span>90% or more of scripted scenarios alert within 60 seconds</span></div>
+<div class="cs-tr cs-tr-2"><span>False alerts</span><span>Fewer than 1 per home per month</span></div>
+<div class="cs-tr cs-tr-2"><span>Time to first tripwire</span><span>Under 15 minutes, median</span></div>
+<div class="cs-tr cs-tr-2"><span>Setup completion</span><span>80% or more</span></div>
+<div class="cs-tr cs-tr-2"><span>Agent cost</span><span>Baseline in v1.1, then 5x more steps per agent session</span></div>
+<div class="cs-tr cs-tr-2"><span>Heartbeat</span><span>99% delivered</span></div>
+<div class="cs-tr cs-tr-2"><span>Adoption at 6 months</span><span>500 GitHub stars, 50 confirmed home installs, 5 small-business pilots</span></div>
+</div>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="risks">Risks and open questions</h2>
+<p class="cs-dek">The biggest risk is a noisy first week</p>
+<p class="cs-p">False alerts from normal device chatter are the biggest risk: one noisy week teaches people to ignore the tool. The plan is 48 hours of learning, ignoring broadcast discovery traffic, alerting only on direct connections, and a one-tap allowlist.</p>
+<div class="cs-table">
+<div class="cs-tr cs-tr-2 cs-th"><span>Risk</span><span>Mitigation</span></div>
+<div class="cs-tr cs-tr-2"><span>The provider's router won't allow local DNS</span><span>The wizard turns honey hostnames off</span></div>
+<div class="cs-tr cs-tr-2"><span>The recommended board sells out</span><span>Any small Linux machine works</span></div>
+<div class="cs-tr cs-tr-2"><span>Firmware mistaken for attack firmware</span><span>Detection-only, signed releases</span></div>
+<div class="cs-tr cs-tr-2"><span>Attackers learn to spot the decoys</span><span>Banners, names and ports randomised per install</span></div>
+<div class="cs-tr cs-tr-2"><span>Someone deploys it at work without approval</span><span>Ownership confirmation and an IT approver field</span></div>
+<div class="cs-tr cs-tr-2"><span>Thinkst adds home features</span><span>Compete on setup ease; contribute upstream</span></div>
+</div>
+<p class="cs-p">Still open: the final name, the licence, whether to build on OpenCanary or a lighter service for small sensors, the default alert channel, the business model, and which Canadian internet providers' routers allow custom DNS.</p>
+</div>
+<div class="cs-sec" data-reveal="">
+<h2 id="next">What happens next</h2>
+<p class="cs-dek">Validate before anything gets built</p>
+<p class="cs-p">Nothing is built yet. The PRD proposes a 20-week plan in 4 phases with 4 gates, and no phase starts until the gate before it passes. Week counts assume one builder working part-time, and I'll revisit them after the first phase.</p>
+<div class="cs-grid-sm">
+<div class="card">
+<div class="kick">Now: Validate</div>
+<p>Talk to households, landlords and small business owners about whether they want this, and build a bench prototype.</p>
+</div>
+<div class="card">
+<div class="kick">Week 8, if gates pass</div>
+<p>MVP: the five core tripwires, the setup wizard and phone alerts.</p>
+</div>
+<div class="card">
+<div class="kick">Later</div>
+<p>v1.1 adds the agent maze and Wi-Fi attack detection. Pro adds auto-block and the workplace pack.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="cs-related">
+<div class="cs-wrap" data-reveal="">
+<div class="kick">Related case studies</div>
+<div class="cs-grid-sm">
+<a class="card cs-rel" href="/projects/gridsentinel">
+<span class="tag">Validated concept</span>
+<span class="cs-rel-title">GridSentinel</span>
+<span class="cs-rel-desc">Battery-free grid-edge sensor for outage and fault detection.</span>
+<span class="go">Read case study</span>
+</a>
+<a class="card cs-rel" href="/projects/scrutas">
+<span class="tag">Live, internal use</span>
+<span class="cs-rel-title">Scrutas</span>
+<span class="cs-rel-desc">23-module forensic web audit behind a two-stage authorization model.</span>
+<span class="go">Read case study</span>
+</a>
+<a class="card cs-rel" href="/projects/paviq">
+<span class="tag">Validated concept</span>
+<span class="cs-rel-title">PavIQ</span>
+<span class="cs-rel-desc">Fleet-mounted sensor box for city-wide road-condition data.</span>
+<span class="go">Read case study</span>
+</a>
+</div>
+</div>
+</section>
+<section class="cs-end">
+<div class="cs-wrap">
+<div class="cta-box cs-endbox" data-reveal="">
+<div>
+<h3>Hiring for a product role?</h3>
+<p class="cs-end-p">This is how I start on a new problem: check what already exists, write the spec, and set the gates before anything gets built.</p>
+</div>
+<div class="btnrow">
+<a class="btn btn-primary" href="/contact" onclick="gtag('event','contact',{'location':'case_study'})">Email me</a>
+<a class="btn btn-ghost" href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+<a class="go" href="/work">All case studies</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand brand-sm brand-name has-icon" href="/"><img class="brand-icon" src="/assets/icons/brand-target-64.webp" srcset="/assets/icons/brand-target-64.webp 1x, /assets/icons/brand-target-128.webp 2x" width="32" height="32" alt="">Abhay Kumar</a>
+    <div class="flinks">
+      <a href="/work">Work</a><a href="/about">About</a><a href="/insights">Writing</a><a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="/contact">Contact</a><a href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ProductGurusAI" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="copy">© 2026 Abhay Kumar, Vancouver BC. Products built under the ProductGurus name.</div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=7" defer></script>
+</body>
+</html>

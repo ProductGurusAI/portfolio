@@ -749,3 +749,27 @@ html.js .hero-dark:not(.playing)::before,html.js .page-hero:not(.playing)::befor
   .art-toc .art-share{flex-direction:column;align-items:stretch;gap:var(--s-2);margin:0}
   .art-toc .share-btn{justify-content:center}
 }
+
+/* ===== Built for fun: Lot of Chaos side-project card (2026-12-07), index.html and work.html =====
+   One card, one link. Dark "asphalt" panel with painted stall lines behind the cart icon; text beside it on desktop, stacked on mobile. */
+.fun{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--card);border:var(--edge);box-shadow:var(--off) var(--off) 0 var(--ink);margin-right:var(--off)}
+.fun-pic{position:relative;display:flex;align-items:center;justify-content:center;min-height:300px;border-right:var(--edge);overflow:hidden;background-color:var(--night);background-image:linear-gradient(var(--hair-paper-strong),var(--hair-paper-strong)),repeating-linear-gradient(90deg,transparent 0 70px,var(--hair-paper-strong) 70px 73px);background-size:100% 3px,100% 44%;background-position:0 56%,0 100%;background-repeat:no-repeat}
+.fun-pic img{width:220px;height:auto;rotate:-8deg;translate:0 12px;filter:drop-shadow(0 14px 12px rgba(0,0,0,.45))}
+.fun-t{padding:var(--s-10);align-self:center}
+.fun-t .kick{margin:0 0 var(--s-3);color:var(--amber-ink)}
+.fun-t h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 var(--s-4)}
+.fun-t p:not(.kick):not(.tag){color:var(--text-2);font-size:var(--fs-ui);line-height:1.55;max-width:62ch;margin:0 0 var(--s-3)}
+.fun-t .tag{display:block;margin:0 0 var(--s-6)}
+.fun-sec{padding:var(--s-20) 0}
+.jira-sec+.fun-sec{padding-top:0}
+@media (max-width:720px){
+  .fun{grid-template-columns:minmax(0,1fr)}
+  .fun-pic{min-height:200px;border-right:0;border-bottom:var(--edge)}
+  .fun-pic img{width:150px}
+  .fun-t{padding:var(--s-6) var(--s-5) var(--s-6)}
+  .fun-sec{padding:var(--sec) 0}
+  .jira-sec+.fun-sec{padding-top:0}
+}
+
+/* ===== Case study: spacing when a paragraph or list follows a table, list, flow or card grid (added with projects/honeywire) ===== */
+.cs-sec>:is(.cs-table,.cs-list,.cs-flow,.cs-grid-sm,.cs-grid)+:is(.cs-p,.cs-list,.cs-table){margin-top:var(--s-6)}

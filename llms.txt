@@ -19,6 +19,7 @@ Résumé: https://productgurus.ai/abhay-kumar-resume.pdf
 - [Dwell](https://productgurus.ai/projects/dwell): renter trust score for Canadian newcomers; 9 interviews, discovery in progress
 - [PavIQ](https://productgurus.ai/projects/paviq): fleet-mounted road-condition sensing, validated concept, CAD $580 bill of materials
 - [GridSentinel](https://productgurus.ai/projects/gridsentinel): battery-free grid-edge outage sensor, validated concept, about CAD $95 per node
+- [HoneyWire](https://productgurus.ai/projects/honeywire): open-source tripwire kit for home and small-business networks (Linux sensor plus ESP32 radio); concept with PRD written, no interviews or prototype yet; 12 tripwires mapped, passive-only guardrails
 
 ## Writing
 - [The page that never hit the cache: a Next.js lab you can run](https://productgurus.ai/insights/the-page-that-never-hit-the-cache): reproducible Next.js 15 caching lab; cookies() and no-store make a route dynamic; three fixes measured, each alone insufficient

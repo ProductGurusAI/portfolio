@@ -40,7 +40,8 @@
       {"@type":"ListItem","position":5,"url":"https://productgurus.ai/projects/scrutas","name":"Scrutas"},
       {"@type":"ListItem","position":6,"url":"https://productgurus.ai/projects/paviq","name":"PavIQ"},
       {"@type":"ListItem","position":7,"url":"https://productgurus.ai/projects/gridsentinel","name":"GridSentinel"},
-      {"@type":"ListItem","position":8,"url":"https://productgurus.ai/projects/dwell","name":"Dwell"}
+      {"@type":"ListItem","position":8,"url":"https://productgurus.ai/projects/dwell","name":"Dwell"},
+      {"@type":"ListItem","position":9,"url":"https://productgurus.ai/projects/honeywire","name":"HoneyWire"}
     ]
   }
 }
@@ -70,7 +71,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=28">
+<link rel="stylesheet" href="/assets/site.css?v=29">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -83,7 +84,7 @@
       <a href="/work" aria-current="page">Work</a>
       <a href="/about">About</a>
       <a href="/insights">Writing</a>
-      <a href="/abhay-kumar-resume.pdf">Résumé</a>
+      <a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a>
     </div>
     <a class="btn btn-ghost btn-sm" href="/contact" onclick="gtag('event','contact',{'location':'nav'})">Email me</a>
   </div>
@@ -93,7 +94,7 @@
 <header class="page-hero">
   <div class="wrap">
     <img class="page-icon" src="/assets/icons/h-work-256.webp" srcset="/assets/icons/h-work-256.webp 256w, /assets/icons/h-work-512.webp 512w" sizes="(max-width: 960px) 104px, 260px" width="256" height="256" alt="">
-    <h1 data-reveal>Eight product case studies, <span class="grad">owned end to end</span></h1>
+    <h1 data-reveal>Nine product case studies, <span class="grad">owned end to end</span></h1>
     <p data-reveal class="lead">Each case study covers the problem, discovery, requirements, what I built, and what I'd do next. No highlight reels; the unresolved parts are documented too.</p>
   </div>
 </header>
@@ -192,6 +193,40 @@
       </table>
       </div>
     </div>
+    <div class="jira" data-reveal>
+      <div class="jira-bar"><h2>In definition</h2><span class="jira-count">1 item</span><p>Researched and specified, not yet validated with users.</p></div>
+      <div class="jira-scroll">
+      <table class="jira-table">
+        <thead><tr><th scope="col">Key</th><th scope="col">Summary</th><th scope="col">Status</th><th scope="col">Stage</th><th scope="col">Area</th><th scope="col">Proof</th><th scope="col"><span class="vh">Assignee</span></th></tr></thead>
+        <tbody>
+        <tr>
+          <td class="j-key" data-label="Key"><span class="j-type j-type-concept" aria-hidden="true"></span>PG-9</td>
+          <td class="j-sum" data-label="Summary"><div class="j-sum-in"><img class="j-ico" src="/assets/icons/p-honeywire-96.webp" width="40" height="40" alt="" loading="lazy"><div class="j-sum-t"><a href="/projects/honeywire">HoneyWire</a><span>Home network tripwire kit</span></div></div></td>
+          <td data-label="Status"><span class="loz loz-todo">PRD written</span></td>
+          <td class="j-ver" data-label="Stage">Concept, pre-validation</td>
+          <td class="j-labels" data-label="Area"><span class="j-label">security</span><span class="j-label">hardware</span></td>
+          <td class="j-proof" data-label="Proof">12 tripwires mapped</td>
+          <td class="j-who" data-label="Assignee"><span class="j-av" title="Abhay Kumar">AK</span></td>
+        </tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fun-sec" aria-labelledby="fun-h">
+  <div class="wrap">
+    <div class="fun" data-reveal>
+      <div class="fun-pic"><img src="/assets/icons/h-lotofchaos-256.webp" srcset="/assets/icons/h-lotofchaos-256.webp 256w, /assets/icons/h-lotofchaos-512.webp 512w" sizes="(max-width: 720px) 150px, 220px" width="256" height="256" alt="" loading="lazy"></div>
+      <div class="fun-t">
+        <p class="kick">Built for fun</p>
+        <h2 id="fun-h">Parking is the <span class="grad">final boss.</span></h2>
+        <p>I built Lot of Chaos after a bad Saturday hunting for a spot in a warehouse-store parking lot in Vancouver. Find a space before your patience runs out, push stray carts back for points, and try not to honk. Three dings and the car catches fire.</p>
+        <p class="tag">A parody game in the browser, on phone or desktop.</p>
+        <a class="btn btn-primary" href="https://lotofchaos.xyz" target="_blank" rel="noopener">Play Lot of Chaos</a>
+      </div>
+    </div>
   </div>
 </section>
 </main>
@@ -199,7 +234,7 @@
   <div class="wrap">
     <a class="brand brand-sm brand-name has-icon" href="/"><img class="brand-icon" src="/assets/icons/brand-target-64.webp" srcset="/assets/icons/brand-target-64.webp 1x, /assets/icons/brand-target-128.webp 2x" width="32" height="32" alt="">Abhay Kumar</a>
     <div class="flinks">
-      <a href="/work">Work</a><a href="/about">About</a><a href="/insights">Writing</a><a href="/abhay-kumar-resume.pdf">Résumé</a><a href="/contact">Contact</a><a href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ProductGurusAI" target="_blank" rel="noopener">GitHub</a>
+      <a href="/work">Work</a><a href="/about">About</a><a href="/insights">Writing</a><a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="/contact">Contact</a><a href="https://www.linkedin.com/in/abhay-kumar-vancouver/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ProductGurusAI" target="_blank" rel="noopener">GitHub</a>
     </div>
     <div class="copy">© 2026 Abhay Kumar, Vancouver BC. Products built under the ProductGurus name.</div>
   </div>
