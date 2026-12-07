@@ -685,7 +685,13 @@ html.js .svc:not(.playing) .fi *,html.js .svc:not(.playing) .fi::after{animation
 }
 @media (min-width:861px){
   .jira-table{table-layout:fixed}
-  .jira-table th:nth-child(1){width:10%}.jira-table th:nth-child(2){width:25%}.jira-table th:nth-child(3){width:13%}
-  .jira-table th:nth-child(4){width:15%}.jira-table th:nth-child(5){width:17%}.jira-table th:nth-child(6){width:15%}.jira-table th:nth-child(7){width:5%}
+  .jira-table th:nth-child(1){width:9%}.jira-table th:nth-child(2){width:27%}.jira-table th:nth-child(3){width:13%}
+  .jira-table th:nth-child(4){width:14%}.jira-table th:nth-child(5){width:17%}.jira-table th:nth-child(6){width:15%}.jira-table th:nth-child(7){width:5%}
   .j-labels{white-space:normal}
 }
+
+/* product icons: case-study heroes and work-table rows (2026-12-07) */
+.cs-mark.cs-mark-ico{width:auto;height:auto;background:none;border:0;box-shadow:none;padding-bottom:14px;background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/62px 12px}
+.cs-mark-ico img{display:block;width:88px;height:88px;filter:drop-shadow(0 6px 6px var(--icon-shadow-soft));rotate:-6deg}
+.j-ico{float:left;width:40px;height:40px;margin:1px 0 0 0;filter:drop-shadow(0 3px 3px var(--icon-shadow-soft))}
+.j-sum a,.j-sum span{margin-left:52px}
