@@ -793,3 +793,12 @@ html.mark-snap .mark path{transition:none}
 @media (max-width:1000px){.hero-board{max-width:420px}}
 @media (max-width:720px){html.mark-on .mark-dock{display:none}html.mark-on .nav .btn{margin-left:auto}.hero-board{max-width:300px}}
 @media (prefers-reduced-motion:reduce){.hero-board{animation:none}.mark-replay{display:none}}
+
+/* ===== Six cards as chess pieces: one piece per skill, shared ground line so heights compare like a real set ===== */
+.svcfam .head .piece{display:flex;align-items:flex-end;justify-content:center;width:80px;height:118px;margin:0 0 var(--s-4);padding-bottom:6px;background:radial-gradient(closest-side,var(--icon-shadow),transparent) no-repeat 0 100%/80px 14px}
+.svcfam .head .piece img{display:block;height:112px;width:auto;transform-origin:50% 100%;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.svcfam:hover .head .piece img{transform:translateY(-6px) rotate(-3deg)}
+.svcfam .head .move{margin:var(--s-3) 0 0;font-family:var(--font-serif);font-style:italic;font-size:1.2rem;line-height:1.35;color:var(--text)}
+.svcfam .head .move b{font-family:var(--font-body);font-style:normal;font-weight:700;font-size:var(--fs-label);letter-spacing:0;margin-right:4px}
+.svc .svcfam:first-child .head .move{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.svcfam .head .piece img{transition:none}.svcfam:hover .head .piece img{transform:none}}
