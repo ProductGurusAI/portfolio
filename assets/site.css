@@ -709,3 +709,38 @@ html.js .svc:not(.playing) .fi *,html.js .svc:not(.playing) .fi::after{animation
   .cs-hero .cs-mark-ico{display:none}
 }
 @media (min-width:961px){.page-hero .wrap:has(.page-icon) h1{max-width:calc(100% - clamp(220px,24vw,320px))}.page-hero h1 .grad{white-space:nowrap}}
+
+/* homepage hero: the screenshot frame matches the text column height (2026-12-07) */
+@media (min-width:1001px){
+  .hero-dark .wrap{align-items:stretch}
+  .hero-dark .wrap>div:first-child{align-self:center}
+  .hero-shot{align-self:stretch;display:flex;min-height:380px}
+  .hero-shot img{height:100%;object-fit:cover;object-position:93% 0}
+  .hero-doodle{left:-50px;right:auto;top:-46px;width:104px}
+}
+@media (max-width:1000px){.hero-shot img{aspect-ratio:16/10;height:auto;object-fit:cover;object-position:0 0}}
+
+/* article reading layout (2026-12-07): 20px body at about 80 characters a line, a contents rail on wide screens,
+   tables, code and pull quotes a little wider than the text */
+.art-prose.art-body{max-width:calc(664px + 2 * var(--s-6))}
+.art-body p,.art-body ul,.art-body ol{font-size:1.25rem;line-height:1.6}
+.art-body h2{scroll-margin-top:96px}
+.art-toc{display:none}
+@media (min-width:1100px){
+  .art-body table,.art-body .art-pull{width:calc(100% + 96px);max-width:none;margin-left:-48px;margin-right:-48px}
+  .art-body pre{width:calc(100% + 96px - var(--off));max-width:none;margin-left:-48px}
+}
+@media (min-width:1300px){
+  .art.has-toc .art-hero .art-share{display:none}
+  .art-body{position:relative}
+  .art-toc{display:block;position:absolute;top:var(--s-16);bottom:0;right:calc(100% + var(--s-12));width:210px}
+  .art-toc-in{position:sticky;top:104px}
+  .art-toc-h{font-size:.84rem;font-weight:600;color:var(--muted);margin:0 0 var(--s-3)}
+  .art-toc ol{list-style:none;margin:0 0 var(--s-8);padding:0;border-left:1px solid var(--hair-strong);font-size:.95rem;line-height:1.35}
+  .art-toc li{margin:0}
+  .art-toc ol a{display:block;padding:6px 0 6px var(--s-4);margin-left:-1px;border:0;border-left:3px solid transparent;color:var(--text-2)}
+  .art-toc ol a:hover{color:var(--text)}
+  .art-toc ol a.on{color:var(--text);font-weight:600;border-left-color:var(--action)}
+  .art-toc .art-share{flex-direction:column;align-items:stretch;gap:var(--s-2);margin:0}
+  .art-toc .share-btn{justify-content:center}
+}

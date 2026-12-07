@@ -108,4 +108,37 @@
   if (svc && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (en) { en.forEach(function (e) { svc.classList.toggle('playing', e.isIntersecting); }); }, { rootMargin: '80px' }).observe(svc);
   } else if (svc) { svc.classList.add('playing'); }
+
+  /* Articles: a contents rail built from the section headings (shown on wide screens by CSS). */
+  var body = document.querySelector('.art-body');
+  var heads = body ? body.querySelectorAll('h2') : [];
+  if (body && heads.length >= 3) {
+    var nav = document.createElement('nav'); nav.className = 'art-toc'; nav.setAttribute('aria-label', 'On this page');
+    var inner = document.createElement('div'); inner.className = 'art-toc-in';
+    var h = document.createElement('p'); h.className = 'art-toc-h'; h.textContent = 'On this page'; inner.appendChild(h);
+    var ol = document.createElement('ol'); var links = [];
+    Array.prototype.forEach.call(heads, function (el, i) {
+      if (!el.id) el.id = (el.textContent.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'section') + '-' + (i + 1);
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = '#' + el.id; a.textContent = el.textContent; li.appendChild(a); ol.appendChild(li); links.push(a);
+    });
+    inner.appendChild(ol);
+    var share = document.querySelector('.art-hero .art-share');
+    if (share) {
+      var copy = share.cloneNode(true); copy.removeAttribute('data-reveal');
+      var orig = share.querySelector('[data-share="copy"]'), mine = copy.querySelector('[data-share="copy"]');
+      if (orig && mine) mine.addEventListener('click', function () { orig.click(); mine.classList.add('done'); mine.textContent = 'Copied'; setTimeout(function () { mine.classList.remove('done'); mine.textContent = 'Copy link'; }, 1800); });
+      inner.appendChild(copy);
+    }
+    nav.appendChild(inner); body.insertBefore(nav, body.firstChild);
+    var art = body.closest('.art'); if (art) art.classList.add('has-toc');
+    if ('IntersectionObserver' in window) {
+      var current = null;
+      var io = new IntersectionObserver(function (en) {
+        en.forEach(function (e) { if (e.isIntersecting) current = e.target.id; });
+        links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + current); });
+      }, { rootMargin: '-90px 0px -70% 0px' });
+      Array.prototype.forEach.call(heads, function (el) { io.observe(el); });
+    }
+  }
 })();
