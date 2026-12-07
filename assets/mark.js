@@ -1,4 +1,4 @@
-/* Homepage mark: 13 flat shapes on a 120-unit grid. They build a high-jump bar in the hero,
+/* Homepage mark: 13 flat shapes on a 120-unit grid. They sit as a guru in the hero,
    fly into the nav as you scroll, and rearrange into a new picture for each section. */
 (function () {
   'use strict';
@@ -19,10 +19,9 @@
   function dot(X, Y, d, c) { return [[X, Y - d / 4, d, d, 0, c], [X, Y + d / 4, d, d, 180, c]]; }
 
   var POSES = {
-    jump: [
-      [18, 74, 6, 68, 0, 'i'], [102, 74, 6, 68, 0, 'i'], [60, 38, 94, 6, 0, 'a'], [60, 110, 116, 4, 0, 'i'],
-      [47, 22, 26, 26, 270, 'p'], [73, 22, 26, 26, 0, 'p'], P(18, 108), P(102, 108)
-    ].concat(dot(60, 9, 12, 'a'), [[27, 56, 10, 10, 0, 'a'], [27, 76, 10, 10, 0, 'p'], [60, 66, 18, 16, 0, 'i']]),
+    guru: [                                                                   // seated guru: glow, topknot, head, shoulders, arms to the knees, crossed legs, hands in the lap
+      [60, 89, 92, 15, 0, 'i'], [60, 81, 22, 7, 0, 'a'], [60, 61, 34, 32, 0, 'i'], [60, 104, 104, 5, 0, 'p']
+    ].concat(ring(60, 28, 23, 'a'), dot(60, 28, 20, 'i'), [[36.5, 64, 13, 32, 180, 'i'], [83.5, 64, 32, 13, 270, 'i'], [60, 13, 9, 9, 0, 'i']]),
     numbers: [
       [24, 92, 16, 24, 0, 'i'], [46, 84, 16, 40, 0, 'i'], [68, 75, 16, 58, 0, 'i'], [90, 63, 16, 82, 0, 'a'],
       P(24, 104), P(46, 104), P(68, 104), P(90, 104)
@@ -64,7 +63,7 @@
   var board = document.getElementById('mark-slot'), dockD = document.getElementById('mark-dock'),
       brandIcon = document.querySelector('.nav .brand-icon'), replay = document.getElementById('mark-replay');
   var phone = window.matchMedia('(max-width: 720px)');
-  var pose = 'jump', rot = POSES.jump.map(function (p) { return p[4]; });
+  var pose = 'guru', rot = POSES.guru.map(function (p) { return p[4]; });
 
   function setPose(name, ripple) {
     if (name === pose) return;
@@ -87,7 +86,7 @@
   fly.className = 'mark-fly'; fly.setAttribute('aria-hidden', 'true');
   document.body.appendChild(fly); fly.appendChild(svg);
   root.classList.add('mark-on');
-  shapes.forEach(function (el, i) { var p = POSES.jump[i]; el.style.transform = tf(p); el.style.fill = COL[p[5]]; el.style.stroke = p[2] < 1 ? 'transparent' : COL[p[5]]; });
+  shapes.forEach(function (el, i) { var p = POSES.guru[i]; el.style.transform = tf(p); el.style.fill = COL[p[5]]; el.style.stroke = p[2] < 1 ? 'transparent' : COL[p[5]]; });
 
   var sections = Array.prototype.slice.call(document.querySelectorAll('[data-pose]'));
   var ease = function (t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
@@ -106,7 +105,7 @@
     root.classList.toggle('mark-docked', p >= 1);
     if (brandIcon) brandIcon.style.opacity = phone.matches && p > .6 ? 0 : '';
     // which section is under the reading line
-    var line = window.innerHeight * .4, name = 'jump';
+    var line = window.innerHeight * .4, name = 'guru';
     if (p >= 1) {
       for (var i = 0; i < sections.length; i++) {
         var r = sections[i].getBoundingClientRect();
@@ -120,19 +119,19 @@
   window.addEventListener('resize', req);
   frame();
 
-  // build-in on load and on replay: shapes start scattered and settle into the jump picture
+  // build-in on load and on replay: shapes start scattered and settle into the guru
   function assemble() {
     root.classList.add('mark-snap');
     shapes.forEach(function (el, i) {
-      var p = POSES.jump[i], a = i * 2.39996, dist = 62 + (i % 3) * 14;
+      var p = POSES.guru[i], a = i * 2.39996, dist = 62 + (i % 3) * 14;
       el.style.transitionDelay = '0ms';
       el.style.transform = tf([60 + Math.cos(a) * dist, 60 + Math.sin(a) * dist, p[2] * .3, p[3] * .3, p[4] + (i % 2 ? 140 : -140)]);
     });
     svg.getBoundingClientRect();
     root.classList.remove('mark-snap');
     requestAnimationFrame(function () {
-      shapes.forEach(function (el, i) { var p = POSES.jump[i]; el.style.transitionDelay = (80 + i * 45) + 'ms'; el.style.transform = tf(p); rot[i] = p[4]; });
-      pose = 'jump';
+      shapes.forEach(function (el, i) { var p = POSES.guru[i]; el.style.transitionDelay = (80 + i * 45) + 'ms'; el.style.transform = tf(p); rot[i] = p[4]; });
+      pose = 'guru';
     });
   }
   if (window.scrollY < 40) assemble();
