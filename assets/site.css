@@ -774,25 +774,35 @@ html.js .hero-dark:not(.playing)::before,html.js .page-hero:not(.playing)::befor
 /* ===== Case study: spacing when a paragraph or list follows a table, list, flow or card grid (added with projects/honeywire) ===== */
 .cs-sec>:is(.cs-table,.cs-list,.cs-flow,.cs-grid-sm,.cs-grid)+:is(.cs-p,.cs-list,.cs-table){margin-top:var(--s-6)}
 
-/* ===== Homepage mark: shapes that build a picture in the hero, fly into the nav and rearrange per section (assets/mark.js) ===== */
+/* ===== Homepage hero: a tilted chessboard where the knight checks its landing, then jumps (assets/chess.js) ===== */
 .hero-board{margin:0;align-self:center;animation:rise .7s cubic-bezier(.2,.7,.2,1) .15s both}
-.mark-slot{position:relative;aspect-ratio:1;background:var(--card);border:var(--edge);box-shadow:var(--off-lg) var(--off-lg) 0 var(--ink);background-image:linear-gradient(var(--hair) 1px,transparent 1px),linear-gradient(90deg,var(--hair) 1px,transparent 1px);background-size:10% 10%;background-position:-1px -1px}
-.mark{display:block;width:100%;height:100%;overflow:visible}
-.mark-slot>.mark{position:absolute;inset:7%;width:86%;height:86%}
-.mark path{stroke-width:.6;vector-effect:non-scaling-stroke;transform-box:view-box;transform-origin:0 0;transition:transform .72s cubic-bezier(.3,.7,.2,1),fill .4s ease,stroke .4s ease}
+.chess{position:relative;aspect-ratio:1;container-type:inline-size;overflow:hidden;background:var(--card);border:var(--edge);box-shadow:var(--off-lg) var(--off-lg) 0 var(--ink);perspective:140cqw;perspective-origin:50% 0}
+.cb-plane{position:absolute;left:10cqw;top:22cqw;width:80cqw;height:80cqw;transform:rotateX(52deg);transform-origin:50% 50%;transform-style:preserve-3d;background:repeating-conic-gradient(var(--action) 0 25%,var(--card) 0 50%) 0 0/40% 40%;outline:2px solid var(--ink)}
+.cb-plane::after{content:'';position:absolute;left:0;right:0;top:100%;height:3cqw;background:var(--ink);transform:rotateX(-90deg);transform-origin:50% 0}
+.cb-path{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(1px)}
+.cb-route{fill:none;stroke:var(--ink);stroke-width:.07;stroke-dasharray:.16 .12;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.cb-target{fill:none;stroke:var(--ink);stroke-width:.07;opacity:0}
+.pc{position:absolute;width:0;height:0;transform-style:preserve-3d}
+.pc-sh{position:absolute;left:-6cqw;top:-4.5cqw;width:12cqw;height:9cqw;border-radius:50%;background:radial-gradient(closest-side,rgba(20,20,18,.42),transparent);transform:translateZ(.5px)}
+.pc-up{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.pc-up img{position:absolute;left:0;bottom:0;height:22cqw;width:auto;max-width:none;transform-origin:50% 100%;transform:translateX(-50%) rotateX(-52deg)}
+#pc-wn{left:30%;top:90%}
+#pc-wr{left:90%;top:90%}
+#pc-wp1{left:10%;top:70%}
+#pc-wp2{left:30%;top:70%}
+#pc-wp3{left:50%;top:70%}
+#pc-br{left:10%;top:10%}
+#pc-bb{left:50%;top:10%}
+#pc-bk{left:70%;top:10%}
+#pc-bp2{left:70%;top:30%}
 .hero-board figcaption{display:flex;justify-content:space-between;align-items:center;gap:var(--s-4);margin-top:var(--s-5);font-size:var(--fs-label);color:var(--muted)}
-.mark-replay{font:inherit;font-weight:600;color:var(--text);background:none;border:0;border-bottom:2px solid var(--action);padding:6px 0;min-height:32px;cursor:pointer;flex:none}
-.mark-replay:hover{border-bottom-color:var(--ink)}
-.mark-dock{display:none}
-html.mark-on .mark-dock{display:block;width:52px;height:52px;margin-left:auto;flex:none}
-html.mark-on .nav .btn{margin-left:0}
-.mark-replay{display:none}html.mark-on .mark-replay{display:inline-block}
-.mark-fly{position:fixed;left:0;top:0;z-index:60;pointer-events:none;transform-origin:0 0;will-change:transform}
-html.mark-snap .mark path{transition:none}
-@media (min-width:1001px){.hero-dark .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.hero-board{max-width:440px;justify-self:end;width:100%}}
+.chess-pause{display:none;font:inherit;font-weight:600;color:var(--text);background:none;border:0;border-bottom:2px solid var(--action);padding:6px 0;min-height:32px;cursor:pointer;flex:none}
+html.js .chess-pause{display:inline-block}
+.chess-pause:hover{border-bottom-color:var(--ink)}
+@media (min-width:1001px){.hero-board{max-width:440px;justify-self:end;width:100%}}
 @media (max-width:1000px){.hero-board{max-width:420px}}
-@media (max-width:720px){html.mark-on .mark-dock{display:none}html.mark-on .nav .btn{margin-left:auto}.hero-board{max-width:300px}}
-@media (prefers-reduced-motion:reduce){.hero-board{animation:none}.mark-replay{display:none}}
+@media (max-width:720px){.hero-board{max-width:340px}}
+@media (prefers-reduced-motion:reduce){.hero-board{animation:none}html.js .chess-pause{display:none}}
 
 /* ===== Six cards as chess pieces: one piece per skill, shared ground line so heights compare like a real set ===== */
 .svcfam .head .piece{display:flex;align-items:flex-end;justify-content:center;width:80px;height:118px;margin:0 0 var(--s-4);padding-bottom:6px;background:radial-gradient(closest-side,var(--icon-shadow),transparent) no-repeat 0 100%/80px 14px}

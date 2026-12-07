@@ -28,7 +28,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=31">
+<link rel="stylesheet" href="/assets/site.css?v=32">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -43,7 +43,6 @@
       <a href="/insights">Writing</a>
       <a href="/abhay-kumar-resume.pdf" target="_blank" rel="noopener">Résumé</a>
     </div>
-    <span class="mark-dock" id="mark-dock" aria-hidden="true"></span>
     <a class="btn btn-ghost btn-sm" href="/contact" onclick="gtag('event','contact',{'location':'nav'})">Email me</a>
   </div>
 </nav>
@@ -61,14 +60,14 @@
       <div class="hero-meta" aria-label="Availability"><span>Open to Product Owner and Technical PM roles</span><span>Vancouver or remote in Canada</span><span>Studying for PSPO I</span></div>
     </div>
     <figure class="hero-board">
-      <div class="mark-slot" id="mark-slot"><svg id="mark" class="mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path d="M-.5,-.5H.5V.5H-.5Z" fill="#141412" stroke="#141412" transform="translate(18 74) rotate(0) scale(6 68)"/><path d="M-.5,-.5H.5V.5H-.5Z" fill="#141412" stroke="#141412" transform="translate(102 74) rotate(0) scale(6 68)"/><path d="M-.5,-.5H.5V.5H-.5Z" fill="#FFC321" stroke="#FFC321" transform="translate(60 38) rotate(0) scale(94 6)"/><path d="M-.5,-.5H.5V.5H-.5Z" fill="#141412" stroke="#141412" transform="translate(60 110) rotate(0) scale(116 4)"/><path d="M-.5,.5V-.5A1,1 0 0 1 .5,.5Z" fill="#CFC8B8" stroke="#CFC8B8" transform="translate(47 22) rotate(270) scale(26 26)"/><path d="M-.5,.5V-.5A1,1 0 0 1 .5,.5Z" fill="#CFC8B8" stroke="#CFC8B8" transform="translate(73 22) rotate(0) scale(26 26)"/><path d="M-.5,.5V-.5A1,1 0 0 1 .5,.5Z" fill="#141412" stroke="none" transform="translate(18 108) rotate(0) scale(0.01 0.01)"/><path d="M-.5,.5V-.5A1,1 0 0 1 .5,.5Z" fill="#141412" stroke="none" transform="translate(102 108) rotate(0) scale(0.01 0.01)"/><path d="M-.5,.25A.5,.5 0 0 1 .5,.25Z" fill="#FFC321" stroke="#FFC321" transform="translate(60 6) rotate(0) scale(12 12)"/><path d="M-.5,.25A.5,.5 0 0 1 .5,.25Z" fill="#FFC321" stroke="#FFC321" transform="translate(60 12) rotate(180) scale(12 12)"/><path d="M-.5,-.5H.5L-.5,.5Z" fill="#FFC321" stroke="#FFC321" transform="translate(27 56) rotate(0) scale(10 10)"/><path d="M-.5,-.5H.5L-.5,.5Z" fill="#CFC8B8" stroke="#CFC8B8" transform="translate(27 76) rotate(0) scale(10 10)"/><path d="M-.5,.5L0,-.5L.5,.5Z" fill="#141412" stroke="#141412" transform="translate(60 66) rotate(0) scale(18 16)"/></svg></div>
-      <figcaption>Thirteen flat shapes. Keep scrolling and they rearrange as the page changes.<button type="button" class="mark-replay" id="mark-replay">Replay</button></figcaption>
+      <div class="chess" id="chess" aria-hidden="true"><div class="cb-plane"><svg class="cb-path" viewBox="0 0 5 5" aria-hidden="true"><rect class="cb-target" id="cb-t1" x="2.06" y="2.06" width=".88" height=".88"/><path class="cb-route" id="cb-r1" d="M1.5 4.5V2.5H2.5"/><rect class="cb-target" id="cb-t2" x="4.06" y="1.06" width=".88" height=".88"/><path class="cb-route" id="cb-r2" d="M2.5 2.5H4.5V1.5"/></svg><div class="pc" id="pc-wn"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-wn.webp" width="85" height="240" alt=""></div></div><div class="pc" id="pc-wr"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-wr.webp" width="85" height="240" alt=""></div></div><div class="pc" id="pc-wp1"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-wp.webp" width="85" height="240" alt=""></div></div><div class="pc" id="pc-wp2"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-wp.webp" width="85" height="240" alt=""></div></div><div class="pc" id="pc-wp3"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-wp.webp" width="85" height="240" alt=""></div></div><div class="pc" id="pc-br"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-br.webp" width="85" height="240" alt=""></div></div><div class="pc" id="pc-bb"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-bb.webp" width="85" height="240" alt=""></div></div><div class="pc" id="pc-bk"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-bk.webp" width="85" height="240" alt=""></div></div><div class="pc" id="pc-bp2"><i class="pc-sh"></i><div class="pc-up"><img src="/assets/chess/h-bp.webp" width="85" height="240" alt=""></div></div></div></div>
+      <figcaption>The knight is the only piece that jumps. It checks the landing first.<button type="button" class="chess-pause" id="chess-pause" aria-pressed="false">Pause</button></figcaption>
     </figure>
   </div>
   </div>
 </header>
 
-<section data-pose="numbers">
+<section>
   <div class="wrap">
     <div class="sec-head" data-reveal><h2>Numbers you can check</h2><p class="lead">Every figure traces to a case study you can read and question.</p></div>
     <div class="stats" data-reveal>
@@ -81,7 +80,7 @@
   </div>
 </section>
 
-<section data-pose="find" class="sec-alt">
+<section class="sec-alt">
   <div class="wrap">
     <div class="sec-head" data-reveal><h2>Six things you can <span class="hl">hand me.</span></h2><p class="lead">Product work plays like chess: every piece has its own move, and no piece wins alone. These are the six I bring to a team, each linked to a place I did it.</p></div>
     <div class="svc" data-reveal>
@@ -125,7 +124,7 @@
   </div>
 </section>
 
-<section data-pose="folder">
+<section>
   <div class="wrap">
     <div class="sec-head" data-reveal><h2>Built, measured, <span class="hl">documented</span></h2><p class="lead">Three of eight. Each case study covers the problem, the evidence, what I built and what I'd do next.</p></div>
     <div class="work" data-reveal>
@@ -137,7 +136,7 @@
   </div>
 </section>
 
-<section data-pose="steps" class="sec-alt">
+<section class="sec-alt">
   <div class="wrap">
     <div class="sec-head" data-reveal><h2>Where I've worked</h2><p class="lead">Eight years close to operations, before and alongside the product work. <a href="/about#experience">Full background</a></p></div>
     <div class="xp" data-reveal>
@@ -150,7 +149,7 @@
   </div>
 </section>
 
-<section data-pose="write">
+<section>
   <div class="wrap">
     <div class="sec-head" data-reveal><h2>Writing</h2><p class="lead">How I run discovery, write specs and decide what to build. <a href="/insights">All articles</a></p></div>
     <div class="pg-posts">
@@ -173,7 +172,7 @@
   </div>
 </section>
 
-<section data-pose="cart" class="sec-alt fun-sec" aria-labelledby="fun-h">
+<section class="sec-alt fun-sec" aria-labelledby="fun-h">
   <div class="wrap">
     <div class="fun" data-reveal>
       <div class="fun-pic"><img src="/assets/icons/h-lotofchaos-256.webp" srcset="/assets/icons/h-lotofchaos-256.webp 256w, /assets/icons/h-lotofchaos-512.webp 512w" sizes="(max-width: 720px) 150px, 220px" width="256" height="256" alt="" loading="lazy"></div>
@@ -188,7 +187,7 @@
   </div>
 </section>
 
-<section data-pose="mail" class="endcta" id="contact">
+<section class="endcta" id="contact">
   <div class="wrap">
     <h2>Hiring a product owner?</h2>
     <p>I'm open to Product Owner and Technical Product Manager roles in Vancouver or remote across Canada, especially in operations, workforce and retail tech. Email is the fastest way to reach me.</p>
@@ -210,6 +209,6 @@
   </div>
 </footer>
 <script src="/assets/site.js?v=7" defer></script>
-<script src="/assets/mark.js?v=1" defer></script>
+<script src="/assets/chess.js?v=1" defer></script>
 </body>
 </html>
