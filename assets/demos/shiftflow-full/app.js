@@ -135,9 +135,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Contracts (fictional café): weekly hours each employment type must get, and may not exceed
   const CONTRACTS = {
-    'Full-time': { min: 32, max: 32, label: 'FT',  desc: 'Full-time (32 hrs/wk)' },
-    'Part-time': { min: 24, max: 32, label: 'PT',  desc: 'Part-time (24–32 hrs/wk)' },
-    'Casual':    { min: 0,  max: 24, label: 'CAS', desc: 'Casual (0–24 hrs/wk)' }
+    'Full-time': { min: 32, max: 32, label: 'FT',  desc: 'Full-time' },
+    'Part-time': { min: 24, max: 32, label: 'PT',  desc: 'Part-time' },
+    'Casual':    { min: 0,  max: 24, label: 'CAS', desc: 'Casual' }
   };
   function contractOf(empOrType) {
     const t = typeof empOrType === 'string' ? empOrType : (empOrType && empOrType.employmentType);
@@ -540,7 +540,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function updateBadgeCounts() {
     const count = state.employees.length;
     document.getElementById('employee-count').innerText = count;
-    document.getElementById('employee-count-badge').innerText = `${count} Employees Loaded`;
+    document.getElementById('employee-count-badge').innerText = count ? 'Demo team loaded' : 'No team yet';
   }
 
   function renderRolesChecklists() {
@@ -680,7 +680,7 @@ document.addEventListener('DOMContentLoaded', () => {
         else if (avail === 'After 1 PM' || avail === 'After 5 PM' || avail === 'Before 4 PM') dataAvail = 'partial';
         else if (avail !== 'All Day') dataAvail = 'custom';
         
-        let selectHtml = `<select class="weekly-avail-select" data-emp="${emp.id}" data-day="${day}">`;
+        let selectHtml = `<select class="weekly-avail-select" data-emp="${emp.id}" data-day="${day}" aria-label="${esc(emp.name)}, ${day}">`;
         
         const isCustomVal = !presets.includes(avail);
         if (isCustomVal) {
@@ -689,7 +689,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         presets.forEach(p => {
           const isSelected = p === avail;
-          selectHtml += `<option value="${p}" ${isSelected ? 'selected' : ''}>${p}</option>`;
+          selectHtml += `<option value="${p}" ${isSelected ? 'selected' : ''}>${p === 'Not Available' ? 'Off' : p}</option>`;
         });
         
         selectHtml += `</select>`;
@@ -796,7 +796,6 @@ document.addEventListener('DOMContentLoaded', () => {
       
       const ct = contractOf(emp);
       const typeClass = emp.employmentType === 'Full-time' ? 'full-time' : emp.employmentType === 'Part-time' ? 'part-time' : 'casual';
-      const hoursText = ct.min === ct.max ? `${ct.min} hrs/wk` : `${ct.min}–${ct.max} hrs/wk`;
       const typeTagHtml = `<span class="role-tag ${typeClass}">${esc(emp.employmentType)}</span>`;
 
       const rolesBadgeHtml = (emp.roles && emp.roles.length > 0)
@@ -807,7 +806,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const hoursAssigned = calculateAssignedHoursForEmployee(emp.id);
 
       row.innerHTML = `
-        <td><strong>${esc(emp.name)}</strong><br><small style="color:var(--text-dark)">${hoursText}</small></td>
+        <td><strong>${esc(emp.name)}</strong></td>
         <td>${typeTagHtml}</td>
         <td><div style="display:flex; flex-wrap:wrap; gap:2px;">${rolesBadgeHtml}</div></td>
         <td><span style="color:var(--accent-amber); font-weight:700;">${stars}</span></td>
@@ -1457,7 +1456,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function updateStoreHoursDesc() {
     const desc = document.getElementById('store-hours-desc');
     if (!desc) return;
-    desc.innerText = `Configure peak hours for each day of the week to direct the scheduling priorities. Café hours: Mon-Sat ${minutesToLabel(state.storeHours.weekdayOpen, false)} - ${minutesToLabel(state.storeHours.weekdayClose, false)}, Sun & Holidays ${minutesToLabel(state.storeHours.sundayOpen, false)} - ${minutesToLabel(state.storeHours.sundayClose, false)}, Christmas Day closed.`;
+    desc.innerText = `Configure peak hours for each day of the week to direct the scheduling priorities. Café hours: Mon-Sat ${minutesToLabel(state.storeHours.weekdayOpen, false)} - ${minutesToLabel(state.storeHours.weekdayClose, false)}, Sun & Holidays ${minutesToLabel(state.storeHours.sundayOpen, false)} - ${minutesToLabel(state.storeHours.sundayClose, false)}`;
   }
 
   function initStoreHoursEditor() {
@@ -2158,6 +2157,37 @@ document.addEventListener('DOMContentLoaded', () => {
     return [`${minutesToLabel(b)} - ${minutesToLabel(b + 15)}`];
   }
 
+  // Give staff without saved breaks a default that keeps same-role breaks apart:
+  // no overlap and at least a 15-minute handover gap. Saved breaks are never moved.
+  function staggerDefaultBreaks(dayKey, roster, isSunday) {
+    const taken = {};
+    const clash = (a, b) => a.start < b.end && b.start < a.end || (Math.max(a.start, b.start) - Math.min(a.end, b.end) >= 0 && Math.max(a.start, b.start) - Math.min(a.end, b.end) < 15);
+    roster.forEach(emp => {
+      const saved = state.customBreaks[dayKey][emp.id];
+      if (!saved) return;
+      const role = getRoleFromShift(state.draft[emp.id][dayKey]);
+      (taken[role] = taken[role] || []).push(...saved.map(parseTimeRangeToMinutes).filter(Boolean));
+    });
+    roster.forEach(emp => {
+      if (state.customBreaks[dayKey][emp.id]) return;
+      const shift = state.draft[emp.id][dayKey];
+      const role = getRoleFromShift(shift);
+      const list = (taken[role] = taken[role] || []);
+      const picked = getDefaultBreaksForShift(shift, isSunday).map((def, idx) => {
+        const d = parseTimeRangeToMinutes(def);
+        const options = getBreakOptionsList(shift, idx, isSunday)
+          .map(o => ({ o, t: parseTimeRangeToMinutes(o) })).filter(x => x.t);
+        if (!d || !options.length) return def;
+        options.sort((a, b) => Math.abs(a.t.start - d.start) - Math.abs(b.t.start - d.start));
+        const free = options.find(x => !list.some(t => clash(t, x.t)));
+        const choice = free || options[0];
+        list.push(choice.t);
+        return choice.o;
+      });
+      state.customBreaks[dayKey][emp.id] = picked;
+    });
+  }
+
   // Alternative break time options for dropdowns, computed dynamically from
   // the shift's actual time range (three 30-min slots around the default).
   function getBreakOptionsList(shiftCode, breakIdx, isSunday) {
@@ -2179,12 +2209,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (hrs >= 7) {
       return breakIdx === 0
-        ? slots(120, 3, 30, 30)   // first break: 2h-3h into shift
-        : slots(300, 3, 30, 30);  // second break: 5h-6h into shift
+        ? slots(90, 9, 30, 15)    // first break: 1.5h-3.5h into shift
+        : slots(270, 9, 30, 15);  // second break: 4.5h-6.5h into shift
     } else if (hrs >= 6) {
-      return slots(150, 3, 30, 30);
+      return slots(120, 9, 30, 15);
     }
-    return slots(105, 3, 15, 15);
+    return slots(75, 9, 15, 15);
   }
 
   // Parse a single time like "10:30 AM", "9 PM", "9:00pm" to minutes from midnight
@@ -2241,6 +2271,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!state.customBreaks[dayKey]) {
       state.customBreaks[dayKey] = {};
     }
+
+    staggerDefaultBreaks(dayKey, activeRoster, isSunday);
 
     activeRoster.forEach(emp => {
       const shift = state.draft[emp.id][dayKey];
@@ -2361,7 +2393,7 @@ document.addEventListener('DOMContentLoaded', () => {
               const roleType = isLeadConflict ? 'Shift Lead' : 'Barista';
               conflicts.push({
                 type: 'Overlap',
-                msg: `⚠️ <strong>${roleType} Overlap:</strong> <strong>${esc(emp1.name)}</strong> and <strong>${esc(emp2.name)}</strong> have overlapping breaks at <strong>${esc(b1)}</strong> and <strong>${esc(b2)}</strong>.`
+                msg: `<strong>${roleType} Overlap:</strong> <strong>${esc(emp1.name)}</strong> and <strong>${esc(emp2.name)}</strong> have overlapping breaks at <strong>${esc(b1)}</strong> and <strong>${esc(b2)}</strong>.`
               });
             } else {
               // 2. 15-minute gap check
@@ -2373,7 +2405,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const roleType = isLeadConflict ? 'Shift Lead' : 'Barista';
                 conflicts.push({
                   type: 'Handoff Gap',
-                  msg: `⚠️ <strong>Handoff Warning (${roleType}):</strong> <strong>${esc(emp1.name)}</strong> and <strong>${esc(emp2.name)}</strong> breaks are too close (only <strong>${gap} mins</strong> gap: ${esc(b1)} & ${esc(b2)}). A 15-min gap is recommended.`
+                  msg: `<strong>Handoff Warning (${roleType}):</strong> <strong>${esc(emp1.name)}</strong> and <strong>${esc(emp2.name)}</strong> breaks are too close (only <strong>${gap} mins</strong> gap: ${esc(b1)} & ${esc(b2)}). A 15-min gap is recommended.`
                 });
               }
             }
@@ -2734,9 +2766,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const toast = document.createElement('div');
     toast.className = `toast ${type}`;
 
-    let icon = 'ℹ️';
-    if (type === 'success') icon = '✅';
-    else if (type === 'error') icon = '⚠️';
+    const ICONS = {
+      info: '<path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>',
+      success: '<path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-2 15l-5-5 1.4-1.4 3.6 3.6 7.6-7.6L19 8l-9 9z"/>',
+      error: '<path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/>'
+    };
+    const icon = `<svg class="toast-icon" viewBox="0 0 24 24" aria-hidden="true">${ICONS[type] || ICONS.info}</svg>`;
 
     toast.innerHTML = `<span>${icon}</span> <span>${esc(message)}</span>`;
 

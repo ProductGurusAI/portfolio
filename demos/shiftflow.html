@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://productgurus.ai/assets/shiftflow-og.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"WebPage","name":"ShiftFlow sandbox","url":"https://productgurus.ai/demos/shiftflow","description":"The full ShiftFlow PRO app with a fictional café team: build a week, let the rules engine or an AI draft it, and watch every rule get checked.","author":{"@id":"https://productgurus.ai/#abhay"}},
+ {"@type":"WebPage","name":"ShiftFlow PRO demo","url":"https://productgurus.ai/demos/shiftflow","description":"The full ShiftFlow PRO app with a fictional café team: build a week, let the rules engine or an AI draft it, and watch every rule get checked.","author":{"@id":"https://productgurus.ai/#abhay"}},
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://productgurus.ai/"},{"@type":"ListItem","position":2,"name":"ShiftFlow PRO","item":"https://productgurus.ai/projects/shiftflow"},{"@type":"ListItem","position":3,"name":"Sandbox","item":"https://productgurus.ai/demos/shiftflow"}]}
 ]}
 </script>
@@ -36,11 +36,11 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/demos/shiftflow-full/app.css?v=1">
+<link rel="stylesheet" href="/assets/demos/shiftflow-full/app.css?v=3">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-latin-wght-normal.woff2" crossorigin>
 </head>
 <body>
-  <div class="sb-strip"><span>Demo: a fictional café and team. Your edits stay in this browser.</span><a href="/projects/shiftflow">Back to the ShiftFlow case study</a></div>
+  <div class="sb-strip"><h1 class="sb-title">ShiftFlow PRO demo</h1><span>A fictional café and team. Your edits stay in this browser.</span><a href="/projects/shiftflow">Back to the ShiftFlow case study</a></div>
   <div class="liquid-bg">
     <div class="blob blob-1"></div>
     <div class="blob blob-2"></div>
@@ -101,21 +101,21 @@
       <!-- Top Status Header -->
       <header class="app-header">
         <div class="header-title">
-          <h1 id="panel-title">Employees & Roles</h1>
+          <h2 id="panel-title">Employees & Roles</h2>
           <p id="panel-desc">Configure scheduling profiles and assign department roles.</p>
         </div>
         <div class="header-actions">
           <div class="quick-status">
             <span class="status-dot green"></span>
-            <span id="employee-count-badge">0 Employees Loaded</span>
+            <span id="employee-count-badge">No team yet</span>
           </div>
           <!-- Theme Toggle Switch -->
           <div class="theme-switch-wrapper" title="Toggle Light/Dark Mode">
             <label class="theme-switch" for="theme-checkbox">
-              <input type="checkbox" id="theme-checkbox">
+              <input type="checkbox" id="theme-checkbox" aria-label="Light mode">
               <div class="slider-wrapper">
-                <span class="switch-icon sun" aria-hidden="true">☀️</span>
-                <span class="switch-icon moon" aria-hidden="true">🌙</span>
+                <svg class="switch-icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <svg class="switch-icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"/></svg>
                 <div class="slider"></div>
               </div>
             </label>
@@ -146,9 +146,9 @@
               <div class="form-group">
                 <label for="emp-employment-type">Employment Type</label>
                 <select id="emp-employment-type" required style="width: 100%; padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); background: var(--bg-tertiary); border: 1px solid var(--glass-border); color: var(--text-main); font-family: var(--font-family); font-size: 0.9rem; outline: none;">
-                  <option value="Casual">Casual (0–24 hrs)</option>
-                  <option value="Part-time">Part-time (24–32 hrs)</option>
-                  <option value="Full-time">Full-time (32 hrs)</option>
+                  <option value="Casual">Casual</option>
+                  <option value="Part-time">Part-time</option>
+                  <option value="Full-time">Full-time</option>
                 </select>
               </div>
 
@@ -167,7 +167,7 @@
                   <!-- Hidden input to store value for form submission -->
                   <input type="hidden" id="emp-reliability" value="5">
                 </div>
-                <small class="form-help">Higher rated employees are prioritized for shifts and contract hours.</small>
+                <small class="form-help">Ratings only order suggestions for extra shifts. Contract hours are always met first.</small>
               </div>
 
               <!-- Roles Checklist -->
@@ -302,7 +302,7 @@
             
             <!-- Week Selection and Copy Action -->
             <div class="availability-weeks-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
-              <div class="subtabs-container" style="margin-bottom: 0;" hidden><button type="button" class="subtab-btn active" id="btn-avail-week1">This Week</button></div>
+              
             </div>
             
             <div class="table-container mt-4" id="weekly-availability-grid-container">
@@ -563,7 +563,7 @@
             <div class="operational-rules-alert mt-6">
               <div class="alert-pill">
                 <span class="pill-dot"></span>
-                <strong>Constraint Rule:</strong> Minimum shift scheduling length is strictly set to **4.0 hours**.
+                <strong>Constraint Rule:</strong> Every shift is at least <strong>4 hours</strong> long.
               </div>
             </div>
 
@@ -686,7 +686,7 @@
                 <svg class="btn-icon" viewBox="0 0 24 24"><path d="M19 8l-4 4h3c0 3.31-2.69 6-6 6-1.01 0-1.97-.25-2.8-.7l-1.46 1.46C8.97 19.54 10.43 20 12 20c4.42 0 8-3.58 8-8h3l-4-4zM6 12c0-3.31 2.69-6 6-6 1.01 0 1.97.25 2.8.7l1.46-1.46C15.03 4.46 13.57 4 12 4c-4.42 0-8 3.58-8 8H1l4 4 4-4H6z"/></svg>
                 Auto-Generate Draft
               </button>
-              <button class="btn btn-accent btn-sm" id="btn-print-timetable">
+              <button class="btn btn-secondary btn-sm" id="btn-print-timetable">
                 <svg class="btn-icon" viewBox="0 0 24 24"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
                 Print / Export PDF
               </button>
@@ -809,7 +809,7 @@
   </div>
 
   <!-- Toast Notification System -->
-  <div class="toast-container" id="toast-container"></div>
+  <div class="toast-container" id="toast-container" role="status" aria-live="polite"></div>
 
   <!-- Dialog for uploading files / Parsing instructions -->
   <dialog id="upload-dialog" class="glass-dialog">
@@ -876,9 +876,9 @@ Charlie, Kitchen, 5, Mon Tue Wed Thu Fri"></textarea>
       <div class="form-group" style="margin-bottom: 1rem; display: flex; flex-direction: column;">
         <label for="edit-emp-employment-type" style="display: block; margin-bottom: 0.5rem; font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">Employment Type</label>
         <select id="edit-emp-employment-type" required style="width: 100%; padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); background: var(--bg-tertiary); border: 1px solid var(--glass-border); color: var(--text-main); font-family: var(--font-family); font-size: 0.9rem; outline: none;">
-          <option value="Casual">Casual (0–24 hrs)</option>
-          <option value="Part-time">Part-time (24–32 hrs)</option>
-          <option value="Full-time">Full-time (32 hrs)</option>
+          <option value="Casual">Casual</option>
+          <option value="Part-time">Part-time</option>
+          <option value="Full-time">Full-time</option>
         </select>
       </div>
 
@@ -938,7 +938,7 @@ Charlie, Kitchen, 5, Mon Tue Wed Thu Fri"></textarea>
     </div>
   </dialog>
 
-  <script src="/assets/demos/shiftflow-full/app.js?v=1"></script>
+  <script src="/assets/demos/shiftflow-full/app.js?v=3"></script>
 </body>
 </html>
 

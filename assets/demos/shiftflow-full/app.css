@@ -352,7 +352,7 @@ body {
   border-bottom: 1px solid var(--glass-border);
 }
 
-.header-title h1 {
+.header-title h2 {
   font-size: 1.75rem;
   font-weight: 700;
   letter-spacing: -0.5px;
@@ -1915,7 +1915,7 @@ body.light-mode .glass-panel:hover {
   box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.08);
 }
 
-body.light-mode .header-title h1 {
+body.light-mode .header-title h2 {
   color: var(--text-main);
 }
 
@@ -3047,3 +3047,54 @@ body.light-mode .sb-strip { background: #ffffffd9; }
   .col-span-2 { grid-column: auto !important; }
 }
 @media (prefers-reduced-motion: reduce) { .blob, .orb { animation: none !important; } }
+.sb-title { margin: 0; font-size: 0.85rem; font-weight: 800; color: var(--text-main); }
+
+/* ===== redesign pass 2026-12-10 ===== */
+/* One accent: the portfolio's amber replaces the old blue and red brand pair. Red is kept for errors only. */
+:root, body.light-mode { --color-primary-blue: #ffc321; --on-primary: #141412; }
+.btn-primary, .btn-accent, body.light-mode .btn-primary, body.light-mode .btn-accent {
+  background: #ffc321 !important; color: var(--on-primary) !important; border: 1px solid #e0a800 !important; box-shadow: none !important;
+}
+.btn-primary:hover, .btn-accent:hover, body.light-mode .btn-primary:hover, body.light-mode .btn-accent:hover {
+  background: #ffd257 !important; box-shadow: 0 6px 16px -8px rgba(255, 195, 33, 0.55) !important;
+}
+.btn { transition: background-color .15s ease, box-shadow .15s ease, transform .15s ease, border-color .15s ease; }
+.btn:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+.nav-item.active, body.light-mode .nav-item.active { color: var(--on-primary) !important; background: #ffc321 !important; box-shadow: 0 8px 20px -10px rgba(255, 195, 33, 0.6) !important; border-color: transparent !important; }
+.day-tab.active, .subtab-btn.active, body.light-mode .day-tab.active, body.light-mode .subtab-btn.active { color: var(--on-primary) !important; background: #ffc321 !important; box-shadow: none !important; }
+.timetable-grid-table th.week-hdr { background: rgba(255, 195, 33, 0.14); }
+body.light-mode .timetable-grid-table th.week-hdr { background: #fff4d1 !important; color: #141412 !important; }
+.timeline-hour.busy { background: rgba(255, 195, 33, 0.16); border-color: rgba(255, 195, 33, 0.7); box-shadow: none; }
+.timeline-hour.busy .label { color: #ffd257; }
+body.light-mode .timeline-hour.busy { background: #fff4d1 !important; border-color: #e0a800 !important; }
+body.light-mode .timeline-hour.busy span, body.light-mode .timeline-hour.busy .label { color: #7a5800 !important; }
+.timeline-hour .label { font-size: 0.65rem; }
+.switch-icon { width: 14px; height: 14px; fill: currentColor; color: #ffc321; }
+.toast-icon { width: 20px; height: 20px; display: block; fill: currentColor; }
+.toast.success .toast-icon { color: var(--accent-emerald); }
+.toast.error .toast-icon { color: #f87171; }
+.toast.info .toast-icon { color: var(--accent-cyan); }
+:focus-visible { outline: 2px solid #ffc321; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* Phones: keep everything inside the screen */
+@media (max-width: 900px) {
+  .app-header { flex-wrap: wrap; align-items: flex-start; gap: 12px; }
+  .app-header .header-title { flex: 1 1 100%; min-width: 0; }
+  .header-actions { flex-wrap: wrap; gap: 10px; }
+  .nav-menu { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 2px 16px; }
+  .nav-menu::-webkit-scrollbar { display: none; }
+  .nav-item { flex: 0 0 auto; white-space: nowrap; }
+  .sidebar-logo { margin-bottom: 0.5rem; }
+  .day-tabs-container { width: 100%; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .day-tab { flex: 0 0 auto; }
+  .timetable-grid-table .col-sticky-roles { display: none; }
+  .timetable-grid-table .col-sticky-emp { min-width: 112px; padding-left: 0.75rem; }
+  .btnrow, .panel-actions { flex-wrap: wrap; }
+}
+/* Light mode: surfaces that kept their dark tint */
+body.light-mode .store-hours-editor, body.light-mode .textarea-paste-box, body.light-mode .prompt-output-container, body.light-mode .timetable-scroller { background: #f8fafc; border-color: var(--glass-border); }
+body.light-mode .breaks-planner-select { background: #ffffff; color: var(--text-main); border-color: var(--glass-border); }
+.nav-item { transition: background-color .15s ease, color .15s ease, box-shadow .15s ease; }
+/* Small muted text needs 4.5:1 on the dark surfaces */
+:root { --text-dark: #8b9ab0; }

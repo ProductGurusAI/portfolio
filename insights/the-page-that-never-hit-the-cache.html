@@ -13,7 +13,7 @@
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
 <!-- ===== PER-POST: title, description, canonical slug, og:image, dates ===== -->
-<title>The Page That Never Hit the Cache: A Next.js Lab You Can Run | Abhay Kumar</title>
+<title>The Page That Never Hit the Cache: A Next.js Lab</title>
 <meta name="description" content="A static page that quietly became dynamic. Rebuilt in a reproducible Next.js 15 lab with the three fixes, and why each one alone does nothing.">
 <link rel="canonical" href="https://productgurus.ai/insights/the-page-that-never-hit-the-cache">
 <meta property="og:type" content="article">
@@ -29,29 +29,51 @@
 <meta name="twitter:image" content="https://productgurus.ai/assets/og/the-page-that-never-hit-the-cache.jpg?v=2">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "The page that never hit the cache: a Next.js lab you can run",
+   "description": "A static page that quietly became dynamic. Rebuilt in a reproducible Next.js 15 lab with the three fixes, and why each one alone does nothing.",
+   "url": "https://productgurus.ai/insights/the-page-that-never-hit-the-cache",
+   "image": "https://productgurus.ai/assets/og/the-page-that-never-hit-the-cache.jpg?v=2",
+   "datePublished": "2026-10-19",
+   "dateModified": "2026-12-07",
+   "author": {
+    "@type": "Person",
+    "@id": "https://productgurus.ai/#abhay",
+    "name": "Abhay Kumar",
+    "url": "https://productgurus.ai/about"
+   },
+   "publisher": {
+    "@id": "https://productgurus.ai/#abhay"
+   },
+   "mainEntityOfPage": "https://productgurus.ai/insights/the-page-that-never-hit-the-cache"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
     {
-      "@type": "Article",
-      "headline": "The page that never hit the cache: a Next.js lab you can run",
-      "description": "A static page that quietly became dynamic. Rebuilt in a reproducible Next.js 15 lab with the three fixes, and why each one alone does nothing.",
-      "url": "https://productgurus.ai/insights/the-page-that-never-hit-the-cache",
-      "image": "https://productgurus.ai/assets/og/the-page-that-never-hit-the-cache.jpg?v=2",
-      "datePublished": "2026-10-19",
-      "dateModified": "2026-10-19",
-      "author": {"@type": "Person", "name": "Abhay Kumar", "url": "https://productgurus.ai/about", "jobTitle": "Product Manager", "sameAs": ["https://www.linkedin.com/in/abhay-kumar-vancouver/"]},
-      "publisher": {"@type": "Organization", "name": "ProductGurus", "url": "https://productgurus.ai/", "logo": {"@type": "ImageObject", "url": "https://productgurus.ai/assets/logo.svg"}},
-      "mainEntityOfPage": "https://productgurus.ai/insights/the-page-that-never-hit-the-cache"
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://productgurus.ai/"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://productgurus.ai/"},
-        {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://productgurus.ai/insights"},
-        {"@type": "ListItem", "position": 3, "name": "The page that never hit the cache: a Next.js lab you can run", "item": "https://productgurus.ai/insights/the-page-that-never-hit-the-cache"}
-      ]
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights",
+     "item": "https://productgurus.ai/insights"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "The page that never hit the cache: a Next.js lab you can run",
+     "item": "https://productgurus.ai/insights/the-page-that-never-hit-the-cache"
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
 <!-- ===== END PER-POST ===== -->
@@ -59,7 +81,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=41">
+<link rel="stylesheet" href="/assets/site.css?v=42">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -190,6 +212,7 @@ function ConsentBadge() {
     </div>
   </aside>
 
+  <nav class="art-more" aria-label="More writing"><span class="art-meta"><span>Keep reading</span></span><a class="backlink" href="/insights/why-shiftflow-breaks-are-not-ai">Why ShiftFlow's break planner refuses to use AI</a><a class="backlink" href="/insights/user-stories-with-acceptance-criteria">User stories and acceptance criteria engineers can build from</a></nav>
   <div class="art-related">
     <!-- PER-POST: related case study link -->
     <a class="backlink" href="/about#hiring">Hiring someone who reads build output as a product signal?</a>

@@ -13,12 +13,12 @@
   window.addEventListener('load', function(){ var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-N7PBH45QNY'; document.head.appendChild(s); });
 </script>
 <!-- ===== PER-PAGE HEAD: rendered ===== -->
-<title>ShiftFlow PRO: AI Scheduler for Unionized Hourly Teams | Abhay Kumar</title>
-<meta name="description" content="Scheduling for unionized, hourly workforces. Contract rules, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.">
+<title>ShiftFlow PRO: AI Scheduler for Hourly Teams | Abhay Kumar</title>
+<meta name="description" content="Scheduling for unionized, hourly workforces. Contract rules, budgets and holidays are checked in code before an AI-drafted roster reaches a manager.">
 <link rel="canonical" href="https://productgurus.ai/projects/shiftflow">
 <meta property="og:type" content="article">
 <meta property="og:title" content="ShiftFlow PRO: AI Scheduler for Unionized Hourly Teams">
-<meta property="og:description" content="Scheduling for unionized, hourly workforces. Contract rules, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.">
+<meta property="og:description" content="Scheduling for unionized, hourly workforces. Contract rules, budgets and holidays are checked in code before an AI-drafted roster reaches a manager.">
 <meta property="og:url" content="https://productgurus.ai/projects/shiftflow">
 <meta property="og:image" content="https://productgurus.ai/assets/shiftflow-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -30,23 +30,21 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Article", "datePublished": "2026-07-03", "dateModified": "2026-10-01",
+   "@type": "Article",
+   "datePublished": "2026-07-03",
+   "dateModified": "2026-12-07",
    "headline": "ShiftFlow PRO: case study",
    "description": "Scheduling for unionized, hourly workforces. Contract rules, budgets and statutory holidays are checked in code before an AI-drafted roster reaches a manager.",
    "url": "https://productgurus.ai/projects/shiftflow",
    "image": "https://productgurus.ai/assets/shiftflow-og.jpg",
    "author": {
     "@type": "Person",
-    "name": "Abhay Kumar"
+    "@id": "https://productgurus.ai/#abhay",
+    "name": "Abhay Kumar",
+    "url": "https://productgurus.ai/about"
    },
    "publisher": {
-    "@type": "Organization",
-    "name": "ProductGurus",
-    "url": "https://productgurus.ai/",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://productgurus.ai/assets/logo.svg"
-    }
+    "@id": "https://productgurus.ai/#abhay"
    },
    "mainEntityOfPage": "https://productgurus.ai/projects/shiftflow"
   },
@@ -81,7 +79,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=41">
+<link rel="stylesheet" href="/assets/site.css?v=42">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -109,13 +107,13 @@
 <span class="badge">Live, in active use</span>
 </div>
 <h1>ShiftFlow PRO</h1>
-<div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated October 2026</div>
+<div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated December 2026</div>
 <p class="lead">An AI-assisted scheduling tool for unionized, hourly workforces. It turns hours of manual spreadsheet work into a compliant, budget-aware roster for the pay period in minutes.</p>
 <div class="cs-meta">
 <div><div class="cs-meta-k">My role</div><div class="cs-meta-v">Requirements → build</div></div>
 <div><div class="cs-meta-k">Status</div><div class="cs-meta-v">v2.5.0, live</div></div>
 <div><div class="cs-meta-k">Stack</div><div class="cs-meta-v">Client-side JS + LLM APIs</div></div>
-<div><div class="cs-meta-k">AI providers</div><div class="cs-meta-v">Gemini and Claude</div></div>
+<div><div class="cs-meta-k">AI providers</div><div class="cs-meta-v">Gemini, Claude and OpenAI</div></div>
 </div>
 <div class="btnrow cs-demo"><a class="btn btn-primary" href="/demos/shiftflow">Try the full app</a><span class="cs-demo-note">Fictional café, no sign-up, one free AI draft a week</span></div>
 </div>
@@ -218,7 +216,7 @@
 </div>
 <div class="cs-tr"><span>Enforce configurable contract rules on every generated draft</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Force structured JSON output (schedule + reasoning) from every supported LLM provider</span><span class="cs-pri-text cs-pri-must">Must</span></div>
-<div class="cs-tr"><span>Auto-populate STAT shift codes and Sunday-style hours on designated holidays</span><span class="cs-pri-text cs-pri-must">Must</span></div>
+<div class="cs-tr"><span>Auto-populate STAT shift codes and holiday opening hours on designated holidays</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Run break generation client-side, deterministically, never delegated to the LLM</span><span class="cs-pri-text cs-pri-must">Must</span></div>
 <div class="cs-tr"><span>Coverage finder excludes candidates already scheduled, unavailable, or over their weekly hour cap</span><span class="cs-pri-text cs-pri-should">Should</span></div>
 <div class="cs-tr"><span>All API keys and roster data stay in client-side storage: no backend, no server-held PII</span><span class="cs-pri-text cs-pri-should">Should</span></div>
@@ -298,24 +296,25 @@
 <div class="kick">Related case studies</div>
 <div class="cs-grid-sm">
 <a class="card cs-rel" href="/projects/scrutas">
-<span class="tag">Live, internal use</span>
+<span class="tag">Built, used internally</span>
 <span class="cs-rel-title">Scrutas</span>
 <span class="cs-rel-desc">23-module forensic web audit behind a two-stage authorization model.</span>
 <span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/squint">
-<span class="tag">Live, internal use</span>
+<span class="tag">Built, used internally</span>
 <span class="cs-rel-title">Squint</span>
 <span class="cs-rel-desc">Website audit to client-ready pitch report in under two minutes.</span>
 <span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/council-of-ais">
-<span class="tag">Open source</span>
+<span class="tag">Open source on GitHub</span>
 <span class="cs-rel-title">Council of AIs</span>
 <span class="cs-rel-desc">Budget-driven router that sends each task to the cheapest capable model.</span>
 <span class="go">Read case study</span>
 </a>
 </div>
+<div class="cs-writing"><div class="kick">Related writing</div><ul><li><a href="/insights/why-shiftflow-breaks-are-not-ai">Why ShiftFlow's break planner refuses to use AI</a></li><li><a href="/insights/user-stories-with-acceptance-criteria">User stories and acceptance criteria engineers can build from</a></li></ul></div>
 </div>
 </section>
 <section class="cs-end">
@@ -323,7 +322,7 @@
 <div class="cta-box cs-endbox" data-reveal="">
 <div>
 <h3>Hiring for a product role?</h3>
-<p class="cs-end-p">This is how I work on a real problem: interviews, a spec, a build, and the parts that didn't work written down.</p>
+<p class="cs-end-p">This is how I work on a real problem: interviews, a spec, a build, and what I'd change next.</p>
 </div>
 <div class="btnrow">
 <a class="btn btn-primary" href="/contact" onclick="gtag('event','contact',{'location':'case_study'})">Email me</a>

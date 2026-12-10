@@ -574,7 +574,7 @@ footer .brand-name::before{border-color:var(--paper)}
 .svcfam .head .fam-icon{display:block;width:72px;height:auto;margin:0 0 var(--s-4);padding-bottom:12px;background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/56px 12px;filter:drop-shadow(0 6px 6px var(--icon-shadow-soft))}
 .lost-wrap{display:block;width:120px;margin:0 auto 1.25rem;padding-bottom:16px;background:radial-gradient(closest-side,var(--icon-shadow),var(--icon-shadow-soft) 55%,transparent) no-repeat 50% 100%/92px 16px}
 
-/* contact 2026-12-06: Turnstile-gated email reveal and a hidden honeypot address */
+/* contact 2026-12-07: address shown directly, copy button, hidden honeypot address */
 .reveal{display:grid;gap:var(--s-4);justify-items:start;max-width:620px}
 .reveal[hidden],.reveal [hidden]{display:none}
 .reveal-widget:empty{display:none}
@@ -815,3 +815,17 @@ html.mark-snap .mark path{transition:none}
 .j-sum a.j-demo:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 .cs-demo{margin-top:var(--s-6)}
 .cs-demo-note{font-size:var(--fs-label);color:var(--muted)}
+.hero-dark .hero-kick{margin:0 0 var(--s-4);font-family:var(--font-body);font-size:var(--fs-ui);font-weight:600;color:var(--muted);text-wrap:balance}
+.xp-quote{margin:var(--s-5) 0 0;padding-left:var(--s-5);border-left:4px solid var(--ink);max-width:640px}
+.xp-quote blockquote{margin:0;color:var(--text-2)}
+.xp-quote figcaption{margin-top:var(--s-2);font-size:var(--fs-label);font-weight:600;color:var(--muted)}
+.xp-row .xp-src{margin-top:var(--s-4);font-size:var(--fs-label);color:var(--muted)}
+.xp-row .xp-src a{color:var(--text)}
+.page-hero .page-kick{margin:0 0 var(--s-3);font-family:var(--font-body);font-size:var(--fs-ui);font-weight:600;color:var(--muted)}
+.art-more{margin-top:var(--s-12);display:flex;flex-direction:column;gap:var(--s-1)}
+.art-more .backlink{color:var(--text);font-weight:600;padding:var(--s-2) 0;min-height:44px;display:inline-flex;align-items:center}
+.art-more + .art-related{margin-top:var(--s-6)}
+.cs-writing{margin-top:var(--s-8)}
+.cs-writing ul{margin:0;padding-left:1.1em}
+.cs-writing li{margin:0 0 var(--s-2)}
+.cs-writing a{color:var(--text);font-weight:600}

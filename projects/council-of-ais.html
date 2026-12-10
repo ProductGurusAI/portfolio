@@ -30,23 +30,21 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Article", "datePublished": "2026-07-13", "dateModified": "2026-07-13",
+   "@type": "Article",
+   "datePublished": "2026-07-13",
+   "dateModified": "2026-12-07",
    "headline": "Council of AIs: case study",
    "description": "An open-source engine that replaces AI subscriptions with a single prepaid budget, routing each task to the cheapest capable model. Built by a council of AIs: Claude Fable 5 as architect and verifier, Gemini as builder.",
    "url": "https://productgurus.ai/projects/council-of-ais",
    "image": "https://productgurus.ai/assets/og-card.png?v=2",
    "author": {
     "@type": "Person",
-    "name": "Abhay Kumar"
+    "@id": "https://productgurus.ai/#abhay",
+    "name": "Abhay Kumar",
+    "url": "https://productgurus.ai/about"
    },
    "publisher": {
-    "@type": "Organization",
-    "name": "ProductGurus",
-    "url": "https://productgurus.ai/",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://productgurus.ai/assets/logo.svg"
-    }
+    "@id": "https://productgurus.ai/#abhay"
    },
    "mainEntityOfPage": "https://productgurus.ai/projects/council-of-ais"
   },
@@ -81,7 +79,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/site.css?v=41">
+<link rel="stylesheet" href="/assets/site.css?v=42">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" crossorigin>
 </head>
@@ -106,14 +104,14 @@
 <div class="cs-wrap">
 <div class="cs-hero-top">
 <div class="cs-mark cs-mark-ico"><img src="/assets/icons/p-council-of-ais-96.webp" srcset="/assets/icons/p-council-of-ais-96.webp 1x, /assets/icons/p-council-of-ais-192.webp 2x" width="88" height="88" alt=""></div>
-<span class="badge">Open source, in production</span>
+<span class="badge">Open source on GitHub</span>
 </div>
 <h1>Council of AIs</h1>
-<div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated July 2026</div>
+<div class="cs-byline">Case study by <a href="/about">Abhay Kumar</a> · Updated December 2026</div>
 <p class="lead">An open-source engine that replaces AI subscriptions with a single prepaid budget, routing each task to the cheapest model that can actually handle it. Trivial work goes to cheap models, high-stakes reasoning to premium ones, with spending limits enforced in code instead of trusted to a model.</p>
 <div class="cs-meta">
-<div><div class="cs-meta-k">My role</div><div class="cs-meta-v">Architect and verifier</div></div>
-<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">In production, MIT licence</div></div>
+<div><div class="cs-meta-k">My role</div><div class="cs-meta-v">Product owner: brief, budget rules, ship decisions</div></div>
+<div><div class="cs-meta-k">Status</div><div class="cs-meta-v">Open source, MIT licence</div></div>
 <div><div class="cs-meta-k">Stack</div><div class="cs-meta-v">Python, SQLite and MCP</div></div>
 <div><div class="cs-meta-k">AI providers</div><div class="cs-meta-v">Claude, Gemini and GPT</div></div>
 </div>
@@ -121,7 +119,7 @@
 <div class="cs-wrap cs-summary-wrap">
 <div class="cta-box cs-summary" data-reveal="">
 <div class="kick">The 30-second version</div>
-<p class="cs-summary-p"><strong>Open source, in production, MIT licensed.</strong> One prepaid AI budget instead of three subscriptions: a deterministic router sends each task to the cheapest capable model, a ledger that cannot overspend, and memory that survives switching providers. 47 passing tests, including adversarial ones.</p>
+<p class="cs-summary-p"><strong>Open source on GitHub, MIT licensed; anyone can run it.</strong> One prepaid AI budget instead of three subscriptions: a deterministic router sends each task to the cheapest capable model, a ledger that cannot overspend, and memory that survives switching providers. 47 passing tests, including adversarial ones.</p>
 </div>
 </div>
 </header>
@@ -271,7 +269,7 @@
 <div class="cs-sec" data-reveal="">
 <h2 id="how-it-was-built">How it was built</h2>
 <p class="cs-dek">Built by its own council</p>
-<p class="cs-p">I did not hand-code it, and I did not let one model generate the whole thing in one shot. I ran the project the way the product runs a task, using the same economics it preaches: premium reasoning only where it changes the outcome, cheap execution for the volume.</p>
+<p class="cs-p">I did not hand-code it, and I did not let one model generate the whole thing in one shot. I ran it as the product owner: I wrote the brief and the budget rules and decided what shipped. I ran the project the way the product runs a task, using the same economics it preaches: premium reasoning only where it changes the outcome, cheap execution for the volume.</p>
 <div class="grid3 cs-grid">
 <div class="card">
 <div class="cs-avrow"><span class="cs-av">T</span><h3>Claude Fable 5 <span class="cs-sub">(thinker)</span></h3></div>
@@ -323,24 +321,25 @@
 <div class="kick">Related case studies</div>
 <div class="cs-grid-sm">
 <a class="card cs-rel" href="/projects/shiftflow">
-<span class="tag">Live</span>
+<span class="tag">In active use</span>
 <span class="cs-rel-title">ShiftFlow PRO</span>
 <span class="cs-rel-desc">AI scheduler for unionized hourly teams, with a deterministic compliance layer.</span>
 <span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/squint">
-<span class="tag">Live, internal use</span>
+<span class="tag">Built, used internally</span>
 <span class="cs-rel-title">Squint</span>
 <span class="cs-rel-desc">Website audit to client-ready pitch report in under two minutes.</span>
 <span class="go">Read case study</span>
 </a>
 <a class="card cs-rel" href="/projects/matchstick">
-<span class="tag">Built, v1.3.0</span>
+<span class="tag">Built, pre-launch</span>
 <span class="cs-rel-title">Matchstick</span>
 <span class="cs-rel-desc">Chrome extension that scores a resume against a posting with quoted evidence, then writes an honest cover letter.</span>
 <span class="go">Read case study</span>
 </a>
 </div>
+<div class="cs-writing"><div class="kick">Related writing</div><ul><li><a href="/insights/prototype-vs-mvp-which-first">Prototype or MVP: which one first?</a></li><li><a href="/insights/how-much-does-an-mvp-cost-in-canada">What makes an MVP expensive: five decisions a product owner controls</a></li></ul></div>
 </div>
 </section>
 <section class="cs-end">
@@ -348,7 +347,7 @@
 <div class="cta-box cs-endbox" data-reveal="">
 <div>
 <h3>Hiring for a product role?</h3>
-<p class="cs-end-p">This is how I work on a real problem: interviews, a spec, a build, and the parts that didn't work written down.</p>
+<p class="cs-end-p">This is how I work on a real problem: interviews, a spec, a build, and what I'd change next.</p>
 </div>
 <div class="btnrow">
 <a class="btn btn-primary" href="/contact" onclick="gtag('event','contact',{'location':'case_study'})">Email me</a>
