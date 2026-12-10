@@ -1,5 +1,6 @@
-/* Homepage mark: 13 flat shapes on a 120-unit grid. They sit as a guru in the hero, fly into the nav
-   as you scroll, and rearrange into a new picture for each section.
+/* Homepage mark: 13 flat shapes on a 120-unit grid. They sit as a guru in the hero, fly to a small
+   card centred in the empty space right of the content (into the nav when that space is too narrow,
+   or onto the brand icon on phones) as you scroll, and rearrange into a new picture for each section.
    How it stays smooth: there are three copies of the picture. One lives in the hero card and scrolls
    with the page, one lives in the nav, and one only shows during the flight between them. The
    flight is a scroll-linked animation (ScrollTimeline), so the browser runs it in step with the
@@ -27,20 +28,20 @@
   function dome(X, Y, rx, ry, c) { return [[X - rx / 2 + .5, Y - ry / 2, ry, rx + 1, 270, c], [X + rx / 2 - .5, Y - ry / 2, rx + 1, ry, 0, c]]; }
 
   var POSES = {
-    // seated guru: a flame-shaped amber aura, round head, rounded shoulders, crossed legs that
-    // slope out to the knees, amber hands in the lap, a cushion and a mat
+    // seated guru in namaste: a sun rising behind, round head, rounded body, crossed legs that
+    // slope out to the knees, amber palms pressed together at the chest, a cushion and a mat
     guru: [
-      [60, 107.5, 112, 3, 0, 'p'],     // mat
-      [60, 99, 96, 10, 0, 'i'],        // crossed legs
-      [60, 104.5, 102, 3, 0, 'a'],     // cushion
-      [60, 98, 90, 10, 0, 'i']         // shins, under the knees
+      [60, 108.5, 108, 3, 0, 'p'],     // mat
+      [60, 103.5, 88, 4, 0, 'a'],      // cushion
+      [60, 94, 92, 12, 0, 'i'],        // crossed legs
+      P(60, 104)                       // spare
     ].concat(
-      dome(60, 76, 29, 66, 'a'),       // aura
-      dome(60, 94, 33, 41, 'i'),       // body and shoulders
-      dot(60, 34, 24, 'i'),            // head
-      [[23.5, 86.5, 23, 15, 180, 'i'], // left thigh, sloping out to the knee
-       [96.5, 86.5, 15, 23, 270, 'i'], // right thigh
-       [60, 87, 18, 9, 0, 'a']]        // hands in the lap
+      dome(60, 88, 40, 40, 'a'),       // sun, kept inside the width of the knees
+      dome(60, 96, 30, 44, 'i'),       // body and shoulders
+      dot(60, 44, 22, 'i'),            // head
+      [[24, 84, 18, 8, 180, 'i'],      // left thigh, sloping out to the knee
+       [96, 84, 8, 18, 270, 'i'],      // right thigh
+       [60, 75, 12, 22, 0, 'a']]       // palms together
     ),
     numbers: [
       [24, 92, 16, 24, 0, 'i'], [46, 84, 16, 40, 0, 'i'], [68, 75, 16, 58, 0, 'i'], [90, 63, 16, 82, 0, 'a'],
@@ -98,16 +99,22 @@
   phDock.className = 'mark-dock-ph'; phDock.setAttribute('aria-hidden', 'true');
   var phSvg = copy(); phDock.appendChild(phSvg);
   if (brand && brandIcon) brand.appendChild(phDock);
+  var sideCard = document.createElement('div');                // wide screens: a card in the right-hand margin
+  sideCard.className = 'mark-side'; sideCard.setAttribute('aria-hidden', 'true');
+  var sideD = document.createElement('span'); sideD.className = 'mark-side-in';
+  var sideSvg = copy(); sideD.appendChild(sideSvg); sideCard.appendChild(sideD); document.body.appendChild(sideCard);
+  var mainWrap = document.querySelector('main .wrap');
   root.classList.add('mark-on');
 
-  var sets = [svg, flySvg, dockSvg, phSvg].map(function (s) { return Array.prototype.slice.call(s.querySelectorAll('path')); });
+  var sets = [svg, flySvg, dockSvg, phSvg, sideSvg].map(function (s) { return Array.prototype.slice.call(s.querySelectorAll('path')); });
   var pose = 'guru', rot = POSES.guru.map(function (p) { return p[4]; });
 
   function paint(i, p, delay) {
-    var t = tf(p), f = COL[p[5]], st = p[2] < 1 ? 'transparent' : f;
+    // optional p[6], p[7]: an outline colour and width in px (otherwise the stroke matches the fill)
+    var t = tf(p), f = COL[p[5]], st = p[6] ? COL[p[6]] : p[2] < 1 ? 'transparent' : f, sw = p[7] ? p[7] + 'px' : '';
     for (var k = 0; k < sets.length; k++) {
       var s = sets[k][i].style;
-      s.transitionDelay = delay; s.transform = t; s.fill = f; s.stroke = st;
+      s.transitionDelay = delay; s.transform = t; s.fill = f; s.stroke = st; s.strokeWidth = sw;
     }
   }
   function setPose(name, ripple) {
@@ -129,7 +136,7 @@
   POSES.guru.forEach(function (p, i) { paint(i, p, '0ms'); });
 
   // ---- geometry: measured when the layout changes, never on scroll ----
-  var g = { left: 0, top: 0, size: 1, dl: 0, dt: 0, dw: 1, start: 2, end: 3, max: 0, phone: false, secs: [] };
+  var g = { left: 0, top: 0, size: 1, dl: 0, dt: 0, dw: 1, start: 2, end: 3, max: 0, phone: false, side: false, secs: [] };
   function measure() {
     var sy = window.scrollY, b = board.getBoundingClientRect(), ty = 0;
     if (hb) {   // ignore the card's own rise-in on load: measure where it comes to rest
@@ -146,14 +153,27 @@
       phDock.style.left = brandIcon.offsetLeft + 'px'; phDock.style.top = brandIcon.offsetTop + 'px';
       phDock.style.width = brandIcon.offsetWidth + 'px'; phDock.style.height = brandIcon.offsetHeight + 'px';
     }
-    // the dock sits in the sticky nav, so its place in the viewport never changes
-    var d = (onPhone ? phDock : dockD).getBoundingClientRect();
-    g.dl = d.left; g.dt = d.top; g.dw = Math.max(1, d.width);
     var navH = nav ? nav.getBoundingClientRect().height : 74;
+    // wide screens: centre a card in the margin right of the content, halfway down the space below the nav
+    var side = false;
+    if (!onPhone && mainWrap) {
+      var wr = mainWrap.getBoundingClientRect(), right = wr.right - (parseFloat(getComputedStyle(mainWrap).paddingRight) || 0);
+      var gutter = root.clientWidth - right, outer = Math.min(156, gutter - 40);
+      if (outer >= 84) {
+        side = true;
+        sideCard.style.width = sideCard.style.height = outer + 'px';
+        sideCard.style.left = (right + (gutter - outer) / 2) + 'px';
+        sideCard.style.top = (navH + (window.innerHeight - navH - outer) / 2) + 'px';
+      }
+    }
+    root.classList.toggle('mark-side-on', side);
+    // every dock is fixed to the viewport (the nav is sticky), so its place never changes on scroll
+    var d = (onPhone ? phDock : side ? sideD : dockD).getBoundingClientRect();
+    g.dl = d.left; g.dt = d.top; g.dw = Math.max(1, d.width);
     g.start = Math.max(2, g.top - navH - g.size * .15);
     g.end = Math.max(g.start + 1, g.top + g.size * .75 - navH);
     g.max = scroller.scrollHeight - scroller.clientHeight;
-    g.phone = onPhone;
+    g.phone = onPhone; g.side = side;
     g.secs = Array.prototype.map.call(document.querySelectorAll('[data-pose]'), function (s) {
       return { top: s.getBoundingClientRect().top + sy, name: s.getAttribute('data-pose') };
     });
@@ -177,6 +197,10 @@
     var o = Math.max(0, Math.min(1, at / g.max));
     return [{ offset: 0, opacity: a }, { offset: o, opacity: a }, { offset: o, opacity: b }, { offset: 1, opacity: b }];
   }
+  function fade(a, b) {   // opacity 0 before scroll position a, rising to 1 at b
+    var o = function (s) { return Math.max(0, Math.min(1, s / g.max)); };
+    return [{ offset: 0, opacity: 0 }, { offset: o(a), opacity: 0 }, { offset: o(b), opacity: 1 }, { offset: 1, opacity: 1 }];
+  }
   function build() {
     if (!ST || g.max < 1) { stopAnims(); return; }
     var max = g.max, o = function (s) { return Math.max(0, Math.min(1, s / max)); };
@@ -192,15 +216,17 @@
       fly: fr,
       slot: steps(1, 0, g.start),
       dock: landed ? steps(0, 1, g.end) : steps(0, 0, max),
-      brand: g.phone ? steps(1, 0, g.start + .6 * (g.end - g.start)) : steps(1, 1, max)
+      brand: g.phone ? steps(1, 0, g.start + .6 * (g.end - g.start)) : steps(1, 1, max),
+      card: landed ? fade(g.start + .55 * (g.end - g.start), g.end) : steps(0, 0, max)
     };
     if (!anims) {
       var tl = new ScrollTimeline({ source: scroller, axis: 'block' });
       var mk = function (el, frames) { return el.animate(frames, { timeline: tl, fill: 'both', easing: 'linear' }); };
-      anims = { fly: mk(fly, kf.fly), slot: mk(svg, kf.slot), dock: mk(dockSvg, kf.dock), ph: mk(phSvg, kf.dock), brand: brandIcon ? mk(brandIcon, kf.brand) : null };
+      anims = { fly: mk(fly, kf.fly), slot: mk(svg, kf.slot), dock: mk(dockSvg, kf.dock), ph: mk(phSvg, kf.dock), side: mk(sideSvg, kf.dock), card: mk(sideCard, kf.card), brand: brandIcon ? mk(brandIcon, kf.brand) : null };
     } else {
       anims.fly.effect.setKeyframes(kf.fly); anims.slot.effect.setKeyframes(kf.slot);
       anims.dock.effect.setKeyframes(kf.dock); anims.ph.effect.setKeyframes(kf.dock);
+      anims.side.effect.setKeyframes(kf.dock); anims.card.effect.setKeyframes(kf.card);
       if (anims.brand) anims.brand.effect.setKeyframes(kf.brand);
     }
   }
@@ -213,7 +239,9 @@
   function applyFallback(s) {
     var slot = s < g.start, dock = s >= g.end;
     fly.style.transform = flyT(s); fly.style.opacity = slot || dock ? 0 : 1;
-    svg.style.opacity = slot ? 1 : 0; dockSvg.style.opacity = phSvg.style.opacity = dock ? 1 : 0;
+    svg.style.opacity = slot ? 1 : 0; dockSvg.style.opacity = phSvg.style.opacity = sideSvg.style.opacity = dock ? 1 : 0;
+    var a = g.start + .55 * (g.end - g.start);
+    sideCard.style.opacity = Math.max(0, Math.min(1, (s - a) / Math.max(1, g.end - a)));
     if (brandIcon) brandIcon.style.opacity = g.phone && prog(s) >= .6 ? 0 : '';
   }
 

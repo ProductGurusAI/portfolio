@@ -829,3 +829,11 @@ html.mark-snap .mark path{transition:none}
 .cs-writing ul{margin:0;padding-left:1.1em}
 .cs-writing li{margin:0 0 var(--s-2)}
 .cs-writing a{color:var(--text);font-weight:600}
+/* mark 2026-12-10: on wide screens the mark docks to a small card centred in the right-hand margin instead of the nav */
+.mark-side{display:none;position:fixed;z-index:40;pointer-events:none;box-sizing:border-box;background:var(--card);border:var(--edge);box-shadow:var(--off) var(--off) 0 var(--ink);opacity:0;background-image:linear-gradient(var(--hair) 1px,transparent 1px),linear-gradient(90deg,var(--hair) 1px,transparent 1px);background-size:20% 20%;background-position:-1px -1px}
+.mark-side-in{position:absolute;inset:9%}
+.mark-side .mark{opacity:0}
+html.mark-side-on .mark-side{display:block}
+html.mark-side-on .mark-dock{display:none}
+html.mark-side-on .nav .btn{margin-left:auto}
+@media print{.mark-side,.mark-fly{display:none!important}}
